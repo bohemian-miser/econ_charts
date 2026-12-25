@@ -13,6 +13,9 @@ export const formatPercentTick = (v: number) => `${new Intl.NumberFormat("en-US"
 export const formatUsd = (v: number) => `${v < 0 ? "−" : ""}$${integer.format(Math.abs(v))}`;
 export const formatUsdTick = (v: number) => `${v < 0 ? "−" : ""}$${compact.format(Math.abs(v))}`;
 
+/** One figure per series, in stacking order: "5.1% / 2.9%". */
+export const formatEach = (values: readonly number[], format: (v: number) => string) => values.map(format).join(" / ");
+
 /** [2000, 2001, 2002, 2005] → "2000–2002, 2005" */
 export function yearRanges(years: readonly number[]): string {
   const runs: [number, number][] = [];

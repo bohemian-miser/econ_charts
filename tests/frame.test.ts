@@ -31,7 +31,7 @@ describe("keyframe", () => {
     const f = keyframe(settings(), 2000);
     expect(codes(f, false)).toEqual(["USA", "FRA"]);
     expect(codes(f, true)).toEqual(["AUS"]);
-    expect(f.rows.find((r) => r.code === "AUS")).toMatchObject({ rank: 4, actual: 1, tone: "pinA" });
+    expect(f.rows.find((r) => r.code === "AUS")).toMatchObject({ rank: 4, actual: [1, 0], tone: "pinA" });
     expect(f.divider).toBe(1);
   });
 
@@ -79,7 +79,7 @@ describe("blend", () => {
       const key = keyframe(settings(), f.year);
       for (const r of f.rows) {
         const k = key.rows.find((x) => x.code === r.code);
-        if (k) expect(r.actual).toBe(k.actual);
+        if (k) expect(r.actual).toEqual(k.actual);
       }
     }
   });

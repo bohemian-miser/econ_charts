@@ -18,7 +18,6 @@ export function DataTable({ spec, rows, year }: { spec: ChartSpec; rows: Standin
                   {s.label}
                 </th>
               ))}
-              {spec.totalLabel && <th className="py-1.5 pl-3 font-medium">{spec.totalLabel}</th>}
             </tr>
           </thead>
           <tbody>
@@ -31,7 +30,6 @@ export function DataTable({ spec, rows, year }: { spec: ChartSpec; rows: Standin
                     {exact(v)}
                   </td>
                 ))}
-                {spec.totalLabel && <td className="pl-3 font-medium">{exact(r.total)}</td>}
               </tr>
             ))}
           </tbody>

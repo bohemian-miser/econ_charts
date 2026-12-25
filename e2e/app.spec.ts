@@ -35,6 +35,8 @@ test("misery: tooltip, hide, pins, rows, source, playback", async ({ page }) => 
   let tip = await openRow(page, "misery");
   await expect(tip).toContainText("Belarus");
   await expect(tip).toContainText("Unemployment");
+  await expect(tip).toContainText("Inflation");
+  await expect(tip).not.toContainText(/total/i);
   await expect(tip).toContainText("1 of");
   await tip.getByRole("button", { name: "Hide from chart" }).click();
   await expect(tip).toHaveCount(0);
@@ -203,5 +205,9 @@ test("tabs by keyboard, and a phone-sized screen", async ({ page }) => {
   await expect(panel(page, "misery")).toBeHidden();
   await settle(page);
   await shot(page, "phone-wealth");
+  await page.getByRole("tab", { name: "Misery index" }).click();
+  await panel(page, "misery").getByRole("slider", { name: "Year" }).fill("2018");
+  await settle(page);
+  await shot(page, "phone-misery-2018");
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
 });

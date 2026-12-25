@@ -1,5 +1,6 @@
 import type { ChartSpec } from "../chart-spec";
 import { countryName } from "../countries";
+import { formatEach } from "../format";
 import { type Frame, type Row, slotCount } from "./frame";
 import { FILL, INK } from "./theme";
 
@@ -52,7 +53,9 @@ export function paintRace(ctx: CanvasRenderingContext2D, frame: Frame, o: PaintO
   ctx.fillRect(0, 0, w, h);
 
   const left = Math.min(Math.round(w * 0.32), 190);
-  const right = narrow ? 62 : 84;
+  // Room for the longest label: "35.5% / 65,374.1%" when there are two series.
+  const paired = frame.rows.some((r) => (r.actual?.length ?? 0) > 1);
+  const right = paired ? (narrow ? 116 : 136) : narrow ? 62 : 84;
   const plotW = w - left - right;
   const pitch = (h - AXIS_HEIGHT - 6) / slotCount(o.topN);
   const barH = Math.min(MAX_BAR, pitch * 0.74);
@@ -122,7 +125,7 @@ export function paintRace(ctx: CanvasRenderingContext2D, frame: Frame, o: PaintO
     ctx.fillStyle = INK.primary;
     ctx.textAlign = "left";
     ctx.font = font(strong ? 700 : 400, size);
-    ctx.fillText(row.actual === null ? "N/A" : o.formatValue(row.actual), end + 7, y + 0.5);
+    ctx.fillText(row.actual === null ? "N/A" : formatEach(row.actual, o.formatValue), end + 7, y + 0.5);
 
     ctx.textAlign = "right";
     let edge = left - 9;
@@ -207,7 +210,7 @@ export function paintPoster(ctx: CanvasRenderingContext2D, frame: Frame, o: Post
 
   ctx.font = `400 13px ${o.font}`;
   let at = PAD;
-  const entry = (fills: string[], text: string) => {
+  const entry = (fills: string[], text: string, gap = 24) => {
     for (const f of fills) {
       ctx.fillStyle = f;
       ctx.fillRect(at, 56, 12, 12);
@@ -215,10 +218,14 @@ export function paintPoster(ctx: CanvasRenderingContext2D, frame: Frame, o: Post
     }
     ctx.fillStyle = INK.secondary;
     ctx.fillText(text, at + 4, 62.5);
-    at += ctx.measureText(text).width + 24;
+    at += ctx.measureText(text).width + 4 + gap;
   };
   const n = o.spec.series.length;
-  o.spec.series.forEach((s, i) => entry([FILL.context[i]], s.label));
+  o.spec.series.forEach((s, i) => {
+    // The slash matches the one between each bar's figures.
+    const more = i < n - 1;
+    entry([FILL.context[i]], more ? `${s.label}  /` : s.label, more ? 6 : 24);
+  });
   entry(FILL.pinA.slice(0, n), countryName(o.pins[0]));
   entry(FILL.pinB.slice(0, n), countryName(o.pins[1]));
 

@@ -25,8 +25,8 @@ export interface Row {
   opacity: number;
   /** Bar lengths, tweened between years. Null when the source has no figure. */
   values: number[] | null;
-  /** The source's own figure for `Frame.year`. Text is always taken from here. */
-  actual: number | null;
+  /** The source's own figures for `Frame.year`, one per series. Text is always taken from here. */
+  actual: number[] | null;
   /** Position among every country with data that year, shown or not. */
   rank: number | null;
   /** Drawn below the dashed line. */
@@ -80,7 +80,7 @@ export function keyframe(s: RaceSettings, year: number): Frame {
       slot,
       opacity: 1,
       values: c.values,
-      actual: c.total,
+      actual: c.values,
       rank: c.rank,
       outside,
     };
@@ -219,16 +219,18 @@ export function createRace(settings: RaceSettings): Race {
 export function byPeak(d: Dataset, series: readonly string[]) {
   return countriesIn(d, series)
     .map((code) => {
-      let peak = -Infinity;
+      let peak: number[] = [];
+      let highest = -Infinity;
       let year = 0;
       for (const y of d.years) {
         const v = complete(d, series, code, y);
-        if (v && sum(v) > peak) {
-          peak = sum(v);
+        if (v && sum(v) > highest) {
+          peak = v;
+          highest = sum(v);
           year = y;
         }
       }
-      return { code, name: countryName(code), peak, year };
+      return { code, name: countryName(code), peak, highest, year };
     })
-    .sort((a, b) => b.peak - a.peak);
+    .sort((a, b) => b.highest - a.highest);
 }

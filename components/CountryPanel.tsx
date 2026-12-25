@@ -1,9 +1,10 @@
 import { useState } from "react";
+import { formatEach } from "@/lib/format";
 import { FILL, PIN_TONES } from "@/lib/race/theme";
 import { control } from "./styles";
 
 interface Props {
-  countries: { code: string; name: string; peak: number; year: number }[];
+  countries: { code: string; name: string; peak: number[]; year: number }[];
   /** How many there are before the size filters. */
   total: number;
   hidden: ReadonlySet<string>;
@@ -64,7 +65,7 @@ export function CountryPanel({ countries, total, hidden, pins, formatValue, onTo
                 )}
                 <span className={`min-w-0 flex-1 truncate ${pin >= 0 ? "font-semibold" : ""}`}>{c.name}</span>
                 <span className="text-[11px] tabular-nums text-neutral-600" title={`Highest in ${c.year}`}>
-                  {formatValue(c.peak)}
+                  {formatEach(c.peak, formatValue)}
                 </span>
               </label>
             </li>

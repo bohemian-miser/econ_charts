@@ -19,11 +19,7 @@ interface Props {
 export function Tooltip({ code, x, y, held, spec, dataset, year, rank, of, onHide, onClose }: Props) {
   const exact = spec.formatExact ?? spec.formatValue;
   const values = spec.series.map((s) => cell(dataset, s.key, code, year));
-  const total = values.every((v) => v !== null) ? values.reduce((a, b) => a + b, 0) : null;
-  const lines = [
-    ...spec.series.map((s, i) => [s.label, values[i]] as const),
-    ...(spec.totalLabel ? [[spec.totalLabel, total] as const] : []),
-  ];
+  const lines = spec.series.map((s, i) => [s.label, values[i]] as const);
   return (
     <div
       role={held ? "dialog" : "tooltip"}

@@ -14,7 +14,6 @@ export const misery: ChartSpec = {
     { key: "unemployment", label: "Unemployment" },
     { key: "inflation", label: "Inflation" },
   ],
-  totalLabel: "Combined total",
   formatValue: formatPercent,
   formatTick: formatPercentTick,
   formatExact: formatPercentExact,

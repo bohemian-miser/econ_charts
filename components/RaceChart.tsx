@@ -193,13 +193,14 @@ export function RaceChart({ spec, active }: { spec: ChartSpec; active: boolean }
       </div>
 
       {spec.series.length > 1 && (
-        <ul className="mt-4 flex gap-4 text-xs text-neutral-600" aria-label="Legend">
+        <ul className="mt-4 flex gap-2 text-xs text-neutral-600" aria-label="Legend">
           {spec.series.map((s, i) => (
             <li key={s.key} className="flex items-center gap-1.5">
               {(["context", ...PIN_TONES] as const).map((tone) => (
                 <span key={tone} className="h-3 w-3" style={{ background: FILL[tone][i] }} />
               ))}
               {s.label}
+              {i < spec.series.length - 1 && <span aria-hidden className="pl-0.5">/</span>}
             </li>
           ))}
         </ul>
