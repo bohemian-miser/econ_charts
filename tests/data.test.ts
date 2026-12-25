@@ -4,8 +4,24 @@ import { charts } from "@/charts";
 import { cell, yearsWithData } from "@/lib/dataset";
 import { splitDelimited } from "@/lib/wealth-table";
 import { Dataset } from "@/lib/schema";
+import { eligibleCountries, hasSize, sizes } from "@/lib/country-size";
 import wealth from "@/data/wealth-ubs.json";
 import imf from "@/data/misery-imf.json";
+
+describe("country size", () => {
+  it("matches the schema and filters by both minimums", () => {
+    Dataset.parse(sizes);
+    const big = eligibleCountries({ population: 100, gdp: 1000 })!;
+    for (const c of ["USA", "CHN", "IND", "JPN"]) expect(big).toContain(c);
+    // Large economy but too few people, and the reverse.
+    for (const c of ["AUS", "NGA", "ISL"]) expect(big).not.toContain(c);
+    expect(eligibleCountries({ population: 0, gdp: 0 })).toBeNull();
+  });
+  it("covers nearly every country on the charts", () => {
+    for (const d of [imf, wealth])
+      expect(Object.keys(Object.values(d.series)[0]).filter((c) => !hasSize(c, { population: 1, gdp: 1 })).length).toBeLessThanOrEqual(2);
+  });
+});
 
 describe("data files", () => {
   for (const c of charts)

@@ -9,11 +9,13 @@ interface Props {
   spec: ChartSpec;
   race: Race;
   speed: number;
+  /** Describes the filters in use, printed under the chart. */
+  note: string | null;
   /** Element whose font the GIF should use. */
   fontFrom: RefObject<HTMLElement | null>;
 }
 
-export function GifButton({ spec, race, speed, fontFrom }: Props) {
+export function GifButton({ spec, race, speed, note, fontFrom }: Props) {
   const [progress, setProgress] = useState<number | null>(null);
   const [error, setError] = useState<string | null>(null);
   const job = useRef<AbortController | null>(null);
@@ -28,7 +30,7 @@ export function GifButton({ spec, race, speed, fontFrom }: Props) {
       const blob = await renderGif({
         spec,
         race,
-        credits: credits(race.settings.dataset),
+        credits: [...credits(race.settings.dataset), ...(note ? [note] : [])],
         font: getComputedStyle(fontFrom.current!).fontFamily,
         yearsPerSecond: speed,
         onProgress: setProgress,

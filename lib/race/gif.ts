@@ -39,7 +39,8 @@ function buildPalette(pixels: Uint8ClampedArray): Rgb[] {
 
 export async function renderGif(o: GifOptions): Promise<Blob> {
   await document.fonts.ready;
-  const { topN, pins } = o.race.settings;
+  const { pins } = o.race.settings;
+  const topN = o.race.rows;
   const height = chartHeight(topN, CHART_WIDTH);
   const canvas = document.createElement("canvas");
   canvas.width = posterWidth(CHART_WIDTH);

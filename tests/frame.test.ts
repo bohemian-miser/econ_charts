@@ -20,6 +20,7 @@ const settings = (o: Partial<RaceSettings> = {}): RaceSettings => ({
   topN: 2,
   pins: ["AUS", "USA"],
   hidden: new Set(),
+  eligible: null,
   ...o,
 });
 const codes = (f: { rows: { code: string; outside: boolean }[] }, outside: boolean) =>
@@ -55,6 +56,17 @@ describe("keyframe", () => {
 
   it("extends the axis below zero for negative values", () => {
     expect(keyframe(settings({ topN: 5 }), 2000).lo).toBe(-1);
+  });
+});
+
+describe("eligible countries", () => {
+  it("leaves out the rest but keeps pinned countries and global ranks", () => {
+    const f = keyframe(settings({ eligible: new Set(["DEU"]), topN: 5 }), 2000);
+    expect(f.rows.map((r) => [r.code, r.rank])).toEqual([["USA", 1], ["DEU", 3], ["AUS", 4]]);
+  });
+  it("shrinks the chart when fewer countries remain than rows asked for", () => {
+    expect(createRace(settings({ eligible: new Set(["DEU"]), topN: 5 })).rows).toBe(3);
+    expect(createRace(settings({ topN: 2 })).rows).toBe(2);
   });
 });
 

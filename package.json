@@ -9,7 +9,7 @@
     "lint": "eslint",
     "test": "vitest run",
     "e2e": "playwright test",
-    "ingest": "tsx scripts/ingest-countries.ts && tsx scripts/ingest-misery.ts && tsx scripts/ingest-wealth.ts && tsx scripts/write-schema.ts",
+    "ingest": "tsx scripts/ingest-countries.ts && tsx scripts/ingest-misery.ts && tsx scripts/ingest-size.ts && tsx scripts/ingest-wealth.ts && tsx scripts/write-schema.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

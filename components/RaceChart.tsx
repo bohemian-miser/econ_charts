@@ -4,8 +4,9 @@ import { type PointerEvent, useEffect, useMemo, useRef, useState } from "react";
 import type { ChartSpec } from "@/lib/chart-spec";
 import { countryName } from "@/lib/countries";
 import type { Dataset } from "@/lib/dataset";
+import { ANY_SIZE, GDP_STEPS, POPULATION_STEPS, describeSize, eligibleCountries, hasSize, sizes } from "@/lib/country-size";
 import { yearRanges } from "@/lib/format";
-import { byPeak, createRace, standings } from "@/lib/race/frame";
+import { byPeak, canShow, createRace, standings } from "@/lib/race/frame";
 import { chartHeight } from "@/lib/race/paint";
 import { RacePlayer } from "@/lib/race/player";
 import { FILL, PIN_TONES } from "@/lib/race/theme";
@@ -34,6 +35,7 @@ export function RaceChart({ spec, active }: { spec: ChartSpec; active: boolean }
   const [upload, setUpload] = useState<{ data: Dataset; replace: boolean } | null>(null);
   const [pins, setPins] = useState(spec.defaultPins);
   const [hidden, setHidden] = useState<ReadonlySet<string>>(new Set());
+  const [size, setSize] = useState(ANY_SIZE);
   const [topN, setTopN] = useState(15);
   const [speed, setSpeed] = useState(DEFAULT_SPEED);
   const [playing, setPlaying] = useState(false);
@@ -45,11 +47,16 @@ export function RaceChart({ spec, active }: { spec: ChartSpec; active: boolean }
     return upload.replace || !spec.upload ? upload.data : spec.upload.merge(base, upload.data);
   }, [spec, source, upload]);
   const series = useMemo(() => spec.series.map((s) => s.key), [spec]);
+  const eligible = useMemo(() => eligibleCountries(size), [size]);
   const race = useMemo(
-    () => createRace({ dataset, series, topN, pins, hidden }),
-    [dataset, series, topN, pins, hidden],
+    () => createRace({ dataset, series, topN, pins, hidden, eligible }),
+    [dataset, series, topN, pins, hidden, eligible],
   );
-  const countries = useMemo(() => byPeak(dataset, series), [dataset, series]);
+  const everyCountry = useMemo(() => byPeak(dataset, series), [dataset, series]);
+  const countries = useMemo(
+    () => everyCountry.filter((c) => canShow({ pins, eligible, hidden: new Set() }, c.code)),
+    [everyCountry, pins, eligible],
+  );
   const [year, setYear] = useState(race.years[0]);
   const table = useMemo(() => standings(dataset, series, year), [dataset, series, year]);
 
@@ -96,14 +103,17 @@ export function RaceChart({ spec, active }: { spec: ChartSpec; active: boolean }
 
   const options = useMemo(
     () => {
-      const known = new Set(countries.map((c) => c.code));
-      return [...countries, ...pins.filter((c) => !known.has(c)).map((code) => ({ code, name: countryName(code) }))].sort(
+      const known = new Set(everyCountry.map((c) => c.code));
+      return [...everyCountry, ...pins.filter((c) => !known.has(c)).map((code) => ({ code, name: countryName(code) }))].sort(
         (a, b) => a.name.localeCompare(b.name),
       );
     },
-    [countries, pins],
+    [everyCountry, pins],
   );
   const missing = countries.filter((c) => !table.some((r) => r.code === c.code));
+  const listed = new Set(countries.map((c) => c.code));
+  const sizeNote = describeSize(size, pins);
+  const unsized = sizeNote ? everyCountry.filter((c) => !hasSize(c.code, size) && !pins.includes(c.code)) : [];
   const allHidden = countries.every((c) => hidden.has(c.code));
 
   return (
@@ -113,7 +123,7 @@ export function RaceChart({ spec, active }: { spec: ChartSpec; active: boolean }
           <h1 className="text-xl font-semibold tracking-tight">{spec.title}</h1>
           <p className="mt-0.5 text-sm text-neutral-600">{spec.subtitle}</p>
         </div>
-        <GifButton spec={spec} race={race} speed={speed} fontFrom={canvas} />
+        <GifButton spec={spec} race={race} speed={speed} note={sizeNote} fontFrom={canvas} />
       </div>
 
       <div className="mt-4 flex flex-wrap items-end gap-x-4 gap-y-3">
@@ -146,6 +156,28 @@ export function RaceChart({ spec, active }: { spec: ChartSpec; active: boolean }
             ))}
           </select>
         </label>
+        {(
+          [
+            ["Population", "population", POPULATION_STEPS],
+            ["Economy (GDP)", "gdp", GDP_STEPS],
+          ] as const
+        ).map(([label, key, steps]) => (
+          <label key={key} className="text-xs text-neutral-600">
+            <span className="mb-1 block">{label}</span>
+            <select
+              aria-label={label}
+              className={control}
+              value={size[key]}
+              onChange={(e) => setSize({ ...size, [key]: Number(e.target.value) })}
+            >
+              {steps.map(([min, text]) => (
+                <option key={min} value={min}>
+                  {text}
+                </option>
+              ))}
+            </select>
+          </label>
+        ))}
         {spec.datasets.length > 1 && (
           <label className="text-xs text-neutral-600">
             <span className="mb-1 block">Source</span>
@@ -177,7 +209,7 @@ export function RaceChart({ spec, active }: { spec: ChartSpec; active: boolean }
         <div className="min-w-0">
           <div
             className="relative"
-            style={{ minHeight: chartHeight(topN, 0) }}
+            style={{ minHeight: chartHeight(race.rows, 0) }}
             onPointerLeave={() => setHover((h) => (h?.held ? h : null))}
           >
             <canvas
@@ -235,15 +267,26 @@ export function RaceChart({ spec, active }: { spec: ChartSpec; active: boolean }
 
         <CountryPanel
           countries={countries}
+          total={everyCountry.length}
           hidden={hidden}
           pins={pins}
           formatValue={spec.formatValue}
           onToggle={setVisible}
-          onAll={(visible) => setHidden(new Set(visible ? [] : countries.map((c) => c.code)))}
+          onAll={(visible) => setHidden(new Set(visible ? [] : everyCountry.map((c) => c.code)))}
         />
       </div>
 
-      <SourceNotes dataset={dataset} race={race} />
+      <SourceNotes
+        dataset={dataset}
+        race={race}
+        extraSources={sizeNote ? sizes.sources : []}
+        extraNotes={[
+          ...(sizeNote ? [`${sizeNote}.`] : []),
+          ...(unsized.length
+            ? [`Left out for lack of a ${sizes.years[0]} size figure: ${unsized.map((c) => c.name).join(", ")}.`]
+            : []),
+        ]}
+      />
 
       {missing.length > 0 && (
         <details className="mt-3 text-xs text-neutral-600">
@@ -258,7 +301,7 @@ export function RaceChart({ spec, active }: { spec: ChartSpec; active: boolean }
           </p>
         </details>
       )}
-      <DataTable spec={spec} rows={table} year={year} />
+      <DataTable spec={spec} rows={table.filter((r) => listed.has(r.code))} year={year} />
 
       {spec.upload && (
         <UploadPanel

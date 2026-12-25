@@ -127,7 +127,7 @@ export class RacePlayer {
       else frame = blend(this.settle.from, frame, Math.max(p, 0.001));
     }
 
-    const { topN } = this.race.settings;
+    const topN = this.race.rows;
     const height = chartHeight(topN, width);
     const dpr = window.devicePixelRatio || 1;
     const [w, h] = [Math.round(width * dpr), Math.round(height * dpr)];

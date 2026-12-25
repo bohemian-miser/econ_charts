@@ -1,9 +1,7 @@
 /** Fetch unemployment and inflation from the IMF DataMapper and the World Bank. */
 import { type Dataset, type Source, TIMELINE, LAST_YEAR } from "../lib/dataset";
+import { type ByCountry, loadImf } from "./imf";
 import { getJson, readJson, saveDataset, today } from "./shared";
-
-type ByYear = Record<string, number | null>;
-type ByCountry = Record<string, ByYear>;
 
 const known = new Set(readJson<{ code: string }[]>("data/countries.json").map((c) => c.code));
 
@@ -21,38 +19,20 @@ function toDataset(
   return { ...meta, years, series: { unemployment: pick(unemployment), inflation: pick(inflation) } };
 }
 
-const IMF = "https://www.imf.org/external/datamapper/api/v1";
-/** DataMapper codes that differ from the ones in data/countries.json. */
-const IMF_CODES: Record<string, string> = { UVK: "XKX", WBG: "PSE" };
-
 async function imf() {
-  const { indicators } = await getJson<{
-    indicators: Record<string, { label: string; source: string; "last-modified": string }>;
-  }>(`${IMF}/indicators`);
-  const load = async (id: string) => {
-    const { values } = await getJson<{ values: Record<string, ByCountry> }>(`${IMF}/${id}`);
-    return Object.fromEntries(Object.entries(values[id]).map(([c, v]) => [IMF_CODES[c] ?? c, v]));
-  };
-  const source = (id: string): Source => ({
-    name: `IMF ${indicators[id].source}, ${indicators[id].label.toLowerCase()}`,
-    code: id,
-    url: `https://www.imf.org/external/datamapper/${id}@WEO`,
-    lastUpdated: indicators[id]["last-modified"].slice(0, 10),
-    retrieved: today(),
-  });
-  const [u, i] = await Promise.all([load("LUR"), load("PCPIPCH")]);
+  const [u, i] = await loadImf(["LUR", "PCPIPCH"]);
   return toDataset(
     {
       id: "misery-imf",
       label: "IMF",
-      sources: [source("LUR"), source("PCPIPCH")],
+      sources: [u.source, i.source],
       notes: [
         `${LAST_YEAR} figures are IMF projections. For some countries the most recent earlier years are IMF staff estimates too.`,
       ],
       projectedYears: [LAST_YEAR],
     },
-    u,
-    i,
+    u.values,
+    i.values,
   );
 }
 

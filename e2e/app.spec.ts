@@ -136,6 +136,44 @@ test("wealth: upload, year prompt, errors, remove", async ({ page }) => {
   await expect(p.getByTestId("upload-status")).toContainText("dropped.csv");
 });
 
+test("size filters", async ({ page }) => {
+  await page.goto("/");
+  const p = panel(page, "misery");
+  const height = () => p.locator("canvas").evaluate((c) => c.clientHeight);
+  await settle(page);
+  const full = await height();
+  await p.getByLabel("Population").selectOption({ label: "50M+" });
+  await expect(p.getByRole("switch", { name: "Belarus" })).toHaveCount(0);
+  await expect(p.getByRole("switch", { name: "Australia" })).toBeVisible();
+  await expect(p.getByTestId("sources")).toContainText("NGDPD");
+  await expect(p.getByTestId("sources")).toContainText("population 50M+ (IMF, 2025), plus Australia.");
+  await settle(page);
+  await shot(page, "misery-50m");
+  await expect(await openRow(page, "misery")).toContainText("Türkiye");
+  await p.getByRole("button", { name: "Close" }).click();
+
+  await p.getByLabel("Economy (GDP)").selectOption({ label: "$1T+" });
+  await expect(p.getByRole("switch", { name: "South Africa" })).toHaveCount(0);
+  await p.getByLabel("Population").selectOption({ label: "100M+" });
+  await settle(page);
+  expect(await height()).toBeLessThan(full);
+  await shot(page, "misery-100m-1t");
+  await p.getByRole("button", { name: "Play" }).click();
+  await expect(p.getByRole("slider", { name: "Year" })).toHaveValue("2026", { timeout: 20_000 });
+
+  const download = page.waitForEvent("download", { timeout: 110_000 });
+  await p.getByRole("button", { name: "Make GIF" }).click();
+  if (shots) await (await download).saveAs(`${shots}/filtered.gif`);
+  else await download;
+
+  await p.getByLabel("Population").selectOption("0");
+  await p.getByLabel("Economy (GDP)").selectOption("0");
+  await expect(p.getByRole("switch", { name: "Belarus" })).toHaveCount(1);
+  await expect(p.getByTestId("sources")).not.toContainText("NGDPD");
+  await settle(page);
+  expect(await height()).toBe(full);
+});
+
 for (const id of ["misery", "wealth"])
   test(`${id}: GIF downloads`, async ({ page }) => {
     await page.goto(`/#${id}`);

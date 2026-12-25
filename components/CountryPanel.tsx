@@ -4,6 +4,8 @@ import { control } from "./styles";
 
 interface Props {
   countries: { code: string; name: string; peak: number; year: number }[];
+  /** How many there are before the size filters. */
+  total: number;
   hidden: ReadonlySet<string>;
   pins: readonly [string, string];
   formatValue(v: number): string;
@@ -11,7 +13,7 @@ interface Props {
   onAll(visible: boolean): void;
 }
 
-export function CountryPanel({ countries, hidden, pins, formatValue, onToggle, onAll }: Props) {
+export function CountryPanel({ countries, total, hidden, pins, formatValue, onToggle, onAll }: Props) {
   const [query, setQuery] = useState("");
   const q = query.trim().toLowerCase();
   const matches = countries.filter((c) => c.name.toLowerCase().includes(q));
@@ -36,7 +38,9 @@ export function CountryPanel({ countries, hidden, pins, formatValue, onToggle, o
         onChange={(e) => setQuery(e.target.value)}
         className={`${control} mt-2 w-full`}
       />
-      <p className="mt-2 text-[11px] text-neutral-600">Sorted by highest single year</p>
+      <p className="mt-2 text-[11px] text-neutral-600">
+        {countries.length < total && `${countries.length} of ${total}. `}Sorted by highest single year
+      </p>
       <ul className="mt-1 min-h-0 flex-1 overflow-y-auto pr-1">
         {matches.map((c) => {
           const pin = pins.indexOf(c.code);

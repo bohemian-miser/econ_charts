@@ -9,6 +9,9 @@ Bar chart races built with Next.js and TypeScript, published at
 | | World Bank `SL.UEM.TOTL.ZS`, `FP.CPI.TOTL.ZG` | 2000–2025 |
 | Median wealth per adult | UBS / Credit Suisse Global Wealth Databook 2023, Table 2-2 | 2000–2022 |
 
+The population and GDP filters use IMF `LP` and `NGDPD` for 2025, whatever year is on screen, so that countries don't
+come and go during playback. The two compared countries are never filtered out.
+
 ```sh
 npm install
 npm run dev      # http://localhost:3000

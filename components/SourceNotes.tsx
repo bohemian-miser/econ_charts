@@ -1,4 +1,4 @@
-import { type Dataset, TIMELINE } from "@/lib/dataset";
+import { type Dataset, type Source, TIMELINE } from "@/lib/dataset";
 import { yearRanges } from "@/lib/format";
 import type { Race } from "@/lib/race/frame";
 
@@ -20,11 +20,19 @@ export function credits(d: Dataset): string[] {
   });
 }
 
-export function SourceNotes({ dataset, race }: { dataset: Dataset; race: Race }) {
-  const notes = [gapNote(race), mixNote(dataset), ...dataset.notes].filter((n) => n !== null);
+interface Props {
+  dataset: Dataset;
+  race: Race;
+  /** Sources behind the filters in use, and what those filters left out. */
+  extraSources: Source[];
+  extraNotes: string[];
+}
+
+export function SourceNotes({ dataset, race, extraSources, extraNotes }: Props) {
+  const notes = [...extraNotes, gapNote(race), mixNote(dataset), ...dataset.notes].filter((n) => n !== null);
   return (
     <div className="mt-5 border-t border-neutral-200 pt-3 text-xs leading-relaxed text-neutral-600" data-testid="sources">
-      {dataset.sources.map((s) => (
+      {[...dataset.sources, ...extraSources].map((s) => (
         <p key={s.name + s.code}>
           Source:{" "}
           {s.url ? (

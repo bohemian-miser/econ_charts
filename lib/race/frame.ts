@@ -9,7 +9,12 @@ export interface RaceSettings {
   topN: number;
   pins: readonly [string, string];
   hidden: ReadonlySet<string>;
+  /** Countries that may appear; null for all. Pinned countries always may. */
+  eligible: ReadonlySet<string> | null;
 }
+
+export const canShow = (s: Pick<RaceSettings, "pins" | "hidden" | "eligible">, code: string) =>
+  !s.hidden.has(code) && (!s.eligible || s.eligible.has(code) || s.pins.includes(code));
 
 export interface Row {
   code: string;
@@ -22,7 +27,7 @@ export interface Row {
   values: number[] | null;
   /** The source's own figure for `Frame.year`. Text is always taken from here. */
   actual: number | null;
-  /** Position among every country with data that year, hidden ones included. */
+  /** Position among every country with data that year, shown or not. */
   rank: number | null;
   /** Drawn below the dashed line. */
   outside: boolean;
@@ -65,7 +70,7 @@ export function standings(d: Dataset, series: readonly string[], year: number): 
 }
 
 export function keyframe(s: RaceSettings, year: number): Frame {
-  const shown = standings(s.dataset, s.series, year).filter((c) => !s.hidden.has(c.code));
+  const shown = standings(s.dataset, s.series, year).filter((c) => canShow(s, c.code));
   const toRow = (c: Standing, slot: number, outside: boolean): Row => {
     const pin = s.pins.indexOf(c.code);
     return {
@@ -178,6 +183,8 @@ export function blend(a: Frame, b: Frame, p: number): Frame {
 
 export interface Race {
   settings: RaceSettings;
+  /** Bars above the line: `topN`, or fewer when filters leave fewer countries. */
+  rows: number;
   years: number[];
   /** `position` is an index into `years`; fractions fall between two of them. */
   at(position: number): Frame;
@@ -185,14 +192,20 @@ export interface Race {
 
 export function createRace(settings: RaceSettings): Race {
   const years = yearsWithData(settings.dataset, settings.series);
+  const most = Math.max(
+    1,
+    ...years.map((y) => standings(settings.dataset, settings.series, y).filter((c) => canShow(settings, c.code)).length),
+  );
+  const rows = Math.min(settings.topN, most);
   const cache = new Map<number, Frame>();
   const key = (i: number) => {
     let f = cache.get(i);
-    if (!f) cache.set(i, (f = keyframe(settings, years[i])));
+    if (!f) cache.set(i, (f = keyframe({ ...settings, topN: rows }, years[i])));
     return f;
   };
   return {
     settings,
+    rows,
     years,
     at(position) {
       const t = Math.min(Math.max(position, 0), years.length - 1);
