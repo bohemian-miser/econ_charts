@@ -1,0 +1,3773 @@
+Market,Year,Median wealth per adult (USD),Estimation method
+Albania,2000,3315,Regression
+Algeria,2000,1104,Regression
+Angola,2000,171,Regression
+Antigua and Barbuda,2000,2756,Regression
+Argentina,2000,2974,Regression
+Armenia,2000,984,Regression
+Aruba,2000,9173,Regression
+Australia,2000,55537,Original data
+Austria,2000,31114,Original data
+Azerbaijan,2000,667,Regression
+Bahamas,2000,2359,Regression
+Bahrain,2000,4088,Regression
+Bangladesh,2000,484,Regression
+Barbados,2000,11449,Regression
+Belarus,2000,1075,Regression
+Belgium,2000,77323,Original data
+Belize,2000,2590,Regression
+Benin,2000,252,Regression
+Bolivia,2000,574,Regression
+Bosnia and Herzegovina,2000,3368,Regression
+Botswana,2000,1022,Regression
+Brazil,2000,1080,Original Update
+Brunei,2000,3241,Regression
+Bulgaria,2000,1891,Original Update
+Burkina Faso,2000,101,Regression
+Burundi,2000,89,Regression
+Cambodia,2000,277,Regression
+Cameroon,2000,291,Regression
+Canada,2000,34891,Original data
+Central African Republic,2000,61,Regression
+Chad,2000,69,Regression
+Chile,2000,5362,Original data
+Mainland China,2000,1984,Original data
+Colombia,2000,1163,Original data
+Comoros,2000,714,Regression
+"Congo, Dem. Rep.",2000,143,Regression
+"Congo, Rep.",2000,115,Regression
+Costa Rica,2000,3079,Regression
+Croatia,2000,7957,Original Update
+Cyprus,2000,22607,Original Update
+Czechia,2000,7565,Original data
+Denmark,2000,45878,Original data
+Djibouti,2000,477,Regression
+Dominica,2000,2186,Regression
+Ecuador,2000,850,Regression
+Egypt,2000,1838,Regression
+El Salvador,2000,2450,Regression
+Equatorial Guinea,2000,324,Regression
+Eritrea,2000,156,Regression
+Estonia,2000,7614,Original data
+Ethiopia,2000,58,Regression
+Fiji,2000,2206,Regression
+Finland,2000,38696,Original data
+France,2000,48471,Original data
+Gabon,2000,2056,Regression
+Gambia,2000,499,Regression
+Georgia,2000,994,Regression
+Germany,2000,14902,Original data
+Ghana,2000,154,Regression
+Greece,2000,30379,Original data
+Grenada,2000,2228,Regression
+Guinea,2000,125,Regression
+Guinea-Bissau,2000,180,Regression
+Guyana,2000,416,Regression
+Haiti,2000,414,Regression
+Hong Kong SAR,2000,62067,Regression
+Hungary,2000,5347,Original data
+Iceland,2000,113206,Original Update
+India,2000,828,Original data
+Indonesia,2000,697,Original data
+Iran,2000,674,Regression
+Ireland,2000,47788,Original Update
+Israel,2000,27024,Original Update
+Italy,2000,72558,Original data
+Jamaica,2000,2216,Regression
+Japan,2000,86837,Original data
+Jordan,2000,3100,Regression
+Kazakhstan,2000,1144,Original Update
+Kenya,2000,222,Regression
+Korea,2000,20411,Original data
+Kuwait,2000,7761,Regression
+Kyrgyzstan,2000,319,Regression
+Laos,2000,299,Regression
+Latvia,2000,3652,Original data
+Lesotho,2000,162,Regression
+Liberia,2000,308,Regression
+Libya,2000,4885,Regression
+Lithuania,2000,3999,Original data
+Luxembourg,2000,113038,Original data
+Madagascar,2000,227,Regression
+Malawi,2000,70,Regression
+Malaysia,2000,1972,Regression
+Maldives,2000,1924,Regression
+Mali,2000,103,Regression
+Malta,2000,28185,Original data
+Mauritania,2000,395,Regression
+Mauritius,2000,5360,Regression
+Mexico,2000,4199,Original data
+Moldova,2000,479,Regression
+Mongolia,2000,387,Regression
+Montenegro,2000,3104,Regression
+Morocco,2000,1613,Regression
+Mozambique,2000,82,Regression
+Myanmar,2000,708,Regression
+Namibia,2000,1110,Regression
+Nepal,2000,239,Regression
+Netherlands,2000,37501,Original data
+New Zealand,2000,33463,Original data
+Nicaragua,2000,1206,Regression
+Niger,2000,67,Regression
+Nigeria,2000,94,Regression
+Norway,2000,21585,Original data
+Oman,2000,8550,Regression
+Pakistan,2000,518,Regression
+Panama,2000,2544,Regression
+Papua New Guinea,2000,461,Regression
+Paraguay,2000,829,Regression
+Peru,2000,1199,Regression
+Philippines,2000,699,Regression
+Poland,2000,5133,Original data
+Portugal,2000,23140,Original data
+Qatar,2000,23197,Regression
+Romania,2000,1967,Original data
+Russia,2000,653,Original Update
+Rwanda,2000,82,Regression
+Samoa,2000,1288,Regression
+Sao Tome and Principe,2000,875,Regression
+Saudi Arabia,2000,4601,Regression
+Senegal,2000,549,Regression
+Serbia,2000,1072,Regression
+Seychelles,2000,5846,Regression
+Sierra Leone,2000,28,Regression
+Singapore,2000,35769,Original data
+Slovakia,2000,10621,Original data
+Slovenia,2000,21391,Original data
+Solomon Islands,2000,1783,Regression
+South Africa,2000,2674,Original data
+Spain,2000,39596,Original data
+Sri Lanka,2000,1293,Regression
+St. Lucia,2000,2352,Regression
+St. Vincent and the Grenadines,2000,1345,Regression
+Suriname,2000,753,Regression
+Sweden,2000,24616,Original data
+Switzerland,2000,40736,Original data
+Syria,2000,1942,Regression
+Taiwan,2000,42853,Original data
+Tajikistan,2000,163,Regression
+Tanzania,2000,202,Regression
+Thailand,2000,2246,Original Update
+Togo,2000,150,Regression
+Tonga,2000,5327,Regression
+Trinidad and Tobago,2000,3371,Regression
+Tunisia,2000,3373,Regression
+Turkey,2000,4058,Original Update
+Uganda,2000,82,Regression
+United Arab Emirates,2000,19779,Regression
+United Kingdom,2000,64152,Original data
+United States,2000,46479,Original data
+Uruguay,2000,5974,Original Update
+Vanuatu,2000,2480,Regression
+Venezuela,2000,2289,Regression
+Vietnam,2000,641,Regression
+Yemen,2000,470,Regression
+Zambia,2000,103,Regression
+Albania,2001,3446,Regression
+Algeria,2001,1012,Regression
+Angola,2001,79,Regression
+Antigua and Barbuda,2001,2479,Regression
+Argentina,2001,4654,Regression
+Armenia,2001,952,Regression
+Aruba,2001,8659,Regression
+Australia,2001,58509,Original data
+Austria,2001,30064,Original data
+Azerbaijan,2001,606,Regression
+Bahamas,2001,3004,Regression
+Bahrain,2001,4257,Regression
+Bangladesh,2001,537,Regression
+Barbados,2001,9756,Regression
+Belarus,2001,938,Regression
+Belgium,2001,76591,Original data
+Belize,2001,2464,Regression
+Benin,2001,259,Regression
+Bolivia,2001,519,Regression
+Bosnia and Herzegovina,2001,4033,Regression
+Botswana,2001,961,Regression
+Brazil,2001,1483,Original Update
+Brunei,2001,3223,Regression
+Bulgaria,2001,2156,Original Update
+Burkina Faso,2001,110,Regression
+Burundi,2001,83,Regression
+Cambodia,2001,273,Regression
+Cameroon,2001,283,Regression
+Canada,2001,33580,Original data
+Central African Republic,2001,58,Regression
+Chad,2001,86,Regression
+Chile,2001,5523,Original data
+Mainland China,2001,2951,Original data
+Colombia,2001,1046,Original data
+Comoros,2001,815,Regression
+"Congo, Dem. Rep.",2001,50,Regression
+"Congo, Rep.",2001,129,Regression
+Costa Rica,2001,3075,Regression
+Croatia,2001,9435,Original data
+Cyprus,2001,19697,Original Update
+Czechia,2001,8603,Original data
+Denmark,2001,42464,Original data
+Djibouti,2001,486,Regression
+Dominica,2001,2071,Regression
+Ecuador,2001,1441,Regression
+Egypt,2001,1383,Regression
+El Salvador,2001,2285,Regression
+Equatorial Guinea,2001,292,Regression
+Eritrea,2001,129,Regression
+Estonia,2001,7966,Original data
+Ethiopia,2001,56,Regression
+Fiji,2001,1923,Regression
+Finland,2001,38749,Original data
+France,2001,48430,Original data
+Gabon,2001,2196,Regression
+Gambia,2001,356,Regression
+Georgia,2001,826,Regression
+Germany,2001,14088,Original data
+Ghana,2001,173,Regression
+Greece,2001,33753,Original data
+Grenada,2001,2327,Regression
+Guinea,2001,115,Regression
+Guinea-Bissau,2001,202,Regression
+Guyana,2001,429,Regression
+Haiti,2001,343,Regression
+Hong Kong SAR,2001,60132,Regression
+Hungary,2001,6253,Original data
+Iceland,2001,88772,Original Update
+India,2001,854,Original data
+Indonesia,2001,760,Original Update
+Iran,2001,374,Regression
+Ireland,2001,47360,Original data
+Israel,2001,30783,Original data
+Italy,2001,54341,Original data
+Jamaica,2001,2224,Regression
+Japan,2001,81798,Original data
+Jordan,2001,2969,Regression
+Kazakhstan,2001,1299,Original Update
+Kenya,2001,212,Regression
+Korea,2001,20358,Original data
+Kuwait,2001,9070,Regression
+Kyrgyzstan,2001,317,Regression
+Laos,2001,257,Regression
+Latvia,2001,3157,Original data
+Lesotho,2001,131,Regression
+Liberia,2001,552,Regression
+Libya,2001,4182,Regression
+Lithuania,2001,3916,Original data
+Luxembourg,2001,116999,Original data
+Madagascar,2001,246,Regression
+Malawi,2001,80,Regression
+Malaysia,2001,1307,Regression
+Maldives,2001,1396,Regression
+Mali,2001,115,Regression
+Malta,2001,26907,Original data
+Mauritania,2001,384,Regression
+Mauritius,2001,4728,Regression
+Mexico,2001,5147,Original data
+Moldova,2001,510,Regression
+Mongolia,2001,386,Regression
+Montenegro,2001,3631,Regression
+Morocco,2001,1437,Regression
+Mozambique,2001,70,Regression
+Myanmar,2001,611,Regression
+Namibia,2001,1097,Regression
+Nepal,2001,252,Regression
+Netherlands,2001,38319,Original data
+New Zealand,2001,27044,Original data
+Nicaragua,2001,1238,Regression
+Niger,2001,77,Regression
+Nigeria,2001,113,Regression
+Norway,2001,23380,Original data
+Oman,2001,7769,Regression
+Pakistan,2001,565,Regression
+Panama,2001,2547,Regression
+Papua New Guinea,2001,293,Regression
+Paraguay,2001,756,Regression
+Peru,2001,1166,Regression
+Philippines,2001,516,Regression
+Poland,2001,5597,Original data
+Portugal,2001,24753,Original data
+Qatar,2001,17176,Regression
+Romania,2001,2117,Original data
+Russia,2001,685,Original Update
+Rwanda,2001,75,Regression
+Samoa,2001,1288,Regression
+Sao Tome and Principe,2001,920,Regression
+Saudi Arabia,2001,5826,Regression
+Senegal,2001,580,Regression
+Serbia,2001,2344,Regression
+Seychelles,2001,5945,Regression
+Sierra Leone,2001,50,Regression
+Singapore,2001,35650,Original data
+Slovakia,2001,10886,Original data
+Slovenia,2001,22515,Original data
+Solomon Islands,2001,1696,Regression
+South Africa,2001,1850,Original data
+Spain,2001,43909,Original data
+Sri Lanka,2001,1033,Regression
+St. Lucia,2001,1998,Regression
+St. Vincent and the Grenadines,2001,1361,Regression
+Suriname,2001,562,Regression
+Sweden,2001,22480,Original data
+Switzerland,2001,39152,Original data
+Syria,2001,1689,Regression
+Taiwan,2001,42174,Original data
+Tajikistan,2001,225,Regression
+Tanzania,2001,193,Regression
+Thailand,2001,2113,Original Update
+Togo,2001,150,Regression
+Tonga,2001,4057,Regression
+Trinidad and Tobago,2001,2768,Regression
+Tunisia,2001,3327,Regression
+Turkey,2001,2185,Original Update
+Uganda,2001,82,Regression
+United Arab Emirates,2001,25105,Regression
+United Kingdom,2001,66017,Original data
+United States,2001,49121,Original data
+Uruguay,2001,5497,Original Update
+Vanuatu,2001,2054,Regression
+Venezuela,2001,2345,Regression
+Vietnam,2001,586,Regression
+Yemen,2001,423,Regression
+Zambia,2001,112,Regression
+Albania,2002,4199,Regression
+Algeria,2002,1257,Regression
+Angola,2002,114,Regression
+Antigua and Barbuda,2002,3408,Regression
+Argentina,2002,1420,Regression
+Armenia,2002,1230,Regression
+Aruba,2002,13425,Regression
+Australia,2002,78040,Original data
+Austria,2002,39615,Original data
+Azerbaijan,2002,803,Regression
+Bahamas,2002,4308,Regression
+Bahrain,2002,6319,Regression
+Bangladesh,2002,563,Regression
+Barbados,2002,17483,Regression
+Belarus,2002,1368,Regression
+Belgium,2002,91261,Original data
+Belize,2002,3725,Regression
+Benin,2002,350,Regression
+Bolivia,2002,817,Regression
+Bosnia and Herzegovina,2002,6365,Regression
+Botswana,2002,1156,Regression
+Brazil,2002,1266,Original Update
+Brunei,2002,3720,Regression
+Bulgaria,2002,2939,Original Update
+Burkina Faso,2002,147,Regression
+Burundi,2002,91,Regression
+Cambodia,2002,366,Regression
+Cameroon,2002,386,Regression
+Canada,2002,35540,Original data
+Central African Republic,2002,72,Regression
+Chad,2002,147,Regression
+Chile,2002,5258,Original data
+Mainland China,2002,2496,Original data
+Colombia,2002,1398,Original data
+Comoros,2002,935,Regression
+"Congo, Dem. Rep.",2002,82,Regression
+"Congo, Rep.",2002,157,Regression
+Costa Rica,2002,5379,Regression
+Croatia,2002,12564,Original data
+Cyprus,2002,27828,Original Update
+Czechia,2002,10940,Original data
+Denmark,2002,48920,Original data
+Djibouti,2002,516,Regression
+Dominica,2002,3297,Regression
+Ecuador,2002,2665,Regression
+Egypt,2002,1039,Regression
+El Salvador,2002,4176,Regression
+Equatorial Guinea,2002,374,Regression
+Eritrea,2002,166,Regression
+Estonia,2002,10170,Original data
+Ethiopia,2002,68,Regression
+Fiji,2002,2228,Regression
+Finland,2002,45545,Original data
+France,2002,62867,Original data
+Gabon,2002,2387,Regression
+Gambia,2002,340,Regression
+Georgia,2002,1060,Regression
+Germany,2002,16295,Original data
+Ghana,2002,246,Regression
+Greece,2002,42217,Original data
+Grenada,2002,4082,Regression
+Guinea,2002,152,Regression
+Guinea-Bissau,2002,235,Regression
+Guyana,2002,653,Regression
+Haiti,2002,372,Regression
+Hong Kong SAR,2002,71963,Regression
+Hungary,2002,8484,Original data
+Iceland,2002,116502,Original Update
+India,2002,1001,Original data
+Indonesia,2002,1083,Original Update
+Iran,2002,1347,Regression
+Ireland,2002,56611,Original data
+Israel,2002,22291,Original data
+Italy,2002,100621,Original data
+Jamaica,2002,4324,Regression
+Japan,2002,90736,Original data
+Jordan,2002,3743,Regression
+Kazakhstan,2002,1435,Original Update
+Kenya,2002,253,Regression
+Korea,2002,25958,Original data
+Kuwait,2002,13427,Regression
+Kyrgyzstan,2002,387,Regression
+Laos,2002,257,Regression
+Latvia,2002,5271,Original data
+Lesotho,2002,139,Regression
+Liberia,2002,434,Regression
+Libya,2002,3904,Regression
+Lithuania,2002,5642,Original data
+Luxembourg,2002,156135,Original data
+Madagascar,2002,283,Regression
+Malawi,2002,97,Regression
+Malaysia,2002,2134,Regression
+Maldives,2002,1860,Regression
+Mali,2002,152,Regression
+Malta,2002,39034,Original data
+Mauritania,2002,447,Regression
+Mauritius,2002,6558,Regression
+Mexico,2002,5629,Original data
+Moldova,2002,606,Regression
+Mongolia,2002,498,Regression
+Montenegro,2002,4776,Regression
+Morocco,2002,1888,Regression
+Mozambique,2002,99,Regression
+Myanmar,2002,776,Regression
+Namibia,2002,1014,Regression
+Nepal,2002,320,Regression
+Netherlands,2002,45618,Original data
+New Zealand,2002,42495,Original data
+Nicaragua,2002,2005,Regression
+Niger,2002,110,Regression
+Nigeria,2002,167,Regression
+Norway,2002,31484,Original data
+Oman,2002,9061,Regression
+Pakistan,2002,559,Regression
+Panama,2002,4699,Regression
+Papua New Guinea,2002,506,Regression
+Paraguay,2002,866,Regression
+Peru,2002,1989,Regression
+Philippines,2002,892,Regression
+Poland,2002,6357,Original data
+Portugal,2002,33832,Original data
+Qatar,2002,22481,Regression
+Romania,2002,2807,Original data
+Russia,2002,662,Original Update
+Rwanda,2002,98,Regression
+Samoa,2002,1730,Regression
+Sao Tome and Principe,2002,1223,Regression
+Saudi Arabia,2002,6752,Regression
+Senegal,2002,762,Regression
+Serbia,2002,3588,Regression
+Seychelles,2002,4301,Regression
+Sierra Leone,2002,69,Regression
+Singapore,2002,49834,Original data
+Slovakia,2002,13844,Original data
+Slovenia,2002,30205,Original data
+Solomon Islands,2002,1438,Regression
+South Africa,2002,3246,Original data
+Spain,2002,63992,Original data
+Sri Lanka,2002,1460,Regression
+St. Lucia,2002,3445,Regression
+St. Vincent and the Grenadines,2002,2113,Regression
+Suriname,2002,1566,Regression
+Sweden,2002,28917,Original data
+Switzerland,2002,48832,Original data
+Syria,2002,1960,Regression
+Taiwan,2002,50723,Original data
+Tajikistan,2002,314,Regression
+Tanzania,2002,251,Regression
+Thailand,2002,2839,Original Update
+Togo,2002,204,Regression
+Tonga,2002,5612,Regression
+Trinidad and Tobago,2002,6119,Regression
+Tunisia,2002,4195,Regression
+Turkey,2002,3262,Original Update
+Uganda,2002,116,Regression
+United Arab Emirates,2002,28644,Regression
+United Kingdom,2002,84510,Original data
+United States,2002,48749,Original data
+Uruguay,2002,4653,Original Update
+Vanuatu,2002,2250,Regression
+Venezuela,2002,2730,Regression
+Vietnam,2002,753,Regression
+Yemen,2002,491,Regression
+Zambia,2002,124,Regression
+Albania,2003,6218,Regression
+Algeria,2003,1375,Regression
+Angola,2003,263,Regression
+Antigua and Barbuda,2003,3811,Regression
+Argentina,2003,2348,Regression
+Armenia,2003,1436,Regression
+Aruba,2003,11379,Regression
+Australia,2003,119235,Original data
+Austria,2003,46345,Original data
+Azerbaijan,2003,834,Regression
+Bahamas,2003,4806,Regression
+Bahrain,2003,5386,Regression
+Bangladesh,2003,677,Regression
+Barbados,2003,11076,Regression
+Belarus,2003,1581,Regression
+Belgium,2003,120635,Original data
+Belize,2003,2768,Regression
+Benin,2003,430,Regression
+Bolivia,2003,541,Regression
+Bosnia and Herzegovina,2003,7743,Regression
+Botswana,2003,1527,Regression
+Brazil,2003,1595,Original Update
+Brunei,2003,5350,Regression
+Bulgaria,2003,4067,Original Update
+Burkina Faso,2003,198,Regression
+Burundi,2003,73,Regression
+Cambodia,2003,448,Regression
+Cameroon,2003,556,Regression
+Canada,2003,47216,Original data
+Central African Republic,2003,79,Regression
+Chad,2003,126,Regression
+Chile,2003,6638,Original data
+Mainland China,2003,3025,Original data
+Colombia,2003,927,Original data
+Comoros,2003,1314,Regression
+"Congo, Dem. Rep.",2003,89,Regression
+"Congo, Rep.",2003,146,Regression
+Costa Rica,2003,3537,Regression
+Croatia,2003,16445,Original data
+Cyprus,2003,36793,Original Update
+Czechia,2003,11809,Original data
+Denmark,2003,62555,Original data
+Djibouti,2003,476,Regression
+Dominica,2003,2479,Regression
+Ecuador,2003,1857,Regression
+Egypt,2003,1082,Regression
+El Salvador,2003,2862,Regression
+Equatorial Guinea,2003,562,Regression
+Eritrea,2003,208,Regression
+Estonia,2003,12683,Original data
+Ethiopia,2003,82,Regression
+Fiji,2003,2950,Regression
+Finland,2003,58650,Original data
+France,2003,85363,Original data
+Gabon,2003,3105,Regression
+Gambia,2003,302,Regression
+Georgia,2003,1199,Regression
+Germany,2003,21493,Original data
+Ghana,2003,303,Regression
+Greece,2003,64227,Original data
+Grenada,2003,3582,Regression
+Guinea,2003,153,Regression
+Guinea-Bissau,2003,253,Regression
+Guyana,2003,412,Regression
+Haiti,2003,198,Regression
+Hong Kong SAR,2003,52966,Regression
+Hungary,2003,9655,Original data
+Iceland,2003,162813,Original data
+India,2003,1151,Original data
+Indonesia,2003,1453,Original Update
+Iran,2003,1909,Regression
+Ireland,2003,76971,Original data
+Israel,2003,34120,Original data
+Italy,2003,114564,Original data
+Jamaica,2003,2636,Regression
+Japan,2003,98878,Original data
+Jordan,2003,3928,Regression
+Kazakhstan,2003,2037,Original Update
+Kenya,2003,307,Regression
+Korea,2003,27429,Original data
+Kuwait,2003,15318,Regression
+Kyrgyzstan,2003,578,Regression
+Laos,2003,321,Regression
+Latvia,2003,7179,Original data
+Lesotho,2003,231,Regression
+Liberia,2003,552,Regression
+Libya,2003,2996,Regression
+Lithuania,2003,7306,Original data
+Luxembourg,2003,191516,Original data
+Madagascar,2003,376,Regression
+Malawi,2003,106,Regression
+Malaysia,2003,1872,Regression
+Maldives,2003,1984,Regression
+Mali,2003,186,Regression
+Malta,2003,44404,Original data
+Mauritania,2003,501,Regression
+Mauritius,2003,8349,Regression
+Mexico,2003,6143,Original data
+Moldova,2003,806,Regression
+Mongolia,2003,508,Regression
+Montenegro,2003,6790,Regression
+Morocco,2003,2404,Regression
+Mozambique,2003,129,Regression
+Myanmar,2003,801,Regression
+Namibia,2003,1512,Regression
+Nepal,2003,325,Regression
+Netherlands,2003,57644,Original data
+New Zealand,2003,64496,Original data
+Nicaragua,2003,1293,Regression
+Niger,2003,132,Regression
+Nigeria,2003,323,Regression
+Norway,2003,30439,Original data
+Oman,2003,9320,Regression
+Pakistan,2003,660,Regression
+Panama,2003,3007,Regression
+Papua New Guinea,2003,520,Regression
+Paraguay,2003,664,Regression
+Peru,2003,1464,Regression
+Philippines,2003,877,Regression
+Poland,2003,9042,Original data
+Portugal,2003,40526,Original data
+Qatar,2003,31933,Regression
+Romania,2003,3857,Original data
+Russia,2003,711,Original Update
+Rwanda,2003,121,Regression
+Samoa,2003,1973,Regression
+Sao Tome and Principe,2003,1225,Regression
+Saudi Arabia,2003,7742,Regression
+Senegal,2003,908,Regression
+Serbia,2003,4635,Regression
+Seychelles,2003,5279,Regression
+Sierra Leone,2003,84,Regression
+Singapore,2003,41872,Original data
+Slovakia,2003,19304,Original data
+Slovenia,2003,42834,Original data
+Solomon Islands,2003,1048,Regression
+South Africa,2003,4445,Original data
+Spain,2003,88171,Original data
+Sri Lanka,2003,1792,Regression
+St. Lucia,2003,3533,Regression
+St. Vincent and the Grenadines,2003,1865,Regression
+Suriname,2003,1340,Regression
+Sweden,2003,38242,Original data
+Switzerland,2003,54888,Original data
+Syria,2003,1710,Regression
+Taiwan,2003,42407,Original data
+Tajikistan,2003,408,Regression
+Tanzania,2003,268,Regression
+Thailand,2003,3296,Original Update
+Togo,2003,228,Regression
+Tonga,2003,5928,Regression
+Trinidad and Tobago,2003,4364,Regression
+Tunisia,2003,4826,Regression
+Turkey,2003,5886,Original Update
+Uganda,2003,119,Regression
+United Arab Emirates,2003,27680,Regression
+United Kingdom,2003,98920,Original data
+United States,2003,52473,Original data
+Uruguay,2003,3067,Original Update
+Vanuatu,2003,2809,Regression
+Venezuela,2003,1647,Regression
+Vietnam,2003,777,Regression
+Yemen,2003,484,Regression
+Zambia,2003,151,Regression
+Albania,2004,7556,Regression
+Algeria,2004,1706,Regression
+Angola,2004,376,Regression
+Antigua and Barbuda,2004,4972,Regression
+Argentina,2004,3123,Regression
+Armenia,2004,2039,Regression
+Aruba,2004,14316,Regression
+Australia,2004,137550,Original data
+Austria,2004,51618,Original data
+Azerbaijan,2004,1039,Regression
+Bahamas,2004,5119,Regression
+Bahrain,2004,6551,Regression
+Bangladesh,2004,770,Regression
+Barbados,2004,15776,Regression
+Belarus,2004,2004,Regression
+Belgium,2004,140633,Original data
+Belize,2004,3724,Regression
+Benin,2004,469,Regression
+Bolivia,2004,809,Regression
+Bosnia and Herzegovina,2004,8645,Regression
+Botswana,2004,2177,Regression
+Brazil,2004,1813,Original data
+Brunei,2004,6110,Regression
+Bulgaria,2004,5092,Original Update
+Burkina Faso,2004,219,Regression
+Burundi,2004,93,Regression
+Cambodia,2004,580,Regression
+Cameroon,2004,639,Regression
+Canada,2004,54709,Original data
+Central African Republic,2004,97,Regression
+Chad,2004,217,Regression
+Chile,2004,7730,Original data
+Mainland China,2004,3657,Original data
+Colombia,2004,1361,Original data
+Comoros,2004,1408,Regression
+"Congo, Dem. Rep.",2004,102,Regression
+"Congo, Rep.",2004,319,Regression
+Costa Rica,2004,5383,Regression
+Croatia,2004,18420,Original data
+Cyprus,2004,42030,Original data
+Czechia,2004,15422,Original data
+Denmark,2004,78356,Original data
+Djibouti,2004,530,Regression
+Dominica,2004,3247,Regression
+Ecuador,2004,2930,Regression
+Egypt,2004,996,Regression
+El Salvador,2004,4401,Regression
+Equatorial Guinea,2004,1150,Regression
+Eritrea,2004,325,Regression
+Estonia,2004,15811,Original data
+Ethiopia,2004,111,Regression
+Fiji,2004,2927,Regression
+Finland,2004,66131,Original data
+France,2004,105684,Original data
+Gabon,2004,3390,Regression
+Gambia,2004,361,Regression
+Georgia,2004,1653,Regression
+Germany,2004,22259,Original data
+Ghana,2004,343,Regression
+Greece,2004,78423,Original data
+Grenada,2004,3529,Regression
+Guinea,2004,183,Regression
+Guinea-Bissau,2004,297,Regression
+Guyana,2004,662,Regression
+Haiti,2004,271,Regression
+Hong Kong SAR,2004,59640,Regression
+Hungary,2004,11800,Original data
+Iceland,2004,206753,Original data
+India,2004,1461,Original data
+Indonesia,2004,1483,Original Update
+Iran,2004,2501,Regression
+Ireland,2004,85990,Original data
+Israel,2004,36850,Original data
+Italy,2004,138754,Original data
+Jamaica,2004,4379,Regression
+Japan,2004,101275,Original data
+Jordan,2004,4889,Regression
+Kazakhstan,2004,1598,Original Update
+Kenya,2004,334,Regression
+Korea,2004,33743,Original data
+Kuwait,2004,17502,Regression
+Kyrgyzstan,2004,656,Regression
+Laos,2004,382,Regression
+Latvia,2004,8613,Original data
+Lesotho,2004,261,Regression
+Liberia,2004,466,Regression
+Libya,2004,3858,Regression
+Lithuania,2004,9197,Original data
+Luxembourg,2004,208116,Original data
+Madagascar,2004,263,Regression
+Malawi,2004,135,Regression
+Malaysia,2004,2293,Regression
+Maldives,2004,1998,Regression
+Mali,2004,219,Regression
+Malta,2004,52687,Original data
+Mauritania,2004,534,Regression
+Mauritius,2004,10114,Regression
+Mexico,2004,5068,Original data
+Moldova,2004,1178,Regression
+Mongolia,2004,623,Regression
+Montenegro,2004,7696,Regression
+Morocco,2004,2911,Regression
+Mozambique,2004,160,Regression
+Myanmar,2004,929,Regression
+Namibia,2004,1772,Regression
+Nepal,2004,499,Regression
+Netherlands,2004,64229,Original data
+New Zealand,2004,79537,Original data
+Nicaragua,2004,2134,Regression
+Niger,2004,146,Regression
+Nigeria,2004,377,Regression
+Norway,2004,39594,Original data
+Oman,2004,11194,Regression
+Pakistan,2004,820,Regression
+Panama,2004,4898,Regression
+Papua New Guinea,2004,524,Regression
+Paraguay,2004,1353,Regression
+Peru,2004,2323,Regression
+Philippines,2004,904,Regression
+Poland,2004,6498,Original data
+Portugal,2004,49632,Original data
+Qatar,2004,45628,Regression
+Romania,2004,5390,Original data
+Russia,2004,1312,Original Update
+Rwanda,2004,149,Regression
+Samoa,2004,2206,Regression
+Sao Tome and Principe,2004,1121,Regression
+Saudi Arabia,2004,7941,Regression
+Senegal,2004,1005,Regression
+Serbia,2004,5442,Regression
+Seychelles,2004,10527,Regression
+Sierra Leone,2004,83,Regression
+Singapore,2004,39193,Original data
+Slovakia,2004,23500,Original data
+Slovenia,2004,48555,Original data
+Solomon Islands,2004,1145,Regression
+South Africa,2004,6514,Original data
+Spain,2004,114026,Original data
+Sri Lanka,2004,2113,Regression
+St. Lucia,2004,4466,Regression
+St. Vincent and the Grenadines,2004,2708,Regression
+Suriname,2004,2045,Regression
+Sweden,2004,43178,Original data
+Switzerland,2004,61723,Original data
+Syria,2004,2482,Regression
+Taiwan,2004,56224,Original data
+Tajikistan,2004,658,Regression
+Tanzania,2004,295,Regression
+Thailand,2004,3539,Original Update
+Togo,2004,248,Regression
+Tonga,2004,7328,Regression
+Trinidad and Tobago,2004,7693,Regression
+Tunisia,2004,5401,Regression
+Turkey,2004,7356,Original Update
+Uganda,2004,175,Regression
+United Arab Emirates,2004,25158,Regression
+United Kingdom,2004,118076,Original data
+United States,2004,58877,Original data
+Uruguay,2004,5802,Original Update
+Vanuatu,2004,2782,Regression
+Venezuela,2004,3335,Regression
+Vietnam,2004,987,Regression
+Yemen,2004,575,Regression
+Zambia,2004,182,Regression
+Albania,2005,7388,Regression
+Algeria,2005,1617,Regression
+Angola,2005,537,Regression
+Antigua and Barbuda,2005,5320,Regression
+Argentina,2005,3594,Regression
+Armenia,2005,2282,Regression
+Aruba,2005,14121,Regression
+Australia,2005,124761,Original data
+Austria,2005,46229,Original data
+Azerbaijan,2005,1233,Regression
+Bahamas,2005,5266,Regression
+Bahrain,2005,5993,Regression
+Bangladesh,2005,581,Regression
+Barbados,2005,17867,Regression
+Belarus,2005,2498,Regression
+Belgium,2005,123778,Original data
+Belize,2005,3282,Regression
+Benin,2005,537,Regression
+Bolivia,2005,780,Regression
+Bosnia and Herzegovina,2005,8688,Regression
+Botswana,2005,2101,Regression
+Brazil,2005,2250,Original data
+Brunei,2005,6044,Regression
+Bulgaria,2005,5397,Original Update
+Burkina Faso,2005,238,Regression
+Burundi,2005,113,Regression
+Cambodia,2005,572,Regression
+Cameroon,2005,628,Regression
+Canada,2005,60615,Original data
+Central African Republic,2005,98,Regression
+Chad,2005,267,Regression
+Chile,2005,9855,Original data
+Mainland China,2005,4514,Original data
+Colombia,2005,1952,Original data
+Comoros,2005,1201,Regression
+"Congo, Dem. Rep.",2005,123,Regression
+"Congo, Rep.",2005,328,Regression
+Costa Rica,2005,5297,Regression
+Croatia,2005,18728,Original data
+Cyprus,2005,40539,Original data
+Czechia,2005,9555,Original data
+Denmark,2005,88167,Original data
+Djibouti,2005,525,Regression
+Dominica,2005,3816,Regression
+Ecuador,2005,2784,Regression
+Egypt,2005,1575,Regression
+El Salvador,2005,4183,Regression
+Equatorial Guinea,2005,1289,Regression
+Eritrea,2005,280,Regression
+Estonia,2005,17940,Original data
+Ethiopia,2005,150,Regression
+Fiji,2005,2609,Regression
+Finland,2005,61717,Original data
+France,2005,102398,Original data
+Gabon,2005,2981,Regression
+Gambia,2005,332,Regression
+Georgia,2005,1684,Regression
+Germany,2005,19892,Original data
+Ghana,2005,467,Regression
+Greece,2005,60745,Original data
+Grenada,2005,4992,Regression
+Guinea,2005,140,Regression
+Guinea-Bissau,2005,312,Regression
+Guyana,2005,719,Regression
+Haiti,2005,248,Regression
+Hong Kong SAR,2005,55568,Regression
+Hungary,2005,11270,Original data
+Iceland,2005,251400,Original data
+India,2005,1083,Original data
+Indonesia,2005,1476,Original Update
+Iran,2005,2408,Regression
+Ireland,2005,84645,Original data
+Israel,2005,23983,Original data
+Italy,2005,121483,Original data
+Jamaica,2005,4278,Regression
+Japan,2005,95654,Original data
+Jordan,2005,4891,Regression
+Kazakhstan,2005,1023,Original Update
+Kenya,2005,402,Regression
+Korea,2005,41758,Original data
+Kuwait,2005,18149,Regression
+Kyrgyzstan,2005,650,Regression
+Laos,2005,329,Regression
+Latvia,2005,9732,Original data
+Lesotho,2005,261,Regression
+Liberia,2005,495,Regression
+Libya,2005,3751,Regression
+Lithuania,2005,9571,Original data
+Luxembourg,2005,192190,Original data
+Madagascar,2005,348,Regression
+Malawi,2005,145,Regression
+Malaysia,2005,2229,Regression
+Maldives,2005,2218,Regression
+Mali,2005,257,Regression
+Malta,2005,44387,Original data
+Mauritania,2005,525,Regression
+Mauritius,2005,9983,Regression
+Mexico,2005,9042,Original data
+Moldova,2005,1347,Regression
+Mongolia,2005,555,Regression
+Montenegro,2005,7214,Regression
+Morocco,2005,2848,Regression
+Mozambique,2005,171,Regression
+Myanmar,2005,754,Regression
+Namibia,2005,1737,Regression
+Nepal,2005,480,Regression
+Netherlands,2005,58355,Original data
+New Zealand,2005,88150,Original data
+Nicaragua,2005,1948,Regression
+Niger,2005,166,Regression
+Nigeria,2005,473,Regression
+Norway,2005,41382,Original data
+Oman,2005,9385,Regression
+Pakistan,2005,733,Regression
+Panama,2005,4333,Regression
+Papua New Guinea,2005,588,Regression
+Paraguay,2005,1267,Regression
+Peru,2005,2211,Regression
+Philippines,2005,1057,Regression
+Poland,2005,9787,Original data
+Portugal,2005,42496,Original data
+Qatar,2005,46190,Regression
+Romania,2005,7378,Original data
+Russia,2005,1522,Original Update
+Rwanda,2005,213,Regression
+Samoa,2005,2358,Regression
+Sao Tome and Principe,2005,1026,Regression
+Saudi Arabia,2005,6951,Regression
+Senegal,2005,999,Regression
+Serbia,2005,6046,Regression
+Seychelles,2005,10975,Regression
+Sierra Leone,2005,91,Regression
+Singapore,2005,40173,Original data
+Slovakia,2005,20044,Original data
+Slovenia,2005,45591,Original data
+Solomon Islands,2005,1103,Regression
+South Africa,2005,5857,Original data
+Spain,2005,111957,Original data
+Sri Lanka,2005,2216,Regression
+St. Lucia,2005,4735,Regression
+St. Vincent and the Grenadines,2005,2668,Regression
+Suriname,2005,1982,Regression
+Sweden,2005,41626,Original data
+Switzerland,2005,56429,Original data
+Syria,2005,2434,Regression
+Taiwan,2005,43993,Original data
+Tajikistan,2005,592,Regression
+Tanzania,2005,312,Regression
+Thailand,2005,3788,Original data
+Togo,2005,248,Regression
+Tonga,2005,7267,Regression
+Trinidad and Tobago,2005,4743,Regression
+Tunisia,2005,5032,Regression
+Turkey,2005,6644,Original Update
+Uganda,2005,188,Regression
+United Arab Emirates,2005,19061,Regression
+United Kingdom,2005,112302,Original data
+United States,2005,63760,Original data
+Uruguay,2005,6095,Original Update
+Vanuatu,2005,2306,Regression
+Venezuela,2005,3598,Regression
+Vietnam,2005,988,Regression
+Yemen,2005,476,Regression
+Zambia,2005,254,Regression
+Albania,2006,8597,Regression
+Algeria,2006,1725,Regression
+Angola,2006,692,Regression
+Antigua and Barbuda,2006,6159,Regression
+Argentina,2006,4363,Regression
+Armenia,2006,3091,Regression
+Aruba,2006,16611,Regression
+Australia,2006,155632,Original data
+Austria,2006,53888,Original data
+Azerbaijan,2006,2089,Regression
+Bahamas,2006,5602,Regression
+Bahrain,2006,4982,Regression
+Bangladesh,2006,669,Regression
+Barbados,2006,22125,Regression
+Belarus,2006,3266,Regression
+Belgium,2006,145825,Original data
+Belize,2006,3603,Regression
+Benin,2006,597,Regression
+Bolivia,2006,1024,Regression
+Bosnia and Herzegovina,2006,10385,Regression
+Botswana,2006,3017,Regression
+Brazil,2006,2937,Original data
+Brunei,2006,5664,Regression
+Bulgaria,2006,6411,Original data
+Burkina Faso,2006,264,Regression
+Burundi,2006,139,Regression
+Cambodia,2006,656,Regression
+Cameroon,2006,684,Regression
+Canada,2006,67723,Original data
+Central African Republic,2006,108,Regression
+Chad,2006,355,Regression
+Chile,2006,9752,Original data
+Mainland China,2006,3374,Original data
+Colombia,2006,1896,Original data
+Comoros,2006,1370,Regression
+"Congo, Dem. Rep.",2006,163,Regression
+"Congo, Rep.",2006,423,Regression
+Costa Rica,2006,6203,Regression
+Croatia,2006,22776,Original data
+Cyprus,2006,25696,Original data
+Czechia,2006,15184,Original data
+Denmark,2006,127997,Original data
+Djibouti,2006,517,Regression
+Dominica,2006,4352,Regression
+Ecuador,2006,3357,Regression
+Egypt,2006,1676,Regression
+El Salvador,2006,5171,Regression
+Equatorial Guinea,2006,2853,Regression
+Eritrea,2006,296,Regression
+Estonia,2006,24974,Original data
+Ethiopia,2006,213,Regression
+Fiji,2006,2893,Regression
+Finland,2006,75530,Original data
+France,2006,124484,Original data
+Gabon,2006,3307,Regression
+Gambia,2006,334,Regression
+Georgia,2006,2637,Regression
+Germany,2006,24197,Original data
+Ghana,2006,686,Regression
+Greece,2006,110213,Original data
+Grenada,2006,5473,Regression
+Guinea,2006,197,Regression
+Guinea-Bissau,2006,334,Regression
+Guyana,2006,1201,Regression
+Haiti,2006,318,Regression
+Hong Kong SAR,2006,81378,Regression
+Hungary,2006,13214,Original data
+Iceland,2006,224514,Original data
+India,2006,1167,Original data
+Indonesia,2006,1711,Original Update
+Iran,2006,2953,Regression
+Ireland,2006,104801,Original data
+Israel,2006,26756,Original data
+Italy,2006,150305,Original data
+Jamaica,2006,4995,Regression
+Japan,2006,98813,Original data
+Jordan,2006,5871,Regression
+Kazakhstan,2006,2482,Original Update
+Kenya,2006,694,Regression
+Korea,2006,37241,Original data
+Kuwait,2006,18044,Regression
+Kyrgyzstan,2006,835,Regression
+Laos,2006,469,Regression
+Latvia,2006,16839,Original data
+Lesotho,2006,311,Regression
+Liberia,2006,596,Regression
+Libya,2006,4248,Regression
+Lithuania,2006,12238,Original data
+Luxembourg,2006,237149,Original data
+Madagascar,2006,442,Regression
+Malawi,2006,188,Regression
+Malaysia,2006,2969,Regression
+Maldives,2006,2438,Regression
+Mali,2006,283,Regression
+Malta,2006,58803,Original data
+Mauritania,2006,789,Regression
+Mauritius,2006,12131,Regression
+Mexico,2006,9277,Original data
+Moldova,2006,1534,Regression
+Mongolia,2006,796,Regression
+Montenegro,2006,14880,Regression
+Morocco,2006,3420,Regression
+Mozambique,2006,193,Regression
+Myanmar,2006,832,Regression
+Namibia,2006,1966,Regression
+Nepal,2006,580,Regression
+Netherlands,2006,66890,Original data
+New Zealand,2006,95023,Original data
+Nicaragua,2006,2135,Regression
+Niger,2006,182,Regression
+Nigeria,2006,669,Regression
+Norway,2006,56457,Original data
+Oman,2006,11310,Regression
+Pakistan,2006,1008,Regression
+Panama,2006,5230,Regression
+Papua New Guinea,2006,646,Regression
+Paraguay,2006,1793,Regression
+Peru,2006,2682,Regression
+Philippines,2006,1411,Regression
+Poland,2006,9812,Original data
+Portugal,2006,55319,Original data
+Qatar,2006,55971,Regression
+Romania,2006,8996,Original data
+Russia,2006,2079,Original Update
+Rwanda,2006,314,Regression
+Samoa,2006,2509,Regression
+Sao Tome and Principe,2006,974,Regression
+Saudi Arabia,2006,8445,Regression
+Senegal,2006,1203,Regression
+Serbia,2006,8040,Regression
+Seychelles,2006,10631,Regression
+Sierra Leone,2006,110,Regression
+Singapore,2006,47975,Original data
+Slovakia,2006,25683,Original data
+Slovenia,2006,55399,Original data
+Solomon Islands,2006,1335,Regression
+South Africa,2006,6019,Original data
+Spain,2006,133856,Original data
+Sri Lanka,2006,2727,Regression
+St. Lucia,2006,7147,Regression
+St. Vincent and the Grenadines,2006,3436,Regression
+Suriname,2006,1873,Regression
+Sweden,2006,53577,Original data
+Switzerland,2006,63563,Original data
+Syria,2006,2918,Regression
+Taiwan,2006,44605,Original data
+Tajikistan,2006,749,Regression
+Tanzania,2006,356,Regression
+Thailand,2006,4948,Original Update
+Togo,2006,260,Regression
+Tonga,2006,7722,Regression
+Trinidad and Tobago,2006,9578,Regression
+Tunisia,2006,5639,Regression
+Turkey,2006,7241,Original Update
+Uganda,2006,244,Regression
+United Arab Emirates,2006,18538,Regression
+United Kingdom,2006,138541,Original data
+United States,2006,67369,Original data
+Uruguay,2006,6964,Original Update
+Vanuatu,2006,2723,Regression
+Venezuela,2006,4800,Regression
+Vietnam,2006,1252,Regression
+Yemen,2006,529,Regression
+Zambia,2006,438,Regression
+Albania,2007,11961,Regression
+Algeria,2007,2201,Regression
+Angola,2007,837,Regression
+Antigua and Barbuda,2007,8971,Regression
+Argentina,2007,5562,Regression
+Armenia,2007,5235,Regression
+Aruba,2007,19660,Regression
+Australia,2007,182461,Original data
+Austria,2007,62256,Original data
+Azerbaijan,2007,3453,Regression
+Bahamas,2007,5742,Regression
+Bahrain,2007,5058,Regression
+Bangladesh,2007,924,Regression
+Barbados,2007,20842,Regression
+Belarus,2007,4427,Regression
+Belgium,2007,175702,Original data
+Belize,2007,3379,Regression
+Benin,2007,674,Regression
+Bolivia,2007,1264,Regression
+Bosnia and Herzegovina,2007,13136,Regression
+Botswana,2007,3000,Regression
+Brazil,2007,4380,Original data
+Brunei,2007,6433,Regression
+Bulgaria,2007,10528,Original data
+Burkina Faso,2007,316,Regression
+Burundi,2007,136,Regression
+Cambodia,2007,893,Regression
+Cameroon,2007,730,Regression
+Canada,2007,87474,Original data
+Central African Republic,2007,134,Regression
+Chad,2007,416,Regression
+Chile,2007,11026,Original data
+Mainland China,2007,6077,Original data
+Colombia,2007,3069,Original data
+Comoros,2007,1570,Regression
+"Congo, Dem. Rep.",2007,185,Regression
+"Congo, Rep.",2007,708,Regression
+Costa Rica,2007,7850,Regression
+Croatia,2007,29514,Original data
+Cyprus,2007,31931,Original data
+Czechia,2007,17458,Original data
+Denmark,2007,152209,Original data
+Djibouti,2007,525,Regression
+Dominica,2007,5095,Regression
+Ecuador,2007,3735,Regression
+Egypt,2007,2170,Regression
+El Salvador,2007,6473,Regression
+Equatorial Guinea,2007,3726,Regression
+Eritrea,2007,305,Regression
+Estonia,2007,29309,Original data
+Ethiopia,2007,296,Regression
+Fiji,2007,3643,Regression
+Finland,2007,92314,Original data
+France,2007,144492,Original data
+Gabon,2007,3858,Regression
+Gambia,2007,466,Regression
+Georgia,2007,3967,Regression
+Germany,2007,31661,Original data
+Ghana,2007,836,Regression
+Greece,2007,73290,Original data
+Grenada,2007,6951,Regression
+Guinea,2007,518,Regression
+Guinea-Bissau,2007,358,Regression
+Guyana,2007,1981,Regression
+Haiti,2007,379,Regression
+Hong Kong SAR,2007,94479,Regression
+Hungary,2007,15571,Original data
+Iceland,2007,371732,Original data
+India,2007,1859,Original data
+Indonesia,2007,2199,Original Update
+Iran,2007,4545,Regression
+Ireland,2007,123768,Original data
+Israel,2007,32510,Original data
+Italy,2007,159442,Original data
+Jamaica,2007,6361,Regression
+Japan,2007,99589,Original data
+Jordan,2007,7713,Regression
+Kazakhstan,2007,2180,Original Update
+Kenya,2007,865,Regression
+Korea,2007,40613,Original data
+Kuwait,2007,21497,Regression
+Kyrgyzstan,2007,1274,Regression
+Laos,2007,665,Regression
+Latvia,2007,24802,Original data
+Lesotho,2007,405,Regression
+Liberia,2007,961,Regression
+Libya,2007,5963,Regression
+Lithuania,2007,16422,Original data
+Luxembourg,2007,273414,Original data
+Madagascar,2007,623,Regression
+Malawi,2007,198,Regression
+Malaysia,2007,4247,Regression
+Maldives,2007,3515,Regression
+Mali,2007,362,Regression
+Malta,2007,64225,Original data
+Mauritania,2007,761,Regression
+Mauritius,2007,14450,Regression
+Mexico,2007,10910,Original data
+Moldova,2007,2183,Regression
+Mongolia,2007,1103,Regression
+Montenegro,2007,18420,Regression
+Morocco,2007,3874,Regression
+Mozambique,2007,231,Regression
+Myanmar,2007,1133,Regression
+Namibia,2007,2286,Regression
+Nepal,2007,760,Regression
+Netherlands,2007,78113,Original data
+New Zealand,2007,110973,Original data
+Nicaragua,2007,2523,Regression
+Niger,2007,226,Regression
+Nigeria,2007,588,Regression
+Norway,2007,85299,Original data
+Oman,2007,15452,Regression
+Pakistan,2007,1299,Regression
+Panama,2007,6290,Regression
+Papua New Guinea,2007,925,Regression
+Paraguay,2007,2740,Regression
+Peru,2007,3358,Regression
+Philippines,2007,1953,Regression
+Poland,2007,12035,Original data
+Portugal,2007,58910,Original data
+Qatar,2007,67238,Regression
+Romania,2007,13043,Original data
+Russia,2007,2438,Original Update
+Rwanda,2007,466,Regression
+Samoa,2007,4289,Regression
+Sao Tome and Principe,2007,781,Regression
+Saudi Arabia,2007,12037,Regression
+Senegal,2007,1246,Regression
+Serbia,2007,11815,Regression
+Seychelles,2007,9600,Regression
+Sierra Leone,2007,134,Regression
+Singapore,2007,53446,Original data
+Slovakia,2007,33075,Original data
+Slovenia,2007,61869,Original data
+Solomon Islands,2007,1727,Regression
+South Africa,2007,9055,Original data
+Spain,2007,163908,Original data
+Sri Lanka,2007,3488,Regression
+St. Lucia,2007,9155,Regression
+St. Vincent and the Grenadines,2007,3919,Regression
+Suriname,2007,1815,Regression
+Sweden,2007,58467,Original data
+Switzerland,2007,72018,Original data
+Syria,2007,3618,Regression
+Taiwan,2007,64660,Original data
+Tajikistan,2007,1519,Regression
+Tanzania,2007,433,Regression
+Thailand,2007,5741,Original Update
+Togo,2007,198,Regression
+Tonga,2007,9638,Regression
+Trinidad and Tobago,2007,11606,Regression
+Tunisia,2007,6518,Regression
+Turkey,2007,9425,Original Update
+Uganda,2007,328,Regression
+United Arab Emirates,2007,21351,Regression
+United Kingdom,2007,148862,Original data
+United States,2007,65523,Original data
+Uruguay,2007,10034,Original Update
+Vanuatu,2007,3551,Regression
+Venezuela,2007,7082,Regression
+Vietnam,2007,1772,Regression
+Yemen,2007,698,Regression
+Zambia,2007,462,Regression
+Albania,2008,12318,Regression
+Algeria,2008,2269,Regression
+Angola,2008,962,Regression
+Antigua and Barbuda,2008,5968,Regression
+Argentina,2008,8026,Regression
+Armenia,2008,5309,Regression
+Aruba,2008,16858,Regression
+Australia,2008,125327,Original data
+Austria,2008,59724,Original data
+Azerbaijan,2008,4165,Regression
+Bahamas,2008,4411,Regression
+Bahrain,2008,5002,Regression
+Bangladesh,2008,910,Regression
+Barbados,2008,17695,Regression
+Belarus,2008,5534,Regression
+Belgium,2008,166446,Original data
+Belize,2008,2812,Regression
+Benin,2008,706,Regression
+Bolivia,2008,1428,Regression
+Bosnia and Herzegovina,2008,13310,Regression
+Botswana,2008,3022,Regression
+Brazil,2008,4336,Original data
+Brunei,2008,5196,Regression
+Bulgaria,2008,11181,Original data
+Burkina Faso,2008,376,Regression
+Burundi,2008,149,Regression
+Cambodia,2008,888,Regression
+Cameroon,2008,725,Regression
+Canada,2008,64920,Original data
+Central African Republic,2008,148,Regression
+Chad,2008,424,Regression
+Chile,2008,10865,Original data
+Mainland China,2008,8327,Original data
+Colombia,2008,3580,Original data
+Comoros,2008,1572,Regression
+"Congo, Dem. Rep.",2008,210,Regression
+"Congo, Rep.",2008,1065,Regression
+Costa Rica,2008,7504,Regression
+Croatia,2008,29990,Original data
+Cyprus,2008,39955,Original data
+Czechia,2008,18560,Original data
+Denmark,2008,122971,Original data
+Djibouti,2008,436,Regression
+Dominica,2008,5734,Regression
+Ecuador,2008,3662,Regression
+Egypt,2008,2868,Regression
+El Salvador,2008,5500,Regression
+Equatorial Guinea,2008,3705,Regression
+Eritrea,2008,248,Regression
+Estonia,2008,27274,Original data
+Ethiopia,2008,415,Regression
+Fiji,2008,3195,Regression
+Finland,2008,91161,Original data
+France,2008,127575,Original data
+Gabon,2008,3731,Regression
+Gambia,2008,523,Regression
+Georgia,2008,5071,Regression
+Germany,2008,32946,Original data
+Ghana,2008,1222,Regression
+Greece,2008,101155,Original data
+Grenada,2008,6608,Regression
+Guinea,2008,549,Regression
+Guinea-Bissau,2008,393,Regression
+Guyana,2008,2658,Regression
+Haiti,2008,357,Regression
+Hong Kong SAR,2008,75907,Regression
+Hungary,2008,14991,Original data
+Iceland,2008,186130,Original data
+India,2008,1988,Original data
+Indonesia,2008,1482,Original Update
+Iran,2008,4283,Regression
+Ireland,2008,113353,Original data
+Israel,2008,24110,Original data
+Italy,2008,147712,Original data
+Jamaica,2008,6138,Regression
+Japan,2008,125437,Original data
+Jordan,2008,7676,Regression
+Kazakhstan,2008,3363,Original Update
+Kenya,2008,872,Regression
+Korea,2008,45868,Original data
+Kuwait,2008,18296,Regression
+Kyrgyzstan,2008,1630,Regression
+Laos,2008,718,Regression
+Latvia,2008,23641,Original data
+Lesotho,2008,339,Regression
+Liberia,2008,798,Regression
+Libya,2008,5523,Regression
+Lithuania,2008,16564,Original data
+Luxembourg,2008,265878,Original data
+Madagascar,2008,666,Regression
+Malawi,2008,248,Regression
+Malaysia,2008,3277,Regression
+Maldives,2008,3461,Regression
+Mali,2008,474,Regression
+Malta,2008,54598,Original data
+Mauritania,2008,809,Regression
+Mauritius,2008,14641,Regression
+Mexico,2008,9224,Original data
+Moldova,2008,2816,Regression
+Mongolia,2008,1452,Regression
+Montenegro,2008,19355,Regression
+Morocco,2008,3929,Regression
+Mozambique,2008,249,Regression
+Myanmar,2008,1192,Regression
+Namibia,2008,2219,Regression
+Nepal,2008,777,Regression
+Netherlands,2008,91310,Original data
+New Zealand,2008,76992,Original data
+Nicaragua,2008,2495,Regression
+Niger,2008,254,Regression
+Nigeria,2008,575,Regression
+Norway,2008,83397,Original data
+Oman,2008,17414,Regression
+Pakistan,2008,1244,Regression
+Panama,2008,5775,Regression
+Papua New Guinea,2008,1034,Regression
+Paraguay,2008,3423,Regression
+Peru,2008,3292,Regression
+Philippines,2008,1987,Regression
+Poland,2008,16704,Original data
+Portugal,2008,54623,Original data
+Qatar,2008,59282,Regression
+Romania,2008,12941,Original data
+Russia,2008,5757,Original Update
+Rwanda,2008,599,Regression
+Samoa,2008,4190,Regression
+Sao Tome and Principe,2008,868,Regression
+Saudi Arabia,2008,7811,Regression
+Senegal,2008,1292,Regression
+Serbia,2008,11824,Regression
+Seychelles,2008,10909,Regression
+Sierra Leone,2008,142,Regression
+Singapore,2008,97926,Original data
+Slovakia,2008,34856,Original data
+Slovenia,2008,63765,Original data
+Solomon Islands,2008,1811,Regression
+South Africa,2008,6094,Original data
+Spain,2008,150154,Original data
+Sri Lanka,2008,4074,Regression
+St. Lucia,2008,6882,Regression
+St. Vincent and the Grenadines,2008,3306,Regression
+Suriname,2008,2048,Regression
+Sweden,2008,46337,Original data
+Switzerland,2008,76863,Original data
+Syria,2008,3889,Regression
+Taiwan,2008,69803,Original data
+Tajikistan,2008,1817,Regression
+Tanzania,2008,616,Regression
+Thailand,2008,5605,Original Update
+Togo,2008,360,Regression
+Tonga,2008,9864,Regression
+Trinidad and Tobago,2008,9073,Regression
+Tunisia,2008,6362,Regression
+Turkey,2008,12135,Original Update
+Uganda,2008,332,Regression
+United Arab Emirates,2008,17530,Regression
+United Kingdom,2008,95660,Original data
+United States,2008,53788,Original data
+Uruguay,2008,9904,Original Update
+Vanuatu,2008,2850,Regression
+Venezuela,2008,8368,Regression
+Vietnam,2008,2078,Regression
+Yemen,2008,717,Regression
+Zambia,2008,495,Regression
+Albania,2009,12959,Regression
+Algeria,2009,2467,Regression
+Angola,2009,1391,Regression
+Antigua and Barbuda,2009,6495,Regression
+Argentina,2009,8068,Regression
+Armenia,2009,3983,Regression
+Aruba,2009,19362,Regression
+Australia,2009,195617,Original data
+Austria,2009,66748,Original data
+Azerbaijan,2009,3956,Regression
+Bahamas,2009,5138,Regression
+Bahrain,2009,5805,Regression
+Bangladesh,2009,1085,Regression
+Barbados,2009,22291,Regression
+Belarus,2009,4820,Regression
+Belgium,2009,182528,Original data
+Belize,2009,3750,Regression
+Benin,2009,813,Regression
+Bolivia,2009,1945,Regression
+Bosnia and Herzegovina,2009,13540,Regression
+Botswana,2009,4023,Regression
+Brazil,2009,6123,Original data
+Brunei,2009,4975,Regression
+Bulgaria,2009,11923,Original data
+Burkina Faso,2009,516,Regression
+Burundi,2009,196,Regression
+Cambodia,2009,867,Regression
+Cameroon,2009,885,Regression
+Canada,2009,84419,Original data
+Central African Republic,2009,184,Regression
+Chad,2009,420,Regression
+Chile,2009,15402,Original data
+Mainland China,2009,7433,Original data
+Colombia,2009,3198,Original data
+Comoros,2009,2037,Regression
+"Congo, Dem. Rep.",2009,253,Regression
+"Congo, Rep.",2009,1149,Regression
+Costa Rica,2009,9067,Regression
+Croatia,2009,27500,Original data
+Cyprus,2009,41511,Original data
+Czechia,2009,17393,Original data
+Denmark,2009,116613,Original data
+Djibouti,2009,595,Regression
+Dominica,2009,6018,Regression
+Ecuador,2009,4641,Regression
+Egypt,2009,4271,Regression
+El Salvador,2009,7428,Regression
+Equatorial Guinea,2009,5622,Regression
+Eritrea,2009,449,Regression
+Estonia,2009,23566,Original data
+Ethiopia,2009,443,Regression
+Fiji,2009,2767,Regression
+Finland,2009,68566,Original data
+France,2009,127252,Original data
+Gabon,2009,5239,Regression
+Gambia,2009,575,Regression
+Georgia,2009,1455,Regression
+Germany,2009,41437,Original data
+Ghana,2009,1288,Regression
+Greece,2009,103742,Original data
+Grenada,2009,6945,Regression
+Guinea,2009,702,Regression
+Guinea-Bissau,2009,468,Regression
+Guyana,2009,3101,Regression
+Haiti,2009,384,Regression
+Hong Kong SAR,2009,97240,Regression
+Hungary,2009,15652,Original data
+Iceland,2009,152439,Original data
+India,2009,1620,Original data
+Indonesia,2009,2401,Original Update
+Iran,2009,4534,Regression
+Ireland,2009,97371,Original data
+Israel,2009,55514,Original data
+Italy,2009,157032,Original data
+Jamaica,2009,6130,Regression
+Japan,2009,117130,Original data
+Jordan,2009,7586,Regression
+Kazakhstan,2009,1980,Original data
+Kenya,2009,1256,Regression
+Korea,2009,36827,Original data
+Kuwait,2009,17219,Regression
+Kyrgyzstan,2009,1161,Regression
+Laos,2009,685,Regression
+Latvia,2009,16286,Original data
+Lesotho,2009,502,Regression
+Liberia,2009,884,Regression
+Libya,2009,7078,Regression
+Lithuania,2009,13889,Original data
+Luxembourg,2009,255849,Original data
+Madagascar,2009,710,Regression
+Malawi,2009,428,Regression
+Malaysia,2009,4995,Regression
+Maldives,2009,2886,Regression
+Mali,2009,581,Regression
+Malta,2009,68814,Original data
+Mauritania,2009,897,Regression
+Mauritius,2009,18540,Regression
+Mexico,2009,9829,Original data
+Moldova,2009,2456,Regression
+Mongolia,2009,1079,Regression
+Montenegro,2009,25838,Regression
+Morocco,2009,5241,Regression
+Mozambique,2009,299,Regression
+Myanmar,2009,1278,Regression
+Namibia,2009,3412,Regression
+Nepal,2009,697,Regression
+Netherlands,2009,111426,Original data
+New Zealand,2009,106853,Original data
+Nicaragua,2009,3116,Regression
+Niger,2009,331,Regression
+Nigeria,2009,897,Regression
+Norway,2009,113982,Original data
+Oman,2009,16076,Regression
+Pakistan,2009,1293,Regression
+Panama,2009,8172,Regression
+Papua New Guinea,2009,1025,Regression
+Paraguay,2009,3394,Regression
+Peru,2009,4501,Regression
+Philippines,2009,2524,Regression
+Poland,2009,11298,Original data
+Portugal,2009,62222,Original data
+Qatar,2009,56585,Regression
+Romania,2009,6315,Original data
+Russia,2009,1759,Original Update
+Rwanda,2009,799,Regression
+Samoa,2009,3403,Regression
+Sao Tome and Principe,2009,894,Regression
+Saudi Arabia,2009,7475,Regression
+Senegal,2009,1734,Regression
+Serbia,2009,10906,Regression
+Seychelles,2009,11499,Regression
+Sierra Leone,2009,204,Regression
+Singapore,2009,53988,Original data
+Slovakia,2009,33563,Original data
+Slovenia,2009,66425,Original data
+Solomon Islands,2009,1800,Regression
+South Africa,2009,8178,Original data
+Spain,2009,148410,Original data
+Sri Lanka,2009,3892,Regression
+St. Lucia,2009,7509,Regression
+St. Vincent and the Grenadines,2009,3488,Regression
+Suriname,2009,2827,Regression
+Sweden,2009,56372,Original data
+Switzerland,2009,81423,Original data
+Syria,2009,3943,Regression
+Taiwan,2009,47495,Original data
+Tajikistan,2009,1523,Regression
+Tanzania,2009,718,Regression
+Thailand,2009,6231,Original Update
+Togo,2009,438,Regression
+Tonga,2009,9909,Regression
+Trinidad and Tobago,2009,10259,Regression
+Tunisia,2009,7586,Regression
+Turkey,2009,8955,Original data
+Uganda,2009,624,Regression
+United Arab Emirates,2009,17307,Regression
+United Kingdom,2009,113658,Original data
+United States,2009,48505,Original data
+Uruguay,2009,15793,Original Update
+Vanuatu,2009,3188,Regression
+Venezuela,2009,12426,Regression
+Vietnam,2009,2173,Regression
+Yemen,2009,666,Regression
+Zambia,2009,783,Regression
+Albania,2010,11354,Regression
+Algeria,2010,2375,Regression
+Angola,2010,1368,Regression
+Antigua and Barbuda,2010,4892,Regression
+Argentina,2010,8734,Regression
+Armenia,2010,4872,Regression
+Aruba,2010,16134,Regression
+Australia,2010,218890,Original data
+Austria,2010,62592,Original data
+Azerbaijan,2010,4619,Regression
+Bahamas,2010,4673,Regression
+Bahrain,2010,6780,Regression
+Bangladesh,2010,1124,Regression
+Barbados,2010,16381,Regression
+Belarus,2010,5419,Regression
+Belgium,2010,177594,Original data
+Belize,2010,3021,Regression
+Benin,2010,693,Regression
+Bolivia,2010,1654,Regression
+Bosnia and Herzegovina,2010,11660,Regression
+Botswana,2010,4194,Regression
+Brazil,2010,7543,Original data
+Brunei,2010,3975,Regression
+Bulgaria,2010,10642,Original data
+Burkina Faso,2010,460,Regression
+Burundi,2010,184,Regression
+Cambodia,2010,961,Regression
+Cameroon,2010,775,Regression
+Canada,2010,97955,Original data
+Central African Republic,2010,152,Regression
+Chad,2010,492,Regression
+Chile,2010,20021,Original data
+Mainland China,2010,9689,Original data
+Colombia,2010,4171,Original data
+Comoros,2010,1612,Regression
+"Congo, Dem. Rep.",2010,221,Regression
+"Congo, Rep.",2010,1194,Regression
+Costa Rica,2010,8226,Regression
+Croatia,2010,25942,Original data
+Cyprus,2010,41262,Original data
+Czechia,2010,17763,Original data
+Denmark,2010,102211,Original data
+Djibouti,2010,518,Regression
+Dominica,2010,6261,Regression
+Ecuador,2010,3884,Regression
+Egypt,2010,3674,Regression
+El Salvador,2010,6062,Regression
+Equatorial Guinea,2010,4825,Regression
+Eritrea,2010,549,Regression
+Estonia,2010,17523,Original data
+Ethiopia,2010,412,Regression
+Fiji,2010,3129,Regression
+Finland,2010,66410,Original data
+France,2010,125031,Original data
+Gabon,2010,4378,Regression
+Gambia,2010,542,Regression
+Georgia,2010,3004,Regression
+Germany,2010,43842,Original data
+Ghana,2010,1646,Regression
+Greece,2010,83678,Original data
+Grenada,2010,7154,Regression
+Guinea,2010,558,Regression
+Guinea-Bissau,2010,487,Regression
+Guyana,2010,2854,Regression
+Haiti,2010,319,Regression
+Hong Kong SAR,2010,83440,Regression
+Hungary,2010,14635,Original data
+Iceland,2010,147367,Original data
+India,2010,2078,Original data
+Indonesia,2010,2346,Original Update
+Iran,2010,5367,Regression
+Ireland,2010,82124,Original data
+Israel,2010,29665,Original data
+Italy,2010,140855,Original data
+Jamaica,2010,5431,Regression
+Japan,2010,144907,Original data
+Jordan,2010,7619,Regression
+Kazakhstan,2010,3032,Original Update
+Kenya,2010,1286,Regression
+Korea,2010,39224,Original data
+Kuwait,2010,16995,Regression
+Kyrgyzstan,2010,1303,Regression
+Laos,2010,924,Regression
+Latvia,2010,13748,Original data
+Lesotho,2010,572,Regression
+Liberia,2010,829,Regression
+Libya,2010,6367,Regression
+Lithuania,2010,12838,Original data
+Luxembourg,2010,250438,Original data
+Madagascar,2010,669,Regression
+Malawi,2010,447,Regression
+Malaysia,2010,5035,Regression
+Maldives,2010,3678,Regression
+Mali,2010,551,Regression
+Malta,2010,65944,Original data
+Mauritania,2010,847,Regression
+Mauritius,2010,18606,Regression
+Mexico,2010,12465,Original data
+Moldova,2010,3228,Regression
+Mongolia,2010,2291,Regression
+Montenegro,2010,16987,Regression
+Morocco,2010,4337,Regression
+Mozambique,2010,227,Regression
+Myanmar,2010,1303,Regression
+Namibia,2010,3590,Regression
+Nepal,2010,892,Regression
+Netherlands,2010,107564,Original data
+New Zealand,2010,108534,Original data
+Nicaragua,2010,2571,Regression
+Niger,2010,308,Regression
+Nigeria,2010,825,Regression
+Norway,2010,125487,Original data
+Oman,2010,16346,Regression
+Pakistan,2010,1313,Regression
+Panama,2010,6626,Regression
+Papua New Guinea,2010,1217,Regression
+Paraguay,2010,3378,Regression
+Peru,2010,4400,Regression
+Philippines,2010,2093,Regression
+Poland,2010,10639,Original data
+Portugal,2010,49932,Original data
+Qatar,2010,58304,Regression
+Romania,2010,9856,Original data
+Russia,2010,2422,Original Update
+Rwanda,2010,775,Regression
+Samoa,2010,3418,Regression
+Sao Tome and Principe,2010,752,Regression
+Saudi Arabia,2010,8795,Regression
+Senegal,2010,1437,Regression
+Serbia,2010,8604,Regression
+Seychelles,2010,12582,Regression
+Sierra Leone,2010,149,Regression
+Singapore,2010,68221,Original data
+Slovakia,2010,31868,Original data
+Slovenia,2010,58859,Original data
+Solomon Islands,2010,2073,Regression
+South Africa,2010,9428,Original data
+Spain,2010,131673,Original data
+Sri Lanka,2010,5762,Regression
+St. Lucia,2010,7085,Regression
+St. Vincent and the Grenadines,2010,3581,Regression
+Suriname,2010,2186,Regression
+Sweden,2010,66592,Original data
+Switzerland,2010,97420,Original data
+Syria,2010,4424,Regression
+Taiwan,2010,45368,Original data
+Tajikistan,2010,1888,Regression
+Tanzania,2010,775,Regression
+Thailand,2010,7166,Original Update
+Togo,2010,448,Regression
+Tonga,2010,10381,Regression
+Trinidad and Tobago,2010,11057,Regression
+Tunisia,2010,6810,Regression
+Turkey,2010,7923,Original data
+Uganda,2010,580,Regression
+United Arab Emirates,2010,14850,Regression
+United Kingdom,2010,112521,Original data
+United States,2010,46925,Original data
+Uruguay,2010,16030,Original Update
+Vanuatu,2010,3497,Regression
+Venezuela,2010,11895,Regression
+Vietnam,2010,2150,Regression
+Yemen,2010,826,Regression
+Zambia,2010,817,Regression
+Albania,2011,10619,Regression
+Algeria,2011,2453,Regression
+Angola,2011,1748,Regression
+Antigua and Barbuda,2011,4455,Regression
+Argentina,2011,8305,Regression
+Armenia,2011,5034,Regression
+Aruba,2011,16590,Regression
+Australia,2011,206071,Original data
+Austria,2011,66487,Original data
+Azerbaijan,2011,4852,Regression
+Bahamas,2011,3958,Regression
+Bahrain,2011,8354,Regression
+Bangladesh,2011,1018,Regression
+Barbados,2011,17290,Regression
+Belarus,2011,4595,Regression
+Belgium,2011,182126,Original data
+Belize,2011,3214,Regression
+Benin,2011,668,Regression
+Bolivia,2011,2009,Regression
+Bosnia and Herzegovina,2011,11580,Regression
+Botswana,2011,3957,Regression
+Brazil,2011,6620,Original data
+Brunei,2011,5115,Regression
+Bulgaria,2011,11225,Original data
+Burkina Faso,2011,498,Regression
+Burundi,2011,181,Regression
+Cambodia,2011,1019,Regression
+Cameroon,2011,731,Regression
+Canada,2011,98886,Original data
+Central African Republic,2011,157,Regression
+Chad,2011,506,Regression
+Chile,2011,15663,Original data
+Mainland China,2011,9242,Original data
+Colombia,2011,4132,Original data
+Comoros,2011,1858,Regression
+"Congo, Dem. Rep.",2011,234,Regression
+"Congo, Rep.",2011,1095,Regression
+Costa Rica,2011,8817,Regression
+Croatia,2011,25071,Original data
+Cyprus,2011,40923,Original data
+Czechia,2011,20014,Original data
+Denmark,2011,111406,Original data
+Djibouti,2011,443,Regression
+Dominica,2011,6774,Regression
+Ecuador,2011,4326,Regression
+Egypt,2011,3814,Regression
+El Salvador,2011,6674,Regression
+Equatorial Guinea,2011,5063,Regression
+Eritrea,2011,564,Regression
+Estonia,2011,18607,Original data
+Ethiopia,2011,440,Regression
+Fiji,2011,3474,Regression
+Finland,2011,68247,Original data
+France,2011,123535,Original data
+Gabon,2011,4806,Regression
+Gambia,2011,372,Regression
+Georgia,2011,1997,Regression
+Germany,2011,42247,Original data
+Ghana,2011,1634,Regression
+Greece,2011,80437,Original data
+Grenada,2011,7746,Regression
+Guinea,2011,476,Regression
+Guinea-Bissau,2011,502,Regression
+Guyana,2011,3454,Regression
+Haiti,2011,322,Regression
+Hong Kong SAR,2011,83180,Regression
+Hungary,2011,12629,Original data
+Iceland,2011,162417,Original data
+India,2011,1973,Original data
+Indonesia,2011,1578,Original Update
+Iran,2011,6022,Regression
+Ireland,2011,75885,Original data
+Israel,2011,54621,Original data
+Italy,2011,138957,Original data
+Jamaica,2011,6314,Regression
+Japan,2011,152710,Original data
+Jordan,2011,8015,Regression
+Kazakhstan,2011,4546,Original Update
+Kenya,2011,1187,Regression
+Korea,2011,40056,Original data
+Kuwait,2011,18766,Regression
+Kyrgyzstan,2011,1710,Regression
+Laos,2011,848,Regression
+Latvia,2011,16398,Original data
+Lesotho,2011,537,Regression
+Liberia,2011,861,Regression
+Libya,2011,5459,Regression
+Lithuania,2011,12712,Original data
+Luxembourg,2011,232461,Original data
+Madagascar,2011,640,Regression
+Malawi,2011,509,Regression
+Malaysia,2011,6426,Regression
+Maldives,2011,3479,Regression
+Mali,2011,599,Regression
+Malta,2011,59327,Original data
+Mauritania,2011,753,Regression
+Mauritius,2011,17437,Regression
+Mexico,2011,11965,Original data
+Moldova,2011,3938,Regression
+Mongolia,2011,2430,Regression
+Montenegro,2011,18509,Regression
+Morocco,2011,3480,Regression
+Mozambique,2011,294,Regression
+Myanmar,2011,1520,Regression
+Namibia,2011,3850,Regression
+Nepal,2011,855,Regression
+Netherlands,2011,98117,Original data
+New Zealand,2011,120645,Original data
+Nicaragua,2011,2716,Regression
+Niger,2011,321,Regression
+Nigeria,2011,841,Regression
+Norway,2011,126394,Original data
+Oman,2011,14271,Regression
+Pakistan,2011,1542,Regression
+Panama,2011,7338,Regression
+Papua New Guinea,2011,1665,Regression
+Paraguay,2011,3931,Regression
+Peru,2011,4075,Regression
+Philippines,2011,1813,Regression
+Poland,2011,11383,Original data
+Portugal,2011,49914,Original data
+Qatar,2011,57526,Regression
+Romania,2011,10452,Original data
+Russia,2011,5175,Original data
+Rwanda,2011,778,Regression
+Samoa,2011,3687,Regression
+Sao Tome and Principe,2011,614,Regression
+Saudi Arabia,2011,11284,Regression
+Senegal,2011,1290,Regression
+Serbia,2011,10410,Regression
+Seychelles,2011,11736,Regression
+Sierra Leone,2011,213,Regression
+Singapore,2011,72678,Original data
+Slovakia,2011,30909,Original data
+Slovenia,2011,52566,Original data
+Solomon Islands,2011,2441,Regression
+South Africa,2011,7557,Original data
+Spain,2011,134697,Original data
+Sri Lanka,2011,6353,Regression
+St. Lucia,2011,6617,Regression
+St. Vincent and the Grenadines,2011,3889,Regression
+Suriname,2011,2020,Regression
+Sweden,2011,64806,Original data
+Switzerland,2011,98493,Original data
+Syria,2011,4039,Regression
+Taiwan,2011,71337,Original data
+Tajikistan,2011,1948,Regression
+Tanzania,2011,709,Regression
+Thailand,2011,6645,Original Update
+Togo,2011,443,Regression
+Tonga,2011,10276,Regression
+Trinidad and Tobago,2011,10604,Regression
+Tunisia,2011,6360,Regression
+Turkey,2011,8527,Original data
+Uganda,2011,489,Regression
+United Arab Emirates,2011,15391,Regression
+United Kingdom,2011,112476,Original data
+United States,2011,45257,Original data
+Uruguay,2011,20073,Original Update
+Vanuatu,2011,3351,Regression
+Venezuela,2011,9488,Regression
+Vietnam,2011,2181,Regression
+Yemen,2011,845,Regression
+Zambia,2011,837,Regression
+Albania,2012,10607,Regression
+Algeria,2012,2375,Regression
+Angola,2012,2199,Regression
+Antigua and Barbuda,2012,5065,Regression
+Argentina,2012,8839,Regression
+Armenia,2012,5937,Regression
+Aruba,2012,16415,Regression
+Australia,2012,226372,Original data
+Austria,2012,69172,Original data
+Azerbaijan,2012,5537,Regression
+Bahamas,2012,4488,Regression
+Bahrain,2012,10794,Regression
+Bangladesh,2012,1404,Regression
+Barbados,2012,18945,Regression
+Belarus,2012,5983,Regression
+Belgium,2012,188747,Original data
+Belize,2012,3327,Regression
+Benin,2012,657,Regression
+Bolivia,2012,2146,Regression
+Bosnia and Herzegovina,2012,11214,Regression
+Botswana,2012,3960,Regression
+Brazil,2012,5593,Original data
+Brunei,2012,5954,Regression
+Bulgaria,2012,11244,Original data
+Burkina Faso,2012,520,Regression
+Burundi,2012,209,Regression
+Cambodia,2012,1184,Regression
+Cameroon,2012,717,Regression
+Canada,2012,108600,Original data
+Central African Republic,2012,182,Regression
+Chad,2012,498,Regression
+Chile,2012,18092,Original data
+Mainland China,2012,13551,Original data
+Colombia,2012,4805,Original data
+Comoros,2012,1615,Regression
+"Congo, Dem. Rep.",2012,405,Regression
+"Congo, Rep.",2012,1028,Regression
+Costa Rica,2012,10512,Regression
+Croatia,2012,24361,Original data
+Cyprus,2012,42208,Original data
+Czechia,2012,20308,Original data
+Denmark,2012,85854,Original data
+Djibouti,2012,547,Regression
+Dominica,2012,6838,Regression
+Ecuador,2012,4713,Regression
+Egypt,2012,5440,Regression
+El Salvador,2012,6846,Regression
+Equatorial Guinea,2012,4634,Regression
+Eritrea,2012,705,Regression
+Estonia,2012,20119,Original data
+Ethiopia,2012,702,Regression
+Fiji,2012,4355,Regression
+Finland,2012,76539,Original data
+France,2012,123755,Original data
+Gabon,2012,4916,Regression
+Gambia,2012,340,Regression
+Georgia,2012,2831,Regression
+Germany,2012,42011,Original data
+Ghana,2012,1596,Regression
+Greece,2012,77957,Original data
+Grenada,2012,7821,Regression
+Guinea,2012,581,Regression
+Guinea-Bissau,2012,414,Regression
+Guyana,2012,3959,Regression
+Haiti,2012,264,Regression
+Hong Kong SAR,2012,110491,Regression
+Hungary,2012,14303,Original data
+Iceland,2012,174343,Original data
+India,2012,2088,Original data
+Indonesia,2012,1505,Original Update
+Iran,2012,5702,Regression
+Ireland,2012,74602,Original data
+Israel,2012,31234,Original data
+Italy,2012,133871,Original data
+Jamaica,2012,5741,Regression
+Japan,2012,138064,Original data
+Jordan,2012,9360,Regression
+Kazakhstan,2012,4389,Original Update
+Kenya,2012,1873,Regression
+Korea,2012,49197,Original data
+Kuwait,2012,21964,Regression
+Kyrgyzstan,2012,2098,Regression
+Laos,2012,1071,Regression
+Latvia,2012,17746,Original data
+Lesotho,2012,484,Regression
+Liberia,2012,911,Regression
+Libya,2012,7633,Regression
+Lithuania,2012,13932,Original data
+Luxembourg,2012,246030,Original data
+Madagascar,2012,601,Regression
+Malawi,2012,393,Regression
+Malaysia,2012,6746,Regression
+Maldives,2012,3872,Regression
+Mali,2012,579,Regression
+Malta,2012,60963,Original data
+Mauritania,2012,855,Regression
+Mauritius,2012,21668,Regression
+Mexico,2012,13764,Original data
+Moldova,2012,4216,Regression
+Mongolia,2012,2921,Regression
+Montenegro,2012,16186,Regression
+Morocco,2012,3354,Regression
+Mozambique,2012,458,Regression
+Myanmar,2012,1576,Regression
+Namibia,2012,4022,Regression
+Nepal,2012,889,Regression
+Netherlands,2012,97374,Original data
+New Zealand,2012,126717,Original data
+Nicaragua,2012,2928,Regression
+Niger,2012,426,Regression
+Nigeria,2012,854,Regression
+Norway,2012,144346,Original data
+Oman,2012,14406,Regression
+Pakistan,2012,1791,Regression
+Panama,2012,8338,Regression
+Papua New Guinea,2012,1923,Regression
+Paraguay,2012,3586,Regression
+Peru,2012,2627,Regression
+Philippines,2012,1897,Regression
+Poland,2012,11183,Original data
+Portugal,2012,45817,Original data
+Qatar,2012,59766,Regression
+Romania,2012,10500,Original data
+Russia,2012,5863,Original data
+Rwanda,2012,982,Regression
+Samoa,2012,3257,Regression
+Sao Tome and Principe,2012,781,Regression
+Saudi Arabia,2012,12337,Regression
+Senegal,2012,1424,Regression
+Serbia,2012,8816,Regression
+Seychelles,2012,13937,Regression
+Sierra Leone,2012,308,Regression
+Singapore,2012,78017,Original data
+Slovakia,2012,30529,Original data
+Slovenia,2012,54171,Original data
+Solomon Islands,2012,2979,Regression
+South Africa,2012,6919,Original data
+Spain,2012,117248,Original data
+Sri Lanka,2012,6395,Regression
+St. Lucia,2012,5974,Regression
+St. Vincent and the Grenadines,2012,3922,Regression
+Suriname,2012,2227,Regression
+Sweden,2012,70541,Original data
+Switzerland,2012,102507,Original data
+Syria,2012,3653,Regression
+Taiwan,2012,74315,Original data
+Tajikistan,2012,2815,Regression
+Tanzania,2012,857,Regression
+Thailand,2012,7123,Original Update
+Togo,2012,427,Regression
+Tonga,2012,12108,Regression
+Trinidad and Tobago,2012,11549,Regression
+Tunisia,2012,6613,Regression
+Turkey,2012,9072,Original data
+Uganda,2012,560,Regression
+United Arab Emirates,2012,16685,Regression
+United Kingdom,2012,116508,Original data
+United States,2012,48409,Original data
+Uruguay,2012,19906,Original Update
+Vanuatu,2012,3674,Regression
+Venezuela,2012,11070,Regression
+Vietnam,2012,3026,Regression
+Yemen,2012,947,Regression
+Zambia,2012,915,Regression
+Albania,2013,12659,Regression
+Algeria,2013,2271,Regression
+Angola,2013,1972,Regression
+Antigua and Barbuda,2013,3858,Regression
+Argentina,2013,10105,Regression
+Armenia,2013,6863,Regression
+Aruba,2013,13667,Regression
+Australia,2013,182318,Original data
+Austria,2013,78451,Original data
+Azerbaijan,2013,6242,Regression
+Bahamas,2013,4694,Regression
+Bahrain,2013,14015,Regression
+Bangladesh,2013,1635,Regression
+Barbados,2013,14446,Regression
+Belarus,2013,8473,Regression
+Belgium,2013,207520,Original data
+Belize,2013,2504,Regression
+Benin,2013,606,Regression
+Bolivia,2013,1799,Regression
+Bosnia and Herzegovina,2013,13424,Regression
+Botswana,2013,3049,Regression
+Brazil,2013,4417,Original data
+Brunei,2013,6247,Regression
+Bulgaria,2013,13246,Original data
+Burkina Faso,2013,470,Regression
+Burundi,2013,208,Regression
+Cambodia,2013,1181,Regression
+Cameroon,2013,682,Regression
+Canada,2013,108627,Original data
+Central African Republic,2013,89,Regression
+Chad,2013,418,Regression
+Chile,2013,16880,Original data
+Mainland China,2013,14668,Original data
+Colombia,2013,4345,Original data
+Comoros,2013,1717,Regression
+"Congo, Dem. Rep.",2013,340,Regression
+"Congo, Rep.",2013,1237,Regression
+Costa Rica,2013,8608,Regression
+Croatia,2013,27680,Original data
+Cyprus,2013,42196,Original data
+Czechia,2013,17952,Original data
+Denmark,2013,95281,Original data
+Djibouti,2013,612,Regression
+Dominica,2013,6420,Regression
+Ecuador,2013,3776,Regression
+Egypt,2013,4906,Regression
+El Salvador,2013,5048,Regression
+Equatorial Guinea,2013,5325,Regression
+Eritrea,2013,718,Regression
+Estonia,2013,24228,Original data
+Ethiopia,2013,653,Regression
+Fiji,2013,4602,Regression
+Finland,2013,78247,Original data
+France,2013,128870,Original data
+Gabon,2013,5037,Regression
+Gambia,2013,398,Regression
+Georgia,2013,4488,Regression
+Germany,2013,45642,Original data
+Ghana,2013,1888,Regression
+Greece,2013,83280,Original data
+Grenada,2013,7364,Regression
+Guinea,2013,552,Regression
+Guinea-Bissau,2013,439,Regression
+Guyana,2013,2972,Regression
+Haiti,2013,206,Regression
+Hong Kong SAR,2013,119896,Regression
+Hungary,2013,16056,Original data
+Iceland,2013,170541,Original data
+India,2013,2094,Original data
+Indonesia,2013,3104,Original Update
+Iran,2013,6648,Regression
+Ireland,2013,72543,Original data
+Israel,2013,63040,Original data
+Italy,2013,130494,Original data
+Jamaica,2013,4031,Regression
+Japan,2013,116969,Original data
+Jordan,2013,10320,Regression
+Kazakhstan,2013,6841,Original Update
+Kenya,2013,1680,Regression
+Korea,2013,51521,Original data
+Kuwait,2013,24047,Regression
+Kyrgyzstan,2013,2332,Regression
+Laos,2013,1280,Regression
+Latvia,2013,22030,Original data
+Lesotho,2013,374,Regression
+Liberia,2013,937,Regression
+Libya,2013,5199,Regression
+Lithuania,2013,17220,Original data
+Luxembourg,2013,309164,Original data
+Madagascar,2013,505,Regression
+Malawi,2013,314,Regression
+Malaysia,2013,6465,Regression
+Maldives,2013,4225,Regression
+Mali,2013,524,Regression
+Malta,2013,78669,Original data
+Mauritania,2013,722,Regression
+Mauritius,2013,20693,Regression
+Mexico,2013,12659,Original data
+Moldova,2013,5110,Regression
+Mongolia,2013,2713,Regression
+Montenegro,2013,23638,Regression
+Morocco,2013,3295,Regression
+Mozambique,2013,395,Regression
+Myanmar,2013,1529,Regression
+Namibia,2013,3930,Regression
+Nepal,2013,906,Regression
+Netherlands,2013,101755,Original data
+New Zealand,2013,134728,Original data
+Nicaragua,2013,2159,Regression
+Niger,2013,412,Regression
+Nigeria,2013,1532,Regression
+Norway,2013,133743,Original data
+Oman,2013,12395,Regression
+Pakistan,2013,1818,Regression
+Panama,2013,7331,Regression
+Papua New Guinea,2013,1779,Regression
+Paraguay,2013,3176,Regression
+Peru,2013,2979,Regression
+Philippines,2013,2033,Regression
+Poland,2013,13008,Original data
+Portugal,2013,51154,Original data
+Qatar,2013,63093,Regression
+Romania,2013,13603,Original data
+Russia,2013,6100,Original data
+Rwanda,2013,823,Regression
+Samoa,2013,4079,Regression
+Sao Tome and Principe,2013,878,Regression
+Saudi Arabia,2013,13098,Regression
+Senegal,2013,1355,Regression
+Serbia,2013,11849,Regression
+Seychelles,2013,16127,Regression
+Sierra Leone,2013,506,Regression
+Singapore,2013,65431,Original data
+Slovakia,2013,33708,Original data
+Slovenia,2013,59238,Original data
+Solomon Islands,2013,3149,Regression
+South Africa,2013,4660,Original data
+Spain,2013,109150,Original data
+Sri Lanka,2013,7162,Regression
+St. Lucia,2013,5197,Regression
+St. Vincent and the Grenadines,2013,3976,Regression
+Suriname,2013,1798,Regression
+Sweden,2013,73657,Original data
+Switzerland,2013,109687,Original data
+Syria,2013,2069,Regression
+Taiwan,2013,73685,Original data
+Tajikistan,2013,3053,Regression
+Tanzania,2013,821,Regression
+Thailand,2013,7850,Original Update
+Togo,2013,390,Regression
+Tonga,2013,14764,Regression
+Trinidad and Tobago,2013,10278,Regression
+Tunisia,2013,6071,Regression
+Turkey,2013,14383,Original data
+Uganda,2013,437,Regression
+United Arab Emirates,2013,20533,Regression
+United Kingdom,2013,113977,Original data
+United States,2013,53495,Original data
+Uruguay,2013,16417,Original data
+Vanuatu,2013,3375,Regression
+Venezuela,2013,8338,Regression
+Vietnam,2013,2649,Regression
+Yemen,2013,981,Regression
+Zambia,2013,904,Regression
+Albania,2014,11229,Regression
+Algeria,2014,2119,Regression
+Angola,2014,2330,Regression
+Antigua and Barbuda,2014,4070,Regression
+Argentina,2014,9458,Regression
+Armenia,2014,5277,Regression
+Aruba,2014,12834,Regression
+Australia,2014,183166,Original data
+Austria,2014,74820,Original data
+Azerbaijan,2014,5280,Regression
+Bahamas,2014,4678,Regression
+Bahrain,2014,14304,Regression
+Bangladesh,2014,1442,Regression
+Barbados,2014,14786,Regression
+Belarus,2014,7734,Regression
+Belgium,2014,201065,Original data
+Belize,2014,2071,Regression
+Benin,2014,554,Regression
+Bolivia,2014,1803,Regression
+Bosnia and Herzegovina,2014,11536,Regression
+Botswana,2014,2969,Regression
+Brazil,2014,4057,Original data
+Brunei,2014,5183,Regression
+Bulgaria,2014,11367,Original data
+Burkina Faso,2014,447,Regression
+Burundi,2014,210,Regression
+Cambodia,2014,998,Regression
+Cameroon,2014,652,Regression
+Canada,2014,105433,Original data
+Central African Republic,2014,92,Regression
+Chad,2014,382,Regression
+Chile,2014,15709,Original data
+Mainland China,2014,14991,Original data
+Colombia,2014,4407,Original data
+Comoros,2014,1471,Regression
+"Congo, Dem. Rep.",2014,312,Regression
+"Congo, Rep.",2014,1007,Regression
+Costa Rica,2014,7626,Regression
+Croatia,2014,23715,Original data
+Cyprus,2014,26338,Original data
+Czechia,2014,13876,Original data
+Denmark,2014,112740,Original data
+Djibouti,2014,674,Regression
+Dominica,2014,6898,Regression
+Ecuador,2014,3743,Regression
+Egypt,2014,4951,Regression
+El Salvador,2014,5148,Regression
+Equatorial Guinea,2014,4638,Regression
+Eritrea,2014,851,Regression
+Estonia,2014,23141,Original data
+Ethiopia,2014,732,Regression
+Fiji,2014,3814,Regression
+Finland,2014,71292,Original data
+France,2014,112548,Original data
+Gabon,2014,4128,Regression
+Gambia,2014,406,Regression
+Georgia,2014,3408,Regression
+Germany,2014,46837,Original data
+Ghana,2014,1133,Regression
+Greece,2014,69963,Original data
+Grenada,2014,7946,Regression
+Guinea,2014,455,Regression
+Guinea-Bissau,2014,358,Regression
+Guyana,2014,2828,Regression
+Haiti,2014,205,Regression
+Hong Kong SAR,2014,103331,Regression
+Hungary,2014,12767,Original data
+Iceland,2014,207408,Original data
+India,2014,2550,Original data
+Indonesia,2014,2524,Original Update
+Iran,2014,3784,Regression
+Ireland,2014,73518,Original data
+Israel,2014,53445,Original data
+Italy,2014,122603,Original data
+Jamaica,2014,3847,Regression
+Japan,2014,92468,Original data
+Jordan,2014,7819,Regression
+Kazakhstan,2014,5148,Original Update
+Kenya,2014,1652,Regression
+Korea,2014,52925,Original data
+Kuwait,2014,25420,Regression
+Kyrgyzstan,2014,1758,Regression
+Laos,2014,1023,Regression
+Latvia,2014,18162,Original data
+Lesotho,2014,276,Regression
+Liberia,2014,989,Regression
+Libya,2014,4721,Regression
+Lithuania,2014,14783,Original data
+Luxembourg,2014,253464,Original data
+Madagascar,2014,439,Regression
+Malawi,2014,341,Regression
+Malaysia,2014,6198,Regression
+Maldives,2014,3350,Regression
+Mali,2014,498,Regression
+Malta,2014,65926,Original data
+Mauritania,2014,659,Regression
+Mauritius,2014,18791,Regression
+Mexico,2014,11573,Original data
+Moldova,2014,4186,Regression
+Mongolia,2014,2056,Regression
+Montenegro,2014,19097,Regression
+Morocco,2014,3100,Regression
+Mozambique,2014,359,Regression
+Myanmar,2014,1452,Regression
+Namibia,2014,3300,Regression
+Nepal,2014,692,Regression
+Netherlands,2014,92094,Original data
+New Zealand,2014,139376,Original data
+Nicaragua,2014,2140,Regression
+Niger,2014,412,Regression
+Nigeria,2014,1012,Regression
+Norway,2014,111663,Original data
+Oman,2014,9531,Regression
+Pakistan,2014,1506,Regression
+Panama,2014,7326,Regression
+Papua New Guinea,2014,1309,Regression
+Paraguay,2014,2815,Regression
+Peru,2014,2887,Regression
+Philippines,2014,1673,Regression
+Poland,2014,12176,Original data
+Portugal,2014,46232,Original data
+Qatar,2014,57168,Regression
+Romania,2014,11876,Original data
+Russia,2014,4203,Original data
+Rwanda,2014,801,Regression
+Samoa,2014,3995,Regression
+Sao Tome and Principe,2014,1024,Regression
+Saudi Arabia,2014,13482,Regression
+Senegal,2014,1102,Regression
+Serbia,2014,9151,Regression
+Seychelles,2014,13687,Regression
+Sierra Leone,2014,429,Regression
+Singapore,2014,84409,Original data
+Slovakia,2014,28679,Original data
+Slovenia,2014,45338,Original data
+Solomon Islands,2014,2469,Regression
+South Africa,2014,4091,Original data
+Spain,2014,85215,Original data
+Sri Lanka,2014,6069,Regression
+St. Lucia,2014,5184,Regression
+St. Vincent and the Grenadines,2014,3832,Regression
+Suriname,2014,1639,Regression
+Sweden,2014,66395,Original data
+Switzerland,2014,106228,Original data
+Syria,2014,1277,Regression
+Taiwan,2014,71539,Original data
+Tajikistan,2014,2226,Regression
+Tanzania,2014,821,Regression
+Thailand,2014,5460,Original Update
+Togo,2014,387,Regression
+Tonga,2014,11535,Regression
+Trinidad and Tobago,2014,10521,Regression
+Tunisia,2014,5783,Regression
+Turkey,2014,10061,Original data
+Uganda,2014,422,Regression
+United Arab Emirates,2014,21824,Regression
+United Kingdom,2014,114895,Original data
+United States,2014,55740,Original data
+Uruguay,2014,16196,Original Update
+Vanuatu,2014,2717,Regression
+Venezuela,2014,10668,Regression
+Vietnam,2014,2613,Regression
+Yemen,2014,736,Regression
+Zambia,2014,717,Regression
+Albania,2015,9664,Regression
+Algeria,2015,1945,Regression
+Angola,2015,2299,Regression
+Antigua and Barbuda,2015,5078,Regression
+Argentina,2015,8529,Regression
+Armenia,2015,5799,Regression
+Aruba,2015,14171,Regression
+Australia,2015,190365,Original data
+Austria,2015,66043,Original data
+Azerbaijan,2015,5270,Regression
+Bahamas,2015,6268,Regression
+Bahrain,2015,16744,Regression
+Bangladesh,2015,2109,Regression
+Barbados,2015,17545,Regression
+Belarus,2015,5999,Regression
+Belgium,2015,174311,Original data
+Belize,2015,2423,Regression
+Benin,2015,465,Regression
+Bolivia,2015,2294,Regression
+Bosnia and Herzegovina,2015,10433,Regression
+Botswana,2015,2524,Regression
+Brazil,2015,3140,Original data
+Brunei,2015,5825,Regression
+Bulgaria,2015,10970,Original data
+Burkina Faso,2015,444,Regression
+Burundi,2015,221,Regression
+Cambodia,2015,1374,Regression
+Cameroon,2015,633,Regression
+Canada,2015,93211,Original data
+Central African Republic,2015,91,Regression
+Chad,2015,375,Regression
+Chile,2015,14564,Original data
+Mainland China,2015,15294,Original data
+Colombia,2015,3895,Original data
+Comoros,2015,1108,Regression
+"Congo, Dem. Rep.",2015,318,Regression
+"Congo, Rep.",2015,991,Regression
+Costa Rica,2015,10546,Regression
+Croatia,2015,21224,Original data
+Cyprus,2015,22160,Original data
+Czechia,2015,14985,Original data
+Denmark,2015,105832,Original data
+Djibouti,2015,693,Regression
+Dominica,2015,8303,Regression
+Ecuador,2015,4788,Regression
+Egypt,2015,6481,Regression
+El Salvador,2015,6228,Regression
+Equatorial Guinea,2015,3853,Regression
+Eritrea,2015,698,Regression
+Estonia,2015,20701,Original data
+Ethiopia,2015,992,Regression
+Fiji,2015,4524,Regression
+Finland,2015,62880,Original data
+France,2015,104097,Original data
+Gabon,2015,3833,Regression
+Gambia,2015,563,Regression
+Georgia,2015,2869,Regression
+Germany,2015,41517,Original data
+Ghana,2015,1314,Regression
+Greece,2015,59748,Original data
+Grenada,2015,9676,Regression
+Guinea,2015,501,Regression
+Guinea-Bissau,2015,395,Regression
+Guyana,2015,3866,Regression
+Haiti,2015,214,Regression
+Hong Kong SAR,2015,129853,Regression
+Hungary,2015,12935,Original data
+Iceland,2015,211504,Original data
+India,2015,2285,Original data
+Indonesia,2015,2740,Original Update
+Iran,2015,4339,Regression
+Ireland,2015,75024,Original data
+Israel,2015,57221,Original data
+Italy,2015,104173,Original data
+Jamaica,2015,4948,Regression
+Japan,2015,106539,Original data
+Jordan,2015,9547,Regression
+Kazakhstan,2015,7723,Original Update
+Kenya,2015,1786,Regression
+Korea,2015,54111,Original data
+Kuwait,2015,26508,Regression
+Kyrgyzstan,2015,1792,Regression
+Laos,2015,1329,Regression
+Latvia,2015,17381,Original data
+Lesotho,2015,304,Regression
+Liberia,2015,1119,Regression
+Libya,2015,4410,Regression
+Lithuania,2015,14560,Original data
+Luxembourg,2015,225699,Original data
+Madagascar,2015,437,Regression
+Malawi,2015,346,Regression
+Malaysia,2015,6079,Regression
+Maldives,2015,4687,Regression
+Mali,2015,490,Regression
+Malta,2015,62146,Original data
+Mauritania,2015,728,Regression
+Mauritius,2015,19736,Regression
+Mexico,2015,10347,Original data
+Moldova,2015,3502,Regression
+Mongolia,2015,2685,Regression
+Montenegro,2015,19662,Regression
+Morocco,2015,3114,Regression
+Mozambique,2015,331,Regression
+Myanmar,2015,1622,Regression
+Namibia,2015,3738,Regression
+Nepal,2015,1040,Regression
+Netherlands,2015,86376,Original data
+New Zealand,2015,133623,Original data
+Nicaragua,2015,2677,Regression
+Niger,2015,382,Regression
+Nigeria,2015,1053,Regression
+Norway,2015,100504,Original data
+Oman,2015,10191,Regression
+Pakistan,2015,2160,Regression
+Panama,2015,8880,Regression
+Papua New Guinea,2015,1563,Regression
+Paraguay,2015,2873,Regression
+Peru,2015,4929,Regression
+Philippines,2015,2053,Regression
+Poland,2015,16969,Original data
+Portugal,2015,42859,Original data
+Qatar,2015,73188,Regression
+Romania,2015,12301,Original data
+Russia,2015,2871,Original data
+Rwanda,2015,1001,Regression
+Samoa,2015,4843,Regression
+Sao Tome and Principe,2015,1036,Regression
+Saudi Arabia,2015,14198,Regression
+Senegal,2015,892,Regression
+Serbia,2015,8180,Regression
+Seychelles,2015,16185,Regression
+Sierra Leone,2015,380,Regression
+Singapore,2015,75956,Original data
+Slovakia,2015,26321,Original data
+Slovenia,2015,44821,Original data
+Solomon Islands,2015,3026,Regression
+South Africa,2015,3073,Original data
+Spain,2015,75777,Original data
+Sri Lanka,2015,7680,Regression
+St. Lucia,2015,6393,Regression
+St. Vincent and the Grenadines,2015,4456,Regression
+Suriname,2015,1619,Regression
+Sweden,2015,64658,Original data
+Switzerland,2015,103700,Original data
+Syria,2015,1445,Regression
+Taiwan,2015,75470,Original data
+Tajikistan,2015,2044,Regression
+Tanzania,2015,825,Regression
+Thailand,2015,7343,Original Update
+Togo,2015,368,Regression
+Tonga,2015,13877,Regression
+Trinidad and Tobago,2015,11509,Regression
+Tunisia,2015,5720,Regression
+Turkey,2015,9804,Original data
+Uganda,2015,432,Regression
+United Arab Emirates,2015,22295,Regression
+United Kingdom,2015,115530,Original data
+United States,2015,55690,Original data
+Uruguay,2015,18596,Original Update
+Vanuatu,2015,3447,Regression
+Venezuela,2015,16033,Regression
+Vietnam,2015,3135,Regression
+Yemen,2015,1025,Regression
+Zambia,2015,502,Regression
+Albania,2016,11107,Regression
+Algeria,2016,2062,Regression
+Angola,2016,2231,Regression
+Antigua and Barbuda,2016,5214,Regression
+Argentina,2016,4891,Regression
+Armenia,2016,5716,Regression
+Aruba,2016,12665,Regression
+Australia,2016,187619,Original data
+Austria,2016,64157,Original data
+Azerbaijan,2016,3790,Regression
+Bahamas,2016,6512,Regression
+Bahrain,2016,14806,Regression
+Bangladesh,2016,2123,Regression
+Barbados,2016,15118,Regression
+Belarus,2016,5741,Regression
+Belgium,2016,191202,Original data
+Belize,2016,2560,Regression
+Benin,2016,541,Regression
+Bolivia,2016,2238,Regression
+Bosnia and Herzegovina,2016,11448,Regression
+Botswana,2016,3054,Regression
+Brazil,2016,3828,Original data
+Brunei,2016,5251,Regression
+Bulgaria,2016,12717,Original data
+Burkina Faso,2016,464,Regression
+Burundi,2016,214,Regression
+Cambodia,2016,1431,Regression
+Cameroon,2016,687,Regression
+Canada,2016,103280,Original data
+Central African Republic,2016,126,Regression
+Chad,2016,372,Regression
+Chile,2016,16025,Original data
+Mainland China,2016,16295,Original Update
+Colombia,2016,3821,Original data
+Comoros,2016,1158,Regression
+"Congo, Dem. Rep.",2016,328,Regression
+"Congo, Rep.",2016,1277,Regression
+Costa Rica,2016,9041,Regression
+Croatia,2016,24977,Original data
+Cyprus,2016,37800,Original data
+Czechia,2016,15386,Original data
+Denmark,2016,117097,Original data
+Djibouti,2016,822,Regression
+Dominica,2016,8189,Regression
+Ecuador,2016,4117,Regression
+Egypt,2016,6215,Regression
+El Salvador,2016,5964,Regression
+Equatorial Guinea,2016,4470,Regression
+Eritrea,2016,922,Regression
+Estonia,2016,23287,Original data
+Ethiopia,2016,995,Regression
+Fiji,2016,4939,Regression
+Finland,2016,46303,Original data
+France,2016,104946,Original data
+Gabon,2016,4304,Regression
+Gambia,2016,571,Regression
+Georgia,2016,2820,Regression
+Germany,2016,42227,Original data
+Ghana,2016,1683,Regression
+Greece,2016,56001,Original data
+Grenada,2016,9510,Regression
+Guinea,2016,497,Regression
+Guinea-Bissau,2016,439,Regression
+Guyana,2016,3139,Regression
+Haiti,2016,189,Regression
+Hong Kong SAR,2016,130136,Regression
+Hungary,2016,15414,Original data
+Iceland,2016,269356,Original data
+India,2016,2463,Original data
+Indonesia,2016,3118,Original Update
+Iran,2016,4786,Regression
+Ireland,2016,80010,Original data
+Israel,2016,54067,Original data
+Italy,2016,100195,Original data
+Jamaica,2016,3961,Regression
+Japan,2016,104244,Original data
+Jordan,2016,9559,Regression
+Kazakhstan,2016,3887,Original Update
+Kenya,2016,2064,Regression
+Korea,2016,52025,Original data
+Kuwait,2016,27308,Regression
+Kyrgyzstan,2016,1763,Regression
+Laos,2016,1294,Regression
+Latvia,2016,20428,Original data
+Lesotho,2016,251,Regression
+Liberia,2016,1121,Regression
+Libya,2016,4500,Regression
+Lithuania,2016,17053,Original data
+Luxembourg,2016,236280,Original data
+Madagascar,2016,445,Regression
+Malawi,2016,336,Regression
+Malaysia,2016,6077,Regression
+Maldives,2016,5533,Regression
+Mali,2016,529,Regression
+Malta,2016,63054,Original data
+Mauritania,2016,708,Regression
+Mauritius,2016,21038,Regression
+Mexico,2016,9323,Original data
+Moldova,2016,4059,Regression
+Mongolia,2016,2164,Regression
+Montenegro,2016,22424,Regression
+Morocco,2016,3078,Regression
+Mozambique,2016,197,Regression
+Myanmar,2016,1682,Regression
+Namibia,2016,3907,Regression
+Nepal,2016,902,Regression
+Netherlands,2016,90655,Original data
+New Zealand,2016,152317,Original data
+Nicaragua,2016,2433,Regression
+Niger,2016,408,Regression
+Nigeria,2016,740,Regression
+Norway,2016,112039,Original data
+Oman,2016,9313,Regression
+Pakistan,2016,2073,Regression
+Panama,2016,8835,Regression
+Papua New Guinea,2016,1507,Regression
+Paraguay,2016,2574,Regression
+Peru,2016,4270,Regression
+Philippines,2016,1920,Regression
+Poland,2016,11610,Original data
+Portugal,2016,44603,Original data
+Qatar,2016,76681,Regression
+Romania,2016,13827,Original data
+Russia,2016,3034,Original data
+Rwanda,2016,914,Regression
+Samoa,2016,4822,Regression
+Sao Tome and Principe,2016,999,Regression
+Saudi Arabia,2016,14531,Regression
+Senegal,2016,960,Regression
+Serbia,2016,9414,Regression
+Seychelles,2016,16297,Regression
+Sierra Leone,2016,354,Regression
+Singapore,2016,73366,Original data
+Slovakia,2016,28543,Original data
+Slovenia,2016,45532,Original data
+Solomon Islands,2016,3263,Regression
+South Africa,2016,3707,Original data
+Spain,2016,75689,Original data
+Sri Lanka,2016,7863,Regression
+St. Lucia,2016,7463,Regression
+St. Vincent and the Grenadines,2016,4427,Regression
+Suriname,2016,907,Regression
+Sweden,2016,64733,Original data
+Switzerland,2016,105896,Original data
+Syria,2016,689,Regression
+Taiwan,2016,71315,Original data
+Tajikistan,2016,1592,Regression
+Tanzania,2016,917,Regression
+Thailand,2016,4716,Original Update
+Togo,2016,381,Regression
+Tonga,2016,14256,Regression
+Trinidad and Tobago,2016,11073,Regression
+Tunisia,2016,5618,Regression
+Turkey,2016,9917,Original data
+Uganda,2016,430,Regression
+United Arab Emirates,2016,22532,Regression
+United Kingdom,2016,104353,Original data
+United States,2016,57398,Original data
+Uruguay,2016,17708,Original Update
+Vanuatu,2016,3541,Regression
+Venezuela,2016,11129,Regression
+Vietnam,2016,2773,Regression
+Yemen,2016,877,Regression
+Zambia,2016,753,Regression
+Albania,2017,12986,Regression
+Algeria,2017,2490,Regression
+Angola,2017,3478,Regression
+Antigua and Barbuda,2017,5810,Regression
+Argentina,2017,3979,Regression
+Armenia,2017,6916,Regression
+Aruba,2017,14406,Regression
+Australia,2017,209390,Original data
+Austria,2017,74499,Original data
+Azerbaijan,2017,4428,Regression
+Bahamas,2017,7944,Regression
+Bahrain,2017,13694,Regression
+Bangladesh,2017,2278,Regression
+Barbados,2017,18341,Regression
+Belarus,2017,7984,Regression
+Belgium,2017,206011,Original data
+Belize,2017,2565,Regression
+Benin,2017,721,Regression
+Bolivia,2017,3013,Regression
+Bosnia and Herzegovina,2017,13043,Regression
+Botswana,2017,3836,Regression
+Brazil,2017,5505,Original data
+Brunei,2017,5702,Regression
+Bulgaria,2017,15013,Original data
+Burkina Faso,2017,591,Regression
+Burundi,2017,284,Regression
+Cambodia,2017,1502,Regression
+Cameroon,2017,892,Regression
+Canada,2017,114710,Original data
+Central African Republic,2017,194,Regression
+Chad,2017,453,Regression
+Chile,2017,19000,Original data
+Mainland China,2017,19953,Original Update
+Colombia,2017,4873,Original data
+Comoros,2017,1428,Regression
+"Congo, Dem. Rep.",2017,413,Regression
+"Congo, Rep.",2017,649,Regression
+Costa Rica,2017,10405,Regression
+Croatia,2017,28928,Original data
+Cyprus,2017,39548,Original data
+Czechia,2017,19152,Original data
+Denmark,2017,117314,Original data
+Djibouti,2017,915,Regression
+Dominica,2017,9942,Regression
+Ecuador,2017,5153,Regression
+Egypt,2017,4535,Regression
+El Salvador,2017,8355,Regression
+Equatorial Guinea,2017,4554,Regression
+Eritrea,2017,861,Regression
+Estonia,2017,29916,Original data
+Ethiopia,2017,1349,Regression
+Fiji,2017,5677,Regression
+Finland,2017,72729,Original data
+France,2017,123680,Original data
+Gabon,2017,5262,Regression
+Gambia,2017,535,Regression
+Georgia,2017,4083,Regression
+Germany,2017,54656,Original data
+Ghana,2017,2068,Regression
+Greece,2017,63694,Original data
+Grenada,2017,11525,Regression
+Guinea,2017,660,Regression
+Guinea-Bissau,2017,565,Regression
+Guyana,2017,3474,Regression
+Haiti,2017,227,Regression
+Hong Kong SAR,2017,168163,Regression
+Hungary,2017,19726,Original data
+Iceland,2017,356499,Original data
+India,2017,2918,Original data
+Indonesia,2017,3712,Original Update
+Iran,2017,5240,Regression
+Ireland,2017,91147,Original data
+Israel,2017,66865,Original data
+Italy,2017,119973,Original data
+Jamaica,2017,5177,Regression
+Japan,2017,116607,Original data
+Jordan,2017,9337,Regression
+Kazakhstan,2017,7924,Original Update
+Kenya,2017,2829,Regression
+Korea,2017,64136,Original data
+Kuwait,2017,29591,Regression
+Kyrgyzstan,2017,2052,Regression
+Laos,2017,1335,Regression
+Latvia,2017,26900,Original data
+Lesotho,2017,308,Regression
+Liberia,2017,1273,Regression
+Libya,2017,6117,Regression
+Lithuania,2017,21364,Original data
+Luxembourg,2017,300278,Original data
+Madagascar,2017,625,Regression
+Malawi,2017,459,Regression
+Malaysia,2017,7208,Regression
+Maldives,2017,4953,Regression
+Mali,2017,696,Regression
+Malta,2017,83328,Original data
+Mauritania,2017,967,Regression
+Mauritius,2017,28896,Regression
+Mexico,2017,11158,Original data
+Moldova,2017,5717,Regression
+Mongolia,2017,2063,Regression
+Montenegro,2017,24530,Regression
+Morocco,2017,3771,Regression
+Mozambique,2017,306,Regression
+Myanmar,2017,1818,Regression
+Namibia,2017,4944,Regression
+Nepal,2017,1039,Regression
+Netherlands,2017,109619,Original data
+New Zealand,2017,164628,Original data
+Nicaragua,2017,3002,Regression
+Niger,2017,513,Regression
+Nigeria,2017,1121,Regression
+Norway,2017,119073,Original data
+Oman,2017,10448,Regression
+Pakistan,2017,2408,Regression
+Panama,2017,10690,Regression
+Papua New Guinea,2017,1725,Regression
+Paraguay,2017,3375,Regression
+Peru,2017,5108,Regression
+Philippines,2017,2392,Regression
+Poland,2017,15977,Original data
+Portugal,2017,58865,Original data
+Qatar,2017,79999,Regression
+Romania,2017,16965,Original data
+Russia,2017,6070,Original data
+Rwanda,2017,1176,Regression
+Samoa,2017,5388,Regression
+Sao Tome and Principe,2017,1547,Regression
+Saudi Arabia,2017,15593,Regression
+Senegal,2017,1417,Regression
+Serbia,2017,11625,Regression
+Seychelles,2017,21174,Regression
+Sierra Leone,2017,345,Regression
+Singapore,2017,95666,Original data
+Slovakia,2017,34833,Original data
+Slovenia,2017,58707,Original data
+Solomon Islands,2017,3873,Regression
+South Africa,2017,5092,Original data
+Spain,2017,93329,Original data
+Sri Lanka,2017,8072,Regression
+St. Lucia,2017,9019,Regression
+St. Vincent and the Grenadines,2017,4910,Regression
+Suriname,2017,1117,Regression
+Sweden,2017,76043,Original data
+Switzerland,2017,113626,Original data
+Syria,2017,693,Regression
+Taiwan,2017,81775,Original data
+Tajikistan,2017,1472,Regression
+Tanzania,2017,1199,Regression
+Thailand,2017,6369,Original Update
+Togo,2017,424,Regression
+Tonga,2017,15689,Regression
+Trinidad and Tobago,2017,13360,Regression
+Tunisia,2017,6410,Regression
+Turkey,2017,9471,Original data
+Uganda,2017,546,Regression
+United Arab Emirates,2017,22432,Regression
+United Kingdom,2017,124229,Original data
+United States,2017,62244,Original data
+Uruguay,2017,21442,Original Update
+Vanuatu,2017,4420,Regression
+Venezuela,2017,13298,Regression
+Vietnam,2017,3038,Regression
+Yemen,2017,1064,Regression
+Zambia,2017,779,Regression
+Albania,2018,13891,Regression
+Algeria,2018,2515,Regression
+Angola,2018,1496,Regression
+Antigua and Barbuda,2018,6194,Regression
+Argentina,2018,4577,Regression
+Armenia,2018,8745,Regression
+Aruba,2018,14835,Regression
+Australia,2018,185397,Original data
+Austria,2018,75024,Original data
+Azerbaijan,2018,5494,Regression
+Bahamas,2018,8984,Regression
+Bahrain,2018,18477,Regression
+Bangladesh,2018,2956,Regression
+Barbados,2018,19597,Regression
+Belarus,2018,9568,Regression
+Belgium,2018,193543,Original data
+Belize,2018,2579,Regression
+Benin,2018,676,Regression
+Bolivia,2018,3048,Regression
+Bosnia and Herzegovina,2018,13455,Regression
+Botswana,2018,3819,Regression
+Brazil,2018,4518,Original data
+Brunei,2018,7087,Regression
+Bulgaria,2018,15102,Original data
+Burkina Faso,2018,528,Regression
+Burundi,2018,260,Regression
+Cambodia,2018,1961,Regression
+Cameroon,2018,813,Regression
+Canada,2018,102350,Original data
+Central African Republic,2018,184,Regression
+Chad,2018,404,Regression
+Chile,2018,17071,Original data
+Mainland China,2018,22360,Original Update
+Colombia,2018,5505,Original data
+Comoros,2018,1381,Regression
+"Congo, Dem. Rep.",2018,359,Regression
+"Congo, Rep.",2018,579,Regression
+Costa Rica,2018,9677,Regression
+Croatia,2018,29960,Original data
+Cyprus,2018,38598,Original data
+Czechia,2018,29394,Original data
+Denmark,2018,118661,Original data
+Djibouti,2018,907,Regression
+Dominica,2018,8844,Regression
+Ecuador,2018,4778,Regression
+Egypt,2018,5142,Regression
+El Salvador,2018,8913,Regression
+Equatorial Guinea,2018,4355,Regression
+Eritrea,2018,938,Regression
+Estonia,2018,32905,Original data
+Ethiopia,2018,1334,Regression
+Fiji,2018,6548,Regression
+Finland,2018,74095,Original data
+France,2018,119766,Original data
+Gabon,2018,4869,Regression
+Gambia,2018,578,Regression
+Georgia,2018,4256,Regression
+Germany,2018,54421,Original data
+Ghana,2018,2132,Regression
+Greece,2018,59620,Original data
+Grenada,2018,12236,Regression
+Guinea,2018,736,Regression
+Guinea-Bissau,2018,595,Regression
+Guyana,2018,4036,Regression
+Haiti,2018,206,Regression
+Hong Kong SAR,2018,168803,Regression
+Hungary,2018,20331,Original data
+Iceland,2018,335597,Original data
+India,2018,3183,Original data
+Indonesia,2018,3671,Original Update
+Iran,2018,5324,Regression
+Ireland,2018,95774,Original data
+Israel,2018,57398,Original data
+Italy,2018,109712,Original data
+Jamaica,2018,5062,Regression
+Japan,2018,104994,Original data
+Jordan,2018,11264,Regression
+Kazakhstan,2018,7590,Original Update
+Kenya,2018,3051,Regression
+Korea,2018,81331,Original data
+Kuwait,2018,32926,Regression
+Kyrgyzstan,2018,2408,Regression
+Laos,2018,1643,Regression
+Latvia,2018,30192,Original data
+Lesotho,2018,275,Regression
+Liberia,2018,1321,Regression
+Libya,2018,5977,Regression
+Lithuania,2018,20548,Original data
+Luxembourg,2018,262747,Original data
+Madagascar,2018,566,Regression
+Malawi,2018,431,Regression
+Malaysia,2018,7608,Regression
+Maldives,2018,6771,Regression
+Mali,2018,659,Regression
+Malta,2018,79325,Original data
+Mauritania,2018,901,Regression
+Mauritius,2018,25514,Regression
+Mexico,2018,11973,Original data
+Moldova,2018,6404,Regression
+Mongolia,2018,2361,Regression
+Montenegro,2018,28265,Regression
+Morocco,2018,3887,Regression
+Mozambique,2018,365,Regression
+Myanmar,2018,2382,Regression
+Namibia,2018,4364,Regression
+Nepal,2018,1244,Regression
+Netherlands,2018,111563,Original data
+New Zealand,2018,161224,Original data
+Nicaragua,2018,2794,Regression
+Niger,2018,495,Regression
+Nigeria,2018,1285,Regression
+Norway,2018,111911,Original data
+Oman,2018,10841,Regression
+Pakistan,2018,2351,Regression
+Panama,2018,11010,Regression
+Papua New Guinea,2018,2052,Regression
+Paraguay,2018,3378,Regression
+Peru,2018,5231,Regression
+Philippines,2018,2137,Regression
+Poland,2018,18408,Original data
+Portugal,2018,55020,Original data
+Qatar,2018,92432,Regression
+Romania,2018,18346,Original data
+Russia,2018,4965,Original data
+Rwanda,2018,1167,Regression
+Samoa,2018,5597,Regression
+Sao Tome and Principe,2018,1404,Regression
+Saudi Arabia,2018,16518,Regression
+Senegal,2018,1405,Regression
+Serbia,2018,12357,Regression
+Seychelles,2018,21197,Regression
+Sierra Leone,2018,386,Regression
+Singapore,2018,67731,Original data
+Slovakia,2018,33239,Original data
+Slovenia,2018,51038,Original data
+Solomon Islands,2018,4633,Regression
+South Africa,2018,4890,Original data
+Spain,2018,93269,Original data
+Sri Lanka,2018,8719,Regression
+St. Lucia,2018,9337,Regression
+St. Vincent and the Grenadines,2018,5196,Regression
+Suriname,2018,1189,Regression
+Sweden,2018,70294,Original data
+Switzerland,2018,115239,Original data
+Syria,2018,942,Regression
+Taiwan,2018,81067,Original data
+Tajikistan,2018,1914,Regression
+Tanzania,2018,1141,Regression
+Thailand,2018,6530,Original Update
+Togo,2018,398,Regression
+Tonga,2018,17057,Regression
+Trinidad and Tobago,2018,12854,Regression
+Tunisia,2018,5280,Regression
+Turkey,2018,7978,Original data
+Uganda,2018,512,Regression
+United Arab Emirates,2018,24571,Regression
+United Kingdom,2018,110620,Original data
+United States,2018,61940,Original data
+Uruguay,2018,19057,Original Update
+Vanuatu,2018,5028,Regression
+Venezuela,2018,8799,Regression
+Vietnam,2018,3255,Regression
+Yemen,2018,1311,Regression
+Zambia,2018,725,Regression
+Albania,2019,15879,Regression
+Algeria,2019,2612,Regression
+Angola,2019,1199,Regression
+Antigua and Barbuda,2019,7298,Regression
+Argentina,2019,3107,Regression
+Armenia,2019,9326,Regression
+Aruba,2019,17811,Regression
+Australia,2019,210705,Original data
+Austria,2019,78264,Original data
+Azerbaijan,2019,5383,Regression
+Bahamas,2019,9358,Regression
+Bahrain,2019,17105,Regression
+Bangladesh,2019,2951,Regression
+Barbados,2019,25120,Regression
+Belarus,2019,12244,Regression
+Belgium,2019,221145,Original data
+Belize,2019,3070,Regression
+Benin,2019,736,Regression
+Bolivia,2019,4307,Regression
+Bosnia and Herzegovina,2019,14972,Regression
+Botswana,2019,4235,Regression
+Brazil,2019,5061,Original data
+Brunei,2019,5485,Regression
+Bulgaria,2019,16839,Original data
+Burkina Faso,2019,560,Regression
+Burundi,2019,282,Regression
+Cambodia,2019,1979,Regression
+Cameroon,2019,912,Regression
+Canada,2019,115412,Original data
+Central African Republic,2019,245,Regression
+Chad,2019,429,Regression
+Chile,2019,18563,Original data
+Mainland China,2019,23717,Original Update
+Colombia,2019,5206,Original data
+Comoros,2019,1429,Regression
+"Congo, Dem. Rep.",2019,387,Regression
+"Congo, Rep.",2019,740,Regression
+Costa Rica,2019,15200,Regression
+Croatia,2019,31654,Original data
+Cyprus,2019,35656,Original data
+Czechia,2019,19166,Original data
+Denmark,2019,150535,Original data
+Djibouti,2019,948,Regression
+Dominica,2019,10007,Regression
+Ecuador,2019,6760,Regression
+Egypt,2019,6355,Regression
+El Salvador,2019,11756,Regression
+Equatorial Guinea,2019,4830,Regression
+Eritrea,2019,1029,Regression
+Estonia,2019,34525,Original data
+Ethiopia,2019,1350,Regression
+Fiji,2019,6172,Regression
+Finland,2019,73240,Original data
+France,2019,124277,Original data
+Gabon,2019,5241,Regression
+Gambia,2019,571,Regression
+Georgia,2019,4428,Regression
+Germany,2019,56652,Original data
+Ghana,2019,2149,Regression
+Greece,2019,54078,Original data
+Grenada,2019,15085,Regression
+Guinea,2019,860,Regression
+Guinea-Bissau,2019,599,Regression
+Guyana,2019,5261,Regression
+Haiti,2019,262,Regression
+Hong Kong SAR,2019,193967,Regression
+Hungary,2019,23475,Original data
+Iceland,2019,341189,Original data
+India,2019,3493,Original data
+Indonesia,2019,4687,Original Update
+Iran,2019,6060,Regression
+Ireland,2019,91712,Original data
+Israel,2019,73969,Original data
+Italy,2019,109492,Original data
+Jamaica,2019,6966,Regression
+Japan,2019,119531,Original data
+Jordan,2019,10849,Regression
+Kazakhstan,2019,15591,Original Update
+Kenya,2019,3373,Regression
+Korea,2019,86684,Original data
+Kuwait,2019,34592,Regression
+Kyrgyzstan,2019,2371,Regression
+Laos,2019,1612,Regression
+Latvia,2019,33465,Original data
+Lesotho,2019,296,Regression
+Liberia,2019,1368,Regression
+Libya,2019,6835,Regression
+Lithuania,2019,22990,Original data
+Luxembourg,2019,308119,Original data
+Madagascar,2019,606,Regression
+Malawi,2019,509,Regression
+Malaysia,2019,7972,Regression
+Maldives,2019,6375,Regression
+Mali,2019,744,Regression
+Malta,2019,86113,Original data
+Mauritania,2019,974,Regression
+Mauritius,2019,27760,Regression
+Mexico,2019,14116,Original data
+Moldova,2019,7509,Regression
+Mongolia,2019,2502,Regression
+Montenegro,2019,28833,Regression
+Morocco,2019,3935,Regression
+Mozambique,2019,412,Regression
+Myanmar,2019,2224,Regression
+Namibia,2019,4551,Regression
+Nepal,2019,1290,Regression
+Netherlands,2019,118936,Original data
+New Zealand,2019,166252,Original data
+Nicaragua,2019,3968,Regression
+Niger,2019,533,Regression
+Nigeria,2019,1598,Regression
+Norway,2019,118252,Original data
+Oman,2019,10837,Regression
+Pakistan,2019,2102,Regression
+Panama,2019,14324,Regression
+Papua New Guinea,2019,2037,Regression
+Paraguay,2019,4109,Regression
+Peru,2019,7066,Regression
+Philippines,2019,2780,Regression
+Poland,2019,15170,Original data
+Portugal,2019,60213,Original data
+Qatar,2019,93631,Regression
+Romania,2019,18704,Original data
+Russia,2019,6719,Original data
+Rwanda,2019,1273,Regression
+Samoa,2019,5633,Regression
+Sao Tome and Principe,2019,1655,Regression
+Saudi Arabia,2019,17300,Regression
+Senegal,2019,1475,Regression
+Serbia,2019,13733,Regression
+Seychelles,2019,24291,Regression
+Sierra Leone,2019,405,Regression
+Singapore,2019,82712,Original data
+Slovakia,2019,37043,Original data
+Slovenia,2019,60296,Original data
+Solomon Islands,2019,4244,Regression
+South Africa,2019,5342,Original data
+Spain,2019,97785,Original data
+Sri Lanka,2019,9072,Regression
+St. Lucia,2019,10685,Regression
+St. Vincent and the Grenadines,2019,6250,Regression
+Suriname,2019,1586,Regression
+Sweden,2019,74771,Original data
+Switzerland,2019,139550,Original data
+Syria,2019,868,Regression
+Taiwan,2019,88767,Original data
+Tajikistan,2019,1769,Regression
+Tanzania,2019,1305,Regression
+Thailand,2019,10667,Original Update
+Togo,2019,452,Regression
+Tonga,2019,16619,Regression
+Trinidad and Tobago,2019,18495,Regression
+Tunisia,2019,6210,Regression
+Turkey,2019,8220,Original data
+Uganda,2019,581,Regression
+United Arab Emirates,2019,25765,Regression
+United Kingdom,2019,128668,Original data
+United States,2019,69349,Original data
+Uruguay,2019,24028,Original Update
+Vanuatu,2019,4542,Regression
+Venezuela,2019,9191,Regression
+Vietnam,2019,4464,Regression
+Yemen,2019,1374,Regression
+Zambia,2019,715,Regression
+Albania,2020,15032,Regression Update
+Algeria,2020,2422,Regression Update
+Angola,2020,870,Regression Update
+Antigua and Barbuda,2020,6915,Regression Update
+Argentina,2020,2575,Regression Update
+Armenia,2020,8450,Regression Update
+Aruba,2020,15652,Regression Update
+Australia,2020,245454,Original data
+Austria,2020,80830,Original data
+Azerbaijan,2020,5801,Regression Update
+Bahamas,2020,7305,Regression Update
+Bahrain,2020,15924,Regression Update
+Bangladesh,2020,3312,Regression Update
+Barbados,2020,24692,Regression Update
+Belarus,2020,11983,Regression Update
+Belgium,2020,271617,Original data
+Belize,2020,2799,Regression Update
+Benin,2020,915,Regression Update
+Bolivia,2020,4079,Regression Update
+Bosnia and Herzegovina,2020,14027,Regression Update
+Botswana,2020,4086,Regression Update
+Brazil,2020,3757,Original data
+Brunei,2020,5622,Regression Update
+Bulgaria,2020,19102,Original data
+Burkina Faso,2020,591,Regression Update
+Burundi,2020,343,Regression Update
+Cambodia,2020,1912,Regression Update
+Cameroon,2020,938,Regression Update
+Canada,2020,135004,Original data
+Central African Republic,2020,259,Regression Update
+Chad,2020,446,Regression Update
+Chile,2020,19564,Original data
+Mainland China,2020,24142,Original Update
+Colombia,2020,4877,Original data
+Comoros,2020,1365,Regression Update
+"Congo, Dem. Rep.",2020,361,Regression Update
+"Congo, Rep.",2020,392,Regression Update
+Costa Rica,2020,15487,Regression Update
+Croatia,2020,31166,Original data
+Cyprus,2020,37920,Original data
+Czechia,2020,22613,Original data
+Denmark,2020,177946,Original data
+Djibouti,2020,1017,Regression Update
+Dominica,2020,11172,Regression Update
+Ecuador,2020,6248,Regression Update
+Egypt,2020,7595,Regression Update
+El Salvador,2020,11677,Regression Update
+Equatorial Guinea,2020,4897,Regression Update
+Eritrea,2020,1134,Regression Update
+Estonia,2020,38281,Original data
+Ethiopia,2020,1638,Regression Update
+Fiji,2020,5968,Regression Update
+Finland,2020,83247,Original data
+France,2020,143224,Original data
+Gabon,2020,4947,Regression Update
+Gambia,2020,666,Regression Update
+Georgia,2020,4569,Regression Update
+Germany,2020,65864,Original data
+Ghana,2020,2525,Regression Update
+Greece,2020,62655,Original data
+Grenada,2020,15646,Regression Update
+Guinea,2020,1226,Regression Update
+Guinea-Bissau,2020,643,Regression Update
+Guyana,2020,4531,Regression Update
+Haiti,2020,291,Regression Update
+Hong Kong SAR,2020,194127,Regression Update
+Hungary,2020,25168,Original data
+Iceland,2020,329925,Original data
+India,2020,3212,Original Update
+Indonesia,2020,4737,Original Update
+Iran,2020,8423,Regression Update
+Ireland,2020,89581,Original data
+Israel,2020,80848,Original data
+Italy,2020,122338,Original data
+Jamaica,2020,6229,Regression Update
+Japan,2020,126294,Original data
+Jordan,2020,11679,Regression Update
+Kazakhstan,2020,16706,Original Update
+Kenya,2020,3645,Regression Update
+Korea,2020,102562,Original data
+Kuwait,2020,29793,Regression Update
+Kyrgyzstan,2020,2065,Regression Update
+Laos,2020,1609,Regression Update
+Latvia,2020,37430,Original data
+Lesotho,2020,335,Regression Update
+Liberia,2020,1540,Regression Update
+Libya,2020,6240,Regression Update
+Lithuania,2020,27262,Original data
+Luxembourg,2020,352254,Original data
+Madagascar,2020,665,Regression Update
+Malawi,2020,577,Regression Update
+Malaysia,2020,7518,Regression Update
+Maldives,2020,6918,Regression Update
+Mali,2020,819,Regression Update
+Malta,2020,95832,Original data
+Mauritania,2020,1010,Regression Update
+Mauritius,2020,27495,Regression Update
+Mexico,2020,14282,Original data
+Moldova,2020,7748,Regression Update
+Mongolia,2020,2483,Regression Update
+Montenegro,2020,34826,Regression Update
+Morocco,2020,3993,Regression Update
+Mozambique,2020,396,Regression Update
+Myanmar,2020,3369,Regression Update
+Namibia,2020,4474,Regression Update
+Nepal,2020,1350,Regression Update
+Netherlands,2020,143968,Original data
+New Zealand,2020,194224,Original data
+Nicaragua,2020,4065,Regression Update
+Niger,2020,578,Regression Update
+Nigeria,2020,1608,Regression Update
+Norway,2020,134104,Original data
+Oman,2020,8910,Regression Update
+Pakistan,2020,2180,Regression Update
+Panama,2020,14228,Regression Update
+Papua New Guinea,2020,2091,Regression Update
+Paraguay,2020,3704,Regression Update
+Peru,2020,6362,Regression Update
+Philippines,2020,2978,Regression Update
+Poland,2020,16614,Original data
+Portugal,2020,70421,Original data
+Qatar,2020,79852,Regression Update
+Romania,2020,18655,Original data
+Russia,2020,5864,Original data
+Rwanda,2020,1364,Regression Update
+Samoa,2020,5270,Regression Update
+Sao Tome and Principe,2020,2021,Regression Update
+Saudi Arabia,2020,17748,Regression Update
+Senegal,2020,1712,Regression Update
+Serbia,2020,13802,Regression Update
+Seychelles,2020,18953,Regression Update
+Sierra Leone,2020,323,Regression Update
+Singapore,2020,90152,Original data
+Slovakia,2020,43053,Original data
+Slovenia,2020,72384,Original data
+Solomon Islands,2020,4364,Regression Update
+South Africa,2020,5218,Original data
+Spain,2020,108232,Original data
+Sri Lanka,2020,9171,Regression Update
+St. Lucia,2020,9776,Regression Update
+St. Vincent and the Grenadines,2020,6322,Regression Update
+Suriname,2020,1534,Regression Update
+Sweden,2020,95147,Original data
+Switzerland,2020,153917,Original data
+Syria,2020,503,Regression Update
+Taiwan,2020,99899,Original data
+Tajikistan,2020,1712,Regression Update
+Tanzania,2020,1476,Regression Update
+Thailand,2020,8985,Original Update
+Togo,2020,464,Regression Update
+Tonga,2020,14529,Regression Update
+Trinidad and Tobago,2020,18248,Regression Update
+Tunisia,2020,7079,Regression Update
+Turkey,2020,7691,Original data
+Uganda,2020,699,Regression Update
+United Arab Emirates,2020,21022,Regression Update
+United Kingdom,2020,138664,Original data
+United States,2020,79437,Original data
+Uruguay,2020,22956,Original Update
+Vanuatu,2020,4577,Regression Update
+Venezuela,2020,8858,Regression Update
+Vietnam,2020,4362,Regression Update
+Yemen,2020,1454,Regression Update
+Zambia,2020,594,Regression Update
+Albania,2021,15679,Regression Update
+Algeria,2021,2553,Regression Update
+Angola,2021,1334,Regression Update
+Antigua and Barbuda,2021,7989,Regression Update
+Argentina,2021,3740,Regression Update
+Armenia,2021,10174,Regression Update
+Aruba,2021,17536,Regression Update
+Australia,2021,276079,Original data
+Austria,2021,74048,Original data
+Azerbaijan,2021,6725,Regression Update
+Bahamas,2021,9379,Regression Update
+Bahrain,2021,13230,Regression Update
+Bangladesh,2021,3773,Regression Update
+Barbados,2021,26560,Regression Update
+Belarus,2021,15096,Regression Update
+Belgium,2021,257793,Original data
+Belize,2021,3347,Regression Update
+Benin,2021,864,Regression Update
+Bolivia,2021,4462,Regression Update
+Bosnia and Herzegovina,2021,14643,Regression Update
+Botswana,2021,4426,Regression Update
+Brazil,2021,4156,Original Update
+Brunei,2021,5821,Regression Update
+Bulgaria,2021,19682,Original data
+Burkina Faso,2021,534,Regression Update
+Burundi,2021,385,Regression Update
+Cambodia,2021,2018,Regression Update
+Cameroon,2021,899,Regression Update
+Canada,2021,152948,Original data
+Central African Republic,2021,259,Regression Update
+Chad,2021,441,Regression Update
+Chile,2021,17554,Original data
+Mainland China,2021,28537,Original Update
+Colombia,2021,4722,Original data
+Comoros,2021,1277,Regression Update
+"Congo, Dem. Rep.",2021,440,Regression Update
+"Congo, Rep.",2021,352,Regression Update
+Costa Rica,2021,15790,Regression Update
+Croatia,2021,33124,Original data
+Cyprus,2021,37913,Original data
+Czechia,2021,22960,Original data
+Denmark,2021,196253,Original data
+Djibouti,2021,1076,Regression Update
+Dominica,2021,12289,Regression Update
+Ecuador,2021,6744,Regression Update
+Egypt,2021,8537,Regression Update
+El Salvador,2021,13285,Regression Update
+Equatorial Guinea,2021,5155,Regression Update
+Eritrea,2021,1259,Regression Update
+Estonia,2021,40572,Original data
+Ethiopia,2021,1742,Regression Update
+Fiji,2021,5182,Regression Update
+Finland,2021,81325,Original data
+France,2021,140218,Original data
+Gabon,2021,4811,Regression Update
+Gambia,2021,722,Regression Update
+Georgia,2021,5940,Regression Update
+Germany,2021,63830,Original data
+Ghana,2021,2736,Regression Update
+Greece,2021,54977,Original data
+Grenada,2021,17687,Regression Update
+Guinea,2021,1516,Regression Update
+Guinea-Bissau,2021,624,Regression Update
+Guyana,2021,5121,Regression Update
+Haiti,2021,263,Regression Update
+Hong Kong SAR,2021,202536,Regression Update
+Hungary,2021,26577,Original data
+Iceland,2021,367956,Original data
+India,2021,3656,Original Update
+Indonesia,2021,4713,Original Update
+Iran,2021,12665,Regression Update
+Ireland,2021,94393,Original data
+Israel,2021,87908,Original Update
+Italy,2021,114412,Original data
+Jamaica,2021,6494,Regression Update
+Japan,2021,117136,Original data
+Jordan,2021,13150,Regression Update
+Kazakhstan,2021,19535,Original Update
+Kenya,2021,4058,Regression Update
+Korea,2021,102952,Original data
+Kuwait,2021,35124,Regression Update
+Kyrgyzstan,2021,2588,Regression Update
+Laos,2021,1541,Regression Update
+Latvia,2021,40764,Original data
+Lesotho,2021,321,Regression Update
+Liberia,2021,1681,Regression Update
+Libya,2021,4429,Regression Update
+Lithuania,2021,29527,Original data
+Luxembourg,2021,347508,Original data
+Madagascar,2021,679,Regression Update
+Malawi,2021,600,Regression Update
+Malaysia,2021,7846,Regression Update
+Maldives,2021,7340,Regression Update
+Mali,2021,818,Regression Update
+Malta,2021,96245,Original data
+Mauritania,2021,1124,Regression Update
+Mauritius,2021,28921,Regression Update
+Mexico,2021,15837,Original data
+Moldova,2021,8874,Regression Update
+Mongolia,2021,2867,Regression Update
+Montenegro,2021,38463,Regression Update
+Morocco,2021,4084,Regression Update
+Mozambique,2021,495,Regression Update
+Myanmar,2021,3777,Regression Update
+Namibia,2021,4660,Regression Update
+Nepal,2021,1496,Regression Update
+Netherlands,2021,143673,Original data
+New Zealand,2021,223701,Original data
+Nicaragua,2021,4596,Regression Update
+Niger,2021,564,Regression Update
+Nigeria,2021,1358,Regression Update
+Norway,2021,137025,Original data
+Oman,2021,9823,Regression Update
+Pakistan,2021,2225,Regression Update
+Panama,2021,15052,Regression Update
+Papua New Guinea,2021,2208,Regression Update
+Paraguay,2021,4387,Regression Update
+Peru,2021,6506,Regression Update
+Philippines,2021,2973,Regression Update
+Poland,2021,16793,Original data
+Portugal,2021,68430,Original data
+Qatar,2021,86526,Regression Update
+Romania,2021,19383,Original data
+Russia,2021,6897,Original data
+Rwanda,2021,1508,Regression Update
+Samoa,2021,4608,Regression Update
+Sao Tome and Principe,2021,1742,Regression Update
+Saudi Arabia,2021,19540,Regression Update
+Senegal,2021,1626,Regression Update
+Serbia,2021,15045,Regression Update
+Seychelles,2021,31461,Regression Update
+Sierra Leone,2021,343,Regression Update
+Singapore,2021,93696,Original data
+Slovakia,2021,40993,Original data
+Slovenia,2021,72727,Original data
+Solomon Islands,2021,3798,Regression Update
+South Africa,2021,5252,Original data
+Spain,2021,107342,Original data
+Sri Lanka,2021,9925,Regression Update
+St. Lucia,2021,10816,Regression Update
+St. Vincent and the Grenadines,2021,6844,Regression Update
+Suriname,2021,1538,Regression Update
+Sweden,2021,91055,Original data
+Switzerland,2021,168585,Original data
+Syria,2021,511,Regression Update
+Taiwan,2021,111969,Original data
+Tajikistan,2021,1871,Regression Update
+Tanzania,2021,1794,Regression Update
+Thailand,2021,8143,Original Update
+Togo,2021,468,Regression Update
+Tonga,2021,16240,Regression Update
+Trinidad and Tobago,2021,21234,Regression Update
+Tunisia,2021,7083,Regression Update
+Turkey,2021,6178,Original data
+Uganda,2021,738,Regression Update
+United Arab Emirates,2021,26090,Regression Update
+United Kingdom,2021,155813,Original data
+United States,2021,93280,Original data
+Uruguay,2021,25471,Original Update
+Vanuatu,2021,4253,Regression Update
+Venezuela,2021,10617,Regression Update
+Vietnam,2021,4868,Regression Update
+Yemen,2021,1386,Regression Update
+Zambia,2021,832,Regression Update
+Albania,2022,17280,Regression Update
+Algeria,2022,3226,Regression Update
+Angola,2022,1716,Regression Update
+Antigua and Barbuda,2022,8916,Regression Update
+Argentina,2022,4354,Regression Update
+Armenia,2022,14215,Regression Update
+Aruba,2022,18428,Regression Update
+Australia,2022,247453,Original data
+Austria,2022,68492,Original data
+Azerbaijan,2022,9209,Regression Update
+Bahamas,2022,10885,Regression Update
+Bahrain,2022,13904,Regression Update
+Bangladesh,2022,3842,Regression Update
+Barbados,2022,31436,Regression Update
+Belarus,2022,18466,Regression Update
+Belgium,2022,249937,Original data
+Belize,2022,3928,Regression Update
+Benin,2022,922,Regression Update
+Bolivia,2022,4913,Regression Update
+Bosnia and Herzegovina,2022,16484,Regression Update
+Botswana,2022,3591,Regression Update
+Brazil,2022,5702,Original Update
+Brunei,2022,6983,Regression Update
+Bulgaria,2022,22759,Original data
+Burkina Faso,2022,563,Regression Update
+Burundi,2022,453,Regression Update
+Cambodia,2022,2185,Regression Update
+Cameroon,2022,910,Regression Update
+Canada,2022,137633,Original data
+Central African Republic,2022,260,Regression Update
+Chad,2022,483,Regression Update
+Chile,2022,19544,Original data
+Mainland China,2022,27273,Original Update
+Colombia,2022,4450,Original data
+Comoros,2022,1256,Regression Update
+"Congo, Dem. Rep.",2022,492,Regression Update
+"Congo, Rep.",2022,380,Regression Update
+Costa Rica,2022,19356,Regression Update
+Croatia,2022,34837,Original data
+Cyprus,2022,40957,Original data
+Czechia,2022,23502,Original data
+Denmark,2022,186041,Original data
+Djibouti,2022,1285,Regression Update
+Dominica,2022,13789,Regression Update
+Ecuador,2022,7610,Regression Update
+Egypt,2022,6656,Regression Update
+El Salvador,2022,15049,Regression Update
+Equatorial Guinea,2022,7501,Regression Update
+Eritrea,2022,1431,Regression Update
+Estonia,2022,39586,Original data
+Ethiopia,2022,2124,Regression Update
+Fiji,2022,5950,Regression Update
+Finland,2022,84093,Original data
+France,2022,133137,Original data
+Gabon,2022,5487,Regression Update
+Gambia,2022,735,Regression Update
+Georgia,2022,9451,Regression Update
+Germany,2022,66735,Original data
+Ghana,2022,2622,Regression Update
+Greece,2022,53501,Original data
+Grenada,2022,19736,Regression Update
+Guinea,2022,2060,Regression Update
+Guinea-Bissau,2022,664,Regression Update
+Guyana,2022,6896,Regression Update
+Haiti,2022,207,Regression Update
+Hong Kong SAR,2022,202406,Regression Update
+Hungary,2022,26416,Original data
+Iceland,2022,413193,Original Update
+India,2022,3755,Original Update
+Indonesia,2022,4819,Original Update
+Iran,2022,17341,Regression Update
+Ireland,2022,90741,Original data
+Israel,2022,77604,Original Update
+Italy,2022,107315,Original data
+Jamaica,2022,7529,Regression Update
+Japan,2022,103681,Original data
+Jordan,2022,14219,Regression Update
+Kazakhstan,2022,25225,Original Update
+Kenya,2022,4356,Regression Update
+Korea,2022,92719,Original data
+Kuwait,2022,41605,Regression Update
+Kyrgyzstan,2022,3398,Regression Update
+Laos,2022,1366,Regression Update
+Latvia,2022,46899,Original data
+Lesotho,2022,266,Regression Update
+Liberia,2022,1977,Regression Update
+Libya,2022,5223,Regression Update
+Lithuania,2022,32385,Original data
+Luxembourg,2022,360715,Original data
+Madagascar,2022,658,Regression Update
+Malawi,2022,620,Regression Update
+Malaysia,2022,8523,Regression Update
+Maldives,2022,7970,Regression Update
+Mali,2022,863,Regression Update
+Malta,2022,96835,Original data
+Mauritania,2022,1125,Regression Update
+Mauritius,2022,31103,Regression Update
+Mexico,2022,18920,Original data
+Moldova,2022,10131,Regression Update
+Mongolia,2022,3003,Regression Update
+Montenegro,2022,43438,Regression Update
+Morocco,2022,3896,Regression Update
+Mozambique,2022,570,Regression Update
+Myanmar,2022,3636,Regression Update
+Namibia,2022,4832,Regression Update
+Nepal,2022,1685,Regression Update
+Netherlands,2022,112450,Original data
+New Zealand,2022,193065,Original data
+Nicaragua,2022,5133,Regression Update
+Niger,2022,599,Regression Update
+Nigeria,2022,1507,Regression Update
+Norway,2022,143887,Original data
+Oman,2022,11377,Regression Update
+Pakistan,2022,2076,Regression Update
+Panama,2022,15724,Regression Update
+Papua New Guinea,2022,1828,Regression Update
+Paraguay,2022,4930,Regression Update
+Peru,2022,7555,Regression Update
+Philippines,2022,3155,Regression Update
+Poland,2022,20263,Original data
+Portugal,2022,70409,Original data
+Qatar,2022,90262,Regression Update
+Romania,2022,21545,Original data
+Russia,2022,8595,Original data
+Rwanda,2022,1711,Regression Update
+Samoa,2022,4150,Regression Update
+Sao Tome and Principe,2022,1775,Regression Update
+Saudi Arabia,2022,20701,Regression Update
+Senegal,2022,1664,Regression Update
+Serbia,2022,16462,Regression Update
+Seychelles,2022,37787,Regression Update
+Sierra Leone,2022,329,Regression Update
+Singapore,2022,99488,Original data
+Slovakia,2022,40703,Original data
+Slovenia,2022,75600,Original data
+Solomon Islands,2022,3429,Regression Update
+South Africa,2022,5141,Original Update
+Spain,2022,107507,Original data
+Sri Lanka,2022,8615,Regression Update
+St. Lucia,2022,12454,Regression Update
+St. Vincent and the Grenadines,2022,7357,Regression Update
+Suriname,2022,1444,Regression Update
+Sweden,2022,77515,Original data
+Switzerland,2022,167353,Original data
+Syria,2022,680,Regression Update
+Taiwan,2022,108247,Original Update
+Tajikistan,2022,1863,Regression Update
+Tanzania,2022,2005,Regression Update
+Thailand,2022,9602,Original Update
+Togo,2022,488,Regression Update
+Tonga,2022,20960,Regression Update
+Trinidad and Tobago,2022,22957,Regression Update
+Tunisia,2022,7298,Regression Update
+Turkey,2022,5488,Original data
+Uganda,2022,798,Regression Update
+United Arab Emirates,2022,31761,Regression Update
+United Kingdom,2022,151825,Original data
+United States,2022,107739,Original data
+Uruguay,2022,33522,Original Update
+Vanuatu,2022,5276,Regression Update
+Venezuela,2022,12955,Regression Update
+Vietnam,2022,5309,Regression Update
+Yemen,2022,1406,Regression Update
+Zambia,2022,774,Regression Update
