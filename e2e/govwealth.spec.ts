@@ -44,3 +44,39 @@ test("government wealth: every view, measure, year and table", async ({ page }) 
   }
   expect(problems).toEqual([]);
 });
+
+test("government wealth: background by party in office", async ({ page }) => {
+  await page.goto("/#gov-wealth");
+  const p = page.locator("#panel-gov-wealth");
+  const toggle = p.getByRole("checkbox", { name: "Colour background by party in office" });
+  const bands = p.getByTestId("office");
+  await expect(toggle).not.toBeChecked();
+  await expect(bands).toHaveCount(0);
+  await toggle.check();
+  // Coalition to 2007, Labor to 2013, Coalition to 2022, Labor since.
+  await expect(bands).toHaveCount(4);
+  await expect(p.getByTestId("office-key")).toContainText("Labor");
+  await expect(p.getByTestId("reading")).toContainText("In office federally: Labor");
+  await p.getByRole("slider", { name: "Year" }).fill("0");
+  await expect(p.getByTestId("reading")).toContainText("In office federally: Coalition");
+
+  for (const id of ["balance", "levels", "debt", "purpose"]) {
+    await p.getByLabel("View").selectOption(id);
+    await expect(bands.first()).toBeVisible();
+    for (const width of [1280, 375]) {
+      await page.setViewportSize({ width, height: 1000 });
+      await page.waitForTimeout(150);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth), `${id} at ${width}`).toBeLessThanOrEqual(width);
+      if (shots) await page.screenshot({ path: `${shots}/party-${id}-${width}.png`, fullPage: true });
+    }
+  }
+
+  // Five separate dates have no timeline to shade.
+  await p.getByLabel("View").selectOption("works");
+  await expect(toggle).toHaveCount(0);
+  await expect(bands).toHaveCount(0);
+  await p.getByLabel("View").selectOption("debt");
+  await expect(toggle).toBeChecked();
+  await toggle.uncheck();
+  await expect(bands).toHaveCount(0);
+});
