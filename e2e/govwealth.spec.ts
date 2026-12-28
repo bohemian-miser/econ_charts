@@ -112,3 +112,60 @@ test("government wealth: adjust for inflation", async ({ page }) => {
   await p.getByLabel("View").selectOption("works");
   await expect(toggle).toHaveCount(0);
 });
+
+test("government wealth: switch between countries and compare them", async ({ page }) => {
+  const problems: string[] = [];
+  page.on("console", (m) => m.type() === "error" && problems.push(m.text()));
+  page.on("pageerror", (e) => problems.push(e.message));
+  await page.goto("/#gov-wealth");
+  const p = page.locator("#panel-gov-wealth");
+  const country = p.getByLabel("Country");
+  const reading = p.getByTestId("reading");
+  await country.selectOption({ label: "New Zealand" });
+  await expect(reading).toContainText("30 June 2025");
+  await p.getByLabel("Measure").selectOption({ label: "NZ$ billion" });
+  await expect(reading).toContainText("NZ$470b");
+
+  // The year, money and party colours carry over.
+  await p.getByRole("slider", { name: "Year" }).fill("11");
+  await expect(reading).toContainText("30 June 2020");
+  await p.getByRole("checkbox", { name: "Colour background by party in office" }).check();
+  await country.selectOption({ label: "United Kingdom" });
+  await expect(reading).toContainText("31 December 2020");
+  await expect(p.getByLabel("Measure")).toHaveValue("money");
+  await expect(reading).toContainText("In office: Conservative");
+  await p.getByRole("checkbox", { name: "Adjust for inflation" }).check();
+  await expect(p.getByText(/£ billion in 2024 prices/).first()).toBeVisible();
+  await p.getByRole("checkbox", { name: "Adjust for inflation" }).uncheck();
+  await country.selectOption({ label: "Australia" });
+  await expect(p.getByRole("heading", { level: 1 })).toHaveText("What all Australian governments own and owe");
+  await expect(reading).toContainText("Minerals");
+
+  const shoot = async (name: string) => {
+    for (const width of [1280, 375]) {
+      await page.setViewportSize({ width, height: 1000 });
+      await page.waitForTimeout(150);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth), `${name} at ${width}`).toBeLessThanOrEqual(width);
+      if (shots) await page.screenshot({ path: `${shots}/world-${name}-${width}.png`, fullPage: true });
+    }
+  };
+  await p.getByLabel("Measure").selectOption("gdp");
+  await p.getByRole("slider", { name: "Year" }).fill("35");
+  for (const code of ["AUS", "NZL", "GBR", "USA", "CAN", "NOR", "JPN"]) {
+    await country.selectOption(code);
+    await shoot(code);
+  }
+
+  await country.selectOption({ label: "All seven together" });
+  await expect(p.getByRole("checkbox", { name: "Colour background by party in office" })).toHaveCount(0);
+  const lines = p.locator("svg[role=img] circle");
+  await expect(lines).toHaveCount(7);
+  await shoot("alike");
+  await reading.getByRole("checkbox", { name: /Norway/ }).uncheck();
+  await expect(lines).toHaveCount(6);
+  await shoot("alike-six");
+  await p.getByLabel("View").selectOption("published");
+  await expect(lines).toHaveCount(5);
+  await shoot("published");
+  expect(problems).toEqual([]);
+});

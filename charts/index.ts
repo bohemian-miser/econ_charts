@@ -6,7 +6,7 @@ import { wealth } from "./wealth";
 
 /** Bar chart races between countries. */
 export const charts: ChartSpec[] = [misery, wealth];
-/** One country over time. */
+/** Countries one at a time, over the years. */
 export const histories: HistorySpec[] = [govWealth];
 
 /** One tab per chart, in this order. */

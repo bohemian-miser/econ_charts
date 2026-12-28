@@ -8,7 +8,7 @@ Bar chart races, and one long history, built with Next.js and TypeScript, publis
 | Unemployment + inflation | IMF DataMapper `LUR`, `PCPIPCH` (default) | 2000–2026, 2026 is a projection |
 | | World Bank `SL.UEM.TOTL.ZS`, `FP.CPI.TOTL.ZG` | 2000–2025 |
 | Median wealth per adult | UBS / Credit Suisse Global Wealth Databook 2023, Table 2-2 | 2000–2022 |
-| Australian government wealth | Final Budget Outcomes and budget papers since 1901, RBA | five views, 1901–2026 |
+| Government wealth | Australia: Final Budget Outcomes and budget papers since 1901, RBA. Seven countries: OECD, Stats NZ, Statistics Norway | Australia 1901–2026, others from 1970 at the earliest |
 
 The population and GDP filters use IMF `LP` and `NGDPD` for 2025, whatever year is on screen, so that countries don't
 come and go during playback. The two compared countries are never filtered out.
@@ -58,6 +58,16 @@ has the address of the PDF it came from.
 - The views use different measures, so they are not joined into one line. A dashed line marks each change of method.
 - Party in office comes from the dates in `lib/office.ts`. Add a line there after a change of government.
 
+### Government wealth in other countries
+
+`scripts/ingest-govwealth-world.ts` builds `data/govwealth-world.json`. The [report](<reports/Government wealth in seven countries.md>)
+explains the comparison. Before changing the script, know that:
+
+- The OECD labels years differently from table to table. The comment at the top says how each country is lined up on one date, and
+  a test compares the result with each country's own statistics.
+- The country has to be in the OECD address itself. Its cache ignores the filters after the `?`.
+- `CACHE_DIR=some/folder` keeps downloads, so a run cut short can carry on.
+
 ## Adding a chart
 
 For a race between countries:
@@ -73,4 +83,4 @@ It gets a tab with playback, country switches, comparison pickers, tooltips, the
 `lib/race/` holds the drawing code and doesn't use React: `frame.ts` ranks and tweens, `paint.ts` draws a frame to a
 canvas, `player.ts` runs it live and `gif.ts` exports it. Colours are in `theme.ts`.
 
-For one country over time, write a `HistorySpec` (`lib/history.ts`) and add it to `histories` in `charts/index.ts`.
+For countries one at a time, write a `HistorySpec` (`lib/history.ts`) and add it to `histories` in `charts/index.ts`.

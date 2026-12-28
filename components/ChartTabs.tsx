@@ -52,7 +52,7 @@ export function ChartTabs() {
       </div>
       {tabs.map((c) => (
         <div key={c.id} id={`panel-${c.id}`} role="tabpanel" aria-labelledby={`tab-${c.id}`} hidden={c !== active}>
-          {"views" in c ? <HistoryChart spec={c} /> : <RaceChart spec={c} active={c === active} />}
+          {"places" in c ? <HistoryChart spec={c} /> : <RaceChart spec={c} active={c === active} />}
         </div>
       ))}
     </>
