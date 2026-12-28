@@ -1,4 +1,5 @@
 import { z } from "zod";
+import type { Office } from "./office";
 import { Source } from "./schema";
 
 const Cells = z.array(z.number().nullable());
@@ -9,7 +10,8 @@ export const HistoryView = z
     years: z.array(z.number().int()).min(1),
     /** Unit → series key → one cell per year. Liabilities are negative. */
     values: z.record(z.string(), z.record(z.string(), Cells)),
-    sources: z.array(Source).min(1),
+    /** Not every publisher says when a table was last updated. */
+    sources: z.array(Source.partial({ lastUpdated: true })).min(1),
   })
   .superRefine((v, ctx) => {
     if (v.years.some((y, i) => i > 0 && y <= v.years[i - 1])) ctx.addIssue({ code: "custom", path: ["years"], message: "must ascend" });
@@ -40,6 +42,8 @@ export interface HistoryUnit {
   tick(v: number): string;
   /** The same figures adjusted for inflation. */
   real?: HistoryUnit;
+  /** How the figures were adjusted. */
+  note?: string;
 }
 
 export interface HistoryViewSpec {
@@ -48,6 +52,8 @@ export interface HistoryViewSpec {
   title: string;
   subtitle: string;
   form: "stack" | "lines";
+  /** Each line can be switched off. */
+  choose?: boolean;
   /** For stacks: positive series from the outside in to zero, then negative series from zero outwards. */
   series: HistorySeries[];
   /** Drawn over a stack as a line. */
@@ -61,12 +67,21 @@ export interface HistoryViewSpec {
   data: HistoryView;
 }
 
-/** A tab showing one country's history in several views. */
+/** One country, or a comparison of several. */
+export interface HistoryPlace {
+  id: string;
+  name: string;
+  /** Who governed, for colouring the background. */
+  office?: Office;
+  report?: { label: string; url: string };
+  views: [HistoryViewSpec, ...HistoryViewSpec[]];
+}
+
+/** A tab showing the history of one or more countries. */
 export interface HistorySpec {
   id: string;
   tab: string;
-  report?: { label: string; url: string };
-  views: [HistoryViewSpec, ...HistoryViewSpec[]];
+  places: [HistoryPlace, ...HistoryPlace[]];
 }
 
 /** The lowest and highest point any column or line reaches. */

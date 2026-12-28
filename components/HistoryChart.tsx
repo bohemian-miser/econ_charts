@@ -4,7 +4,7 @@ import { type PointerEvent, useEffect, useRef, useState } from "react";
 import { ticks } from "d3-array";
 import { type HistorySpec, type HistoryUnit, type HistoryViewSpec, extent, stackAt } from "@/lib/history";
 import { yearRanges } from "@/lib/format";
-import { OFFICE_SOURCE, SIDES, hasTimeline, inOffice, officeBands } from "@/lib/office";
+import { type Office, hasTimeline, inOffice, officeBands } from "@/lib/office";
 import { INK } from "@/lib/race/theme";
 import { control } from "./styles";
 
@@ -17,7 +17,8 @@ interface PlotProps {
   view: HistoryViewSpec;
   unit: HistoryUnit;
   index: number;
-  office: boolean;
+  /** Set when the background is coloured by who governed. */
+  office?: Office;
   onIndex(i: number): void;
 }
 
@@ -77,14 +78,14 @@ function Plot({ view, unit, index, office, onIndex }: PlotProps) {
         onPointerDown={point}
       >
         {office &&
-          officeBands(years).map((b) => (
+          officeBands(office, years).map((b) => (
             <rect
               key={b.from}
               x={left + band * b.from}
               y={top}
               width={band * (b.to - b.from)}
               height={HEIGHT - top - BOTTOM}
-              fill={SIDES.find((s) => s.side === b.side)!.fill}
+              fill={b.side.fill}
               data-testid="office"
             />
           ))}
@@ -130,14 +131,14 @@ function Plot({ view, unit, index, office, onIndex }: PlotProps) {
 
         {/* Full-height columns can hide the background, so the parties also run along the foot. */}
         {office &&
-          officeBands(years).map((b) => (
+          officeBands(office, years).map((b) => (
             <rect
               key={b.from}
               x={left + band * b.from}
               y={HEIGHT - BOTTOM + 1}
               width={band * (b.to - b.from)}
               height={4}
-              fill={SIDES.find((s) => s.side === b.side)!.strip}
+              fill={b.side.strip}
             />
           ))}
 
@@ -190,7 +191,7 @@ function Plot({ view, unit, index, office, onIndex }: PlotProps) {
 }
 
 /** The chosen year's figures. Doubles as the legend. */
-function Reading({ view, unit, index, office }: Omit<PlotProps, "onIndex">) {
+function Reading({ view, unit, index, office, hidden, onToggle }: Omit<PlotProps, "onIndex"> & { hidden: Set<string>; onToggle(key: string): void }) {
   const table = view.data.values[unit.key];
   const groups = [...new Set(view.series.map((s) => s.group))];
   const sum = (keys: string[]) => keys.reduce((t, k) => t + (table[k][index] ?? 0), 0);
@@ -198,9 +199,15 @@ function Reading({ view, unit, index, office }: Omit<PlotProps, "onIndex">) {
   return (
     <div className="w-full shrink-0 text-sm lg:w-72" data-testid="reading">
       <p className="font-semibold">{view.yearLabel(view.data.years[index])}</p>
-      {office && <p className="text-neutral-600">In office federally: {inOffice(view.data.years[index])}</p>}
+      {office && (
+        <p className="text-neutral-600">
+          {office.label}: {inOffice(office, view.data.years[index])}
+        </p>
+      )}
       {groups.map((group) => {
         const series = view.series.filter((s) => s.group === group);
+        // Debts are stored as negatives but read as amounts owed.
+        const owed = sum(series.map((s) => s.key)) < 0 ? -1 : 1;
         return (
           <div key={group ?? ""} className="mt-3">
             {adds && (
@@ -212,6 +219,18 @@ function Reading({ view, unit, index, office }: Omit<PlotProps, "onIndex">) {
             <ul>
               {series.map((s) => {
                 const v = table[s.key][index];
+                const value = v === null ? "N/A" : unit.format(view.form === "stack" ? v * owed : v);
+                if (view.choose)
+                  return (
+                    <li key={s.key}>
+                      <label className="flex cursor-pointer items-center gap-2 py-1">
+                        <input type="checkbox" checked={!hidden.has(s.key)} onChange={() => onToggle(s.key)} style={{ accentColor: s.color }} />
+                        <span className="h-3 w-3 shrink-0" style={{ background: s.color }} />
+                        <span className="flex-1">{s.label}</span>
+                        <span className="tabular-nums">{value}</span>
+                      </label>
+                    </li>
+                  );
                 return (
                   <li key={s.key} className="flex items-start gap-2 py-1">
                     <span className="mt-1 h-3 w-3 shrink-0" style={{ background: s.color }} />
@@ -219,7 +238,7 @@ function Reading({ view, unit, index, office }: Omit<PlotProps, "onIndex">) {
                       {s.label}
                       {s.detail && <span className="block text-xs text-neutral-600">{s.detail}</span>}
                     </span>
-                    <span className="tabular-nums">{v === null ? "N/A" : unit.format(view.form === "stack" ? Math.abs(v) : v)}</span>
+                    <span className="tabular-nums">{value}</span>
                   </li>
                 );
               })}
@@ -248,7 +267,7 @@ function Figures({ view, unit }: { view: HistoryViewSpec; unit: HistoryUnit }) {
         <table className="w-full text-right tabular-nums">
           <thead className="sticky top-0 bg-white text-neutral-600">
             <tr className="border-b border-neutral-200 align-bottom">
-              <th className="py-1.5 text-left font-medium">June</th>
+              <th className="py-1.5 text-left font-medium">Year</th>
               {columns.map((s) => (
                 <th key={s.key} className="py-1.5 pl-3 font-medium">
                   {s.label}
@@ -278,18 +297,30 @@ function Figures({ view, unit }: { view: HistoryViewSpec; unit: HistoryUnit }) {
 }
 
 export function HistoryChart({ spec }: { spec: HistorySpec }) {
-  const [viewId, setViewId] = useState(spec.views[0].id);
-  const view = spec.views.find((v) => v.id === viewId)!;
+  const [placeId, setPlaceId] = useState(spec.places[0].id);
+  const place = spec.places.find((p) => p.id === placeId)!;
+  const [viewId, setViewId] = useState(place.views[0].id);
+  const view = place.views.find((v) => v.id === viewId) ?? place.views[0];
   const [unitKey, setUnitKey] = useState(view.units[0].key);
-  const measure = view.units.find((u) => u.key === unitKey) ?? view.units[0];
-  const [adjusted, setAdjusted] = useState(false);
+  const [hidden, setHidden] = useState(new Set<string>());
   const money = view.units.find((u) => u.real);
+  // Dollars in one country and pounds in the next: stay on money when switching.
+  const measure = view.units.find((u) => u.key === unitKey) ?? (unitKey === "gdp" || unitKey === "share" ? view.units[0] : (money ?? view.units[0]));
+  const [adjusted, setAdjusted] = useState(false);
   const unit = (adjusted && measure.real) || measure;
+  // The year itself, so that it stays put when switching country.
   const [chosen, setChosen] = useState<number | null>(null);
-  const index = chosen ?? view.data.years.length - 1;
+  const { years } = view.data;
+  const nearest = chosen === null ? -1 : years.findLastIndex((y) => y <= chosen);
+  // Comparisons open on the latest year that every country has.
+  const latest = view.choose
+    ? years.findLastIndex((_, i) => view.series.every((s) => view.data.values[unit.key][s.key][i] !== null))
+    : years.length - 1;
+  const index = chosen === null ? latest : Math.max(0, nearest);
   const [byParty, setByParty] = useState(false);
-  const canShade = hasTimeline(view.data.years);
-  const office = byParty && canShade;
+  const canShade = place.office !== undefined && hasTimeline(years);
+  const office = byParty && canShade ? place.office : undefined;
+  const drawn = view.choose ? { ...view, series: view.series.filter((s) => !hidden.has(s.key)) } : view;
 
   return (
     <section className="rounded-xl border border-neutral-200 bg-white p-4 sm:p-6">
@@ -297,6 +328,25 @@ export function HistoryChart({ spec }: { spec: HistorySpec }) {
       <p className="mt-0.5 text-sm text-neutral-600">{view.subtitle}</p>
 
       <div className="mt-4 flex flex-wrap items-end gap-x-4 gap-y-3">
+        <label className="text-xs text-neutral-600">
+          <span className="mb-1 block">Country</span>
+          <select
+            aria-label="Country"
+            className={control}
+            value={place.id}
+            onChange={(e) => {
+              setPlaceId(e.target.value);
+              // From another country, open Australia on the view that matches the rest.
+              if (placeId !== spec.places[0].id) setViewId("world");
+            }}
+          >
+            {spec.places.map((p) => (
+              <option key={p.id} value={p.id}>
+                {p.name}
+              </option>
+            ))}
+          </select>
+        </label>
         <label className="text-xs text-neutral-600">
           <span className="mb-1 block">View</span>
           <select
@@ -308,7 +358,7 @@ export function HistoryChart({ spec }: { spec: HistorySpec }) {
               setChosen(null);
             }}
           >
-            {spec.views.map((v) => (
+            {place.views.map((v) => (
               <option key={v.id} value={v.id}>
                 {v.label}
               </option>
@@ -350,8 +400,8 @@ export function HistoryChart({ spec }: { spec: HistorySpec }) {
       </div>
       {office && (
         <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-neutral-600" data-testid="office-key">
-          {SIDES.map((s) => (
-            <span key={s.side} className="flex items-center gap-1.5">
+          {office.sides.map((s) => (
+            <span key={s.key} className="flex items-center gap-1.5">
               <span className="size-3 border-b-4" style={{ background: s.fill, borderColor: s.strip }} />
               {s.label}
             </span>
@@ -360,8 +410,21 @@ export function HistoryChart({ spec }: { spec: HistorySpec }) {
       )}
 
       <div className="mt-4 flex flex-col gap-x-8 gap-y-4 lg:flex-row">
-        <Plot view={view} unit={unit} index={index} office={office} onIndex={setChosen} />
-        <Reading view={view} unit={unit} index={index} office={office} />
+        <Plot view={drawn} unit={unit} index={index} office={office} onIndex={(i) => setChosen(years[i])} />
+        <Reading
+          view={view}
+          unit={unit}
+          index={index}
+          office={office}
+          hidden={hidden}
+          onToggle={(key) =>
+            setHidden((h) => {
+              const next = new Set(h);
+              if (!next.delete(key)) next.add(key);
+              return next;
+            })
+          }
+        />
       </div>
       <Figures view={view} unit={unit} />
 
@@ -369,13 +432,13 @@ export function HistoryChart({ spec }: { spec: HistorySpec }) {
         {office && (
           <p>
             Party in office:{" "}
-            <a href={OFFICE_SOURCE.url} className="underline" target="_blank" rel="noreferrer">
-              {OFFICE_SOURCE.name}
+            <a href={office.source.url} className="underline" target="_blank" rel="noreferrer">
+              {office.source.name}
             </a>
-            . Federal government only. The background changes on the day each ministry took office, so a column is split at that point in its calendar year. The figures are for 30 June.
+            . {office.note} The background changes on the day each government took office, so a column is split at that point in its calendar year.
           </p>
         )}
-        {unit !== measure && <p>Each year&apos;s figures are converted to June 2026 dollars with the consumer price index for that June quarter.</p>}
+        {unit.note && <p>{unit.note}</p>}
         {view.data.sources.map((s) => (
           <p key={s.name + s.code}>
             Source:{" "}
@@ -385,17 +448,17 @@ export function HistoryChart({ spec }: { spec: HistorySpec }) {
             {" · "}
             {s.code}
             {s.years && ` · ${yearRanges(s.years)}`}
-            {" · "}Last updated {s.lastUpdated}
+            {s.lastUpdated && ` · Last updated ${s.lastUpdated}`}
             {" · "}Retrieved {s.retrieved}
           </p>
         ))}
         {view.notes.map((n) => (
           <p key={n}>{n}</p>
         ))}
-        {spec.report && (
+        {place.report && (
           <p>
-            <a href={spec.report.url} className="underline" target="_blank" rel="noreferrer">
-              {spec.report.label}
+            <a href={place.report.url} className="underline" target="_blank" rel="noreferrer">
+              {place.report.label}
             </a>
           </p>
         )}

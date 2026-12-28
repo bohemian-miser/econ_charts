@@ -1,5 +1,7 @@
-import type { HistoryData, HistorySpec, HistoryUnit } from "@/lib/history";
+import type { HistoryData, HistoryPlace, HistorySpec, HistoryUnit } from "@/lib/history";
 import { formatPercent, formatPercentTick } from "@/lib/format";
+import { OFFICES } from "@/lib/office";
+import { australiaCompared, otherCountries, together } from "./govwealth-world";
 import raw from "@/data/govwealth.json";
 
 const data = raw as unknown as HistoryData;
@@ -14,16 +16,22 @@ const minus = (f: (v: number) => string) => (v: number) => f(v).replace("-", "�
 
 const gdp: HistoryUnit = { key: "gdp", label: "% of GDP", format: minus(formatPercent), tick: minus(formatPercentTick) };
 const billions = { format: money("$", "b"), tick: (v: number) => `${v < 0 ? "−" : ""}$${whole.format(Math.abs(v))}b` };
-const in2026 = (key: string): HistoryUnit => ({ key, label: "$ billion in June 2026 prices", ...billions });
+const in2026 = (key: string): HistoryUnit => ({
+  key,
+  label: "$ billion in June 2026 prices",
+  ...billions,
+  note: "Each year's figures are converted to June 2026 dollars with the consumer price index for that June quarter.",
+});
 const dollars: HistoryUnit = { key: "dollars", label: "$ billion", ...billions, real: in2026("dollarsReal") };
 const pounds: HistoryUnit = { key: "pounds", label: "£ million", format: money("£", "m"), tick: (v) => `£${whole.format(v)}m` };
 
 const june = (y: number) => `30 June ${y}`;
 const REPORT = "https://github.com/bohemian-miser/econ_charts/blob/main/reports/Australian%20government%20wealth%20since%201901.md";
 
-export const govWealth: HistorySpec = {
-  id: "gov-wealth",
-  tab: "Australian government wealth",
+const australia: HistoryPlace = {
+  id: "AUS",
+  name: "Australia",
+  office: OFFICES.AUS,
   report: { label: "Full research report", url: REPORT },
   views: [
     {
@@ -143,5 +151,12 @@ export const govWealth: HistorySpec = {
       ],
       data: data.works,
     },
+    australiaCompared,
   ],
+};
+
+export const govWealth: HistorySpec = {
+  id: "gov-wealth",
+  tab: "Government wealth",
+  places: [australia, ...otherCountries, together],
 };

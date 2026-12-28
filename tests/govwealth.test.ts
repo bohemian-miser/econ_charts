@@ -5,7 +5,7 @@ import { HistoryData, extent, stackAt } from "@/lib/history";
 import { splitDelimited } from "@/lib/wealth-table";
 import raw from "@/data/govwealth.json";
 
-const view = (id: string) => govWealth.views.find((v) => v.id === id)!;
+const view = (id: string) => govWealth.places[0].views.find((v) => v.id === id)!;
 const at = (id: string, unit: string, series: string, year: number) => {
   const { years, values } = view(id).data;
   return values[unit][series][years.indexOf(year)];
@@ -15,7 +15,7 @@ const csv = (name: string) => splitDelimited(readFileSync(`data/sources/${name}.
 describe("Australian government wealth", () => {
   it("matches the schema and has every series in every unit", () => {
     HistoryData.parse(raw);
-    for (const v of govWealth.views) {
+    for (const v of govWealth.places[0].views) {
       for (const u of v.units.flatMap((u) => (u.real ? [u, u.real] : [u])))
         for (const s of [...v.series, ...(v.total ? [v.total] : [])]) expect(v.data.values[u.key], `${v.id} ${u.key}`).toHaveProperty(s.key);
       for (const b of v.breaks ?? []) expect(v.data.years).toContain(b.year);
