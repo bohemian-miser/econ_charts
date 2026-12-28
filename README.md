@@ -1,6 +1,6 @@
 # econ_charts
 
-Bar chart races built with Next.js and TypeScript, published at
+Bar chart races, and one long history, built with Next.js and TypeScript, published at
 <https://bohemian-miser.github.io/econ_charts/>.
 
 | Chart | Source | Years |
@@ -8,6 +8,7 @@ Bar chart races built with Next.js and TypeScript, published at
 | Unemployment + inflation | IMF DataMapper `LUR`, `PCPIPCH` (default) | 2000–2026, 2026 is a projection |
 | | World Bank `SL.UEM.TOTL.ZS`, `FP.CPI.TOTL.ZG` | 2000–2025 |
 | Median wealth per adult | UBS / Credit Suisse Global Wealth Databook 2023, Table 2-2 | 2000–2022 |
+| Australian government wealth | Final Budget Outcomes and budget papers since 1901, RBA | five views, 1901–2026 |
 
 The population and GDP filters use IMF `LP` and `NGDPD` for 2025, whatever year is on screen, so that countries don't
 come and go during playback. The two compared countries are never filtered out.
@@ -44,7 +45,21 @@ Country,2023,2024,2025
 
 An upload lasts until the page is reloaded.
 
+### Australian government wealth
+
+The research report is [here](<reports/Australian government wealth since 1901.md>), with notes behind it in
+`research_notes/`. `scripts/ingest-govwealth.ts` builds `data/govwealth.json` from five tables in `data/sources/`; each row
+has the address of the PDF it came from.
+
+- `fbo-balance-sheets.csv` is every printed line of the federal balance sheet, 2000–2026. For a new year, add its PDF to
+  `scripts/extract-balance-sheets.ts` and run it. It stops if the lines don't add up to the printed totals.
+- `net-worth-by-level.csv`, `debt-by-purpose.csv`, `capital-works.csv` and `securities-share-of-gdp.csv` were read from
+  budget papers and an RBA workbook, some of them scans.
+- The views use different measures, so they are not joined into one line. A dashed line marks each change of method.
+
 ## Adding a chart
+
+For a race between countries:
 
 1. Write a script in `scripts/` that saves a `Dataset` (`lib/schema.ts`) with `saveDataset`. Country keys are ISO3 codes;
    `findCountry` in `lib/countries.ts` turns names into codes.
@@ -56,3 +71,5 @@ It gets a tab with playback, country switches, comparison pickers, tooltips, the
 
 `lib/race/` holds the drawing code and doesn't use React: `frame.ts` ranks and tweens, `paint.ts` draws a frame to a
 canvas, `player.ts` runs it live and `gif.ts` exports it. Colours are in `theme.ts`.
+
+For one country over time, write a `HistorySpec` (`lib/history.ts`) and add it to `histories` in `charts/index.ts`.
