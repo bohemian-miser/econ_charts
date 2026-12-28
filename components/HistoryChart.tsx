@@ -4,6 +4,7 @@ import { type PointerEvent, useEffect, useRef, useState } from "react";
 import { ticks } from "d3-array";
 import { type HistorySpec, type HistoryUnit, type HistoryViewSpec, extent, stackAt } from "@/lib/history";
 import { yearRanges } from "@/lib/format";
+import { OFFICE_SOURCE, SIDES, hasTimeline, inOffice, officeBands } from "@/lib/office";
 import { INK } from "@/lib/race/theme";
 import { control } from "./styles";
 
@@ -16,10 +17,11 @@ interface PlotProps {
   view: HistoryViewSpec;
   unit: HistoryUnit;
   index: number;
+  office: boolean;
   onIndex(i: number): void;
 }
 
-function Plot({ view, unit, index, onIndex }: PlotProps) {
+function Plot({ view, unit, index, office, onIndex }: PlotProps) {
   const box = useRef<HTMLDivElement>(null);
   const [width, setWidth] = useState(720);
   useEffect(() => {
@@ -74,7 +76,27 @@ function Plot({ view, unit, index, onIndex }: PlotProps) {
         onPointerMove={point}
         onPointerDown={point}
       >
-        <rect x={x(index) - band / 2} y={top} width={band} height={HEIGHT - top - BOTTOM} fill="#f1f1f1" data-testid="cursor" />
+        {office &&
+          officeBands(years).map((b) => (
+            <rect
+              key={b.from}
+              x={left + band * b.from}
+              y={top}
+              width={band * (b.to - b.from)}
+              height={HEIGHT - top - BOTTOM}
+              fill={SIDES.find((s) => s.side === b.side)!.fill}
+              data-testid="office"
+            />
+          ))}
+        <rect
+          x={x(index) - band / 2}
+          y={top}
+          width={band}
+          height={HEIGHT - top - BOTTOM}
+          fill={INK.axis}
+          fillOpacity={office ? 0.4 : 0.2}
+          data-testid="cursor"
+        />
         {grid.map((g) => (
           <g key={g}>
             <line x1={left} x2={width - right} y1={y(g)} y2={y(g)} stroke={g === 0 ? INK.axis : INK.grid} />
@@ -104,6 +126,19 @@ function Plot({ view, unit, index, onIndex }: PlotProps) {
                 );
               })}
             </g>
+          ))}
+
+        {/* Full-height columns can hide the background, so the parties also run along the foot. */}
+        {office &&
+          officeBands(years).map((b) => (
+            <rect
+              key={b.from}
+              x={left + band * b.from}
+              y={HEIGHT - BOTTOM + 1}
+              width={band * (b.to - b.from)}
+              height={4}
+              fill={SIDES.find((s) => s.side === b.side)!.strip}
+            />
           ))}
 
         {view.breaks?.map((b, n) => {
@@ -155,7 +190,7 @@ function Plot({ view, unit, index, onIndex }: PlotProps) {
 }
 
 /** The chosen year's figures. Doubles as the legend. */
-function Reading({ view, unit, index }: Omit<PlotProps, "onIndex">) {
+function Reading({ view, unit, index, office }: Omit<PlotProps, "onIndex">) {
   const table = view.data.values[unit.key];
   const groups = [...new Set(view.series.map((s) => s.group))];
   const sum = (keys: string[]) => keys.reduce((t, k) => t + (table[k][index] ?? 0), 0);
@@ -163,6 +198,7 @@ function Reading({ view, unit, index }: Omit<PlotProps, "onIndex">) {
   return (
     <div className="w-full shrink-0 text-sm lg:w-72" data-testid="reading">
       <p className="font-semibold">{view.yearLabel(view.data.years[index])}</p>
+      {office && <p className="text-neutral-600">In office federally: {inOffice(view.data.years[index])?.party}</p>}
       {groups.map((group) => {
         const series = view.series.filter((s) => s.group === group);
         return (
@@ -248,6 +284,9 @@ export function HistoryChart({ spec }: { spec: HistorySpec }) {
   const unit = view.units.find((u) => u.key === unitKey) ?? view.units[0];
   const [chosen, setChosen] = useState<number | null>(null);
   const index = chosen ?? view.data.years.length - 1;
+  const [byParty, setByParty] = useState(false);
+  const canShade = hasTimeline(view.data.years);
+  const office = byParty && canShade;
 
   return (
     <section className="rounded-xl border border-neutral-200 bg-white p-4 sm:p-6">
@@ -285,15 +324,40 @@ export function HistoryChart({ spec }: { spec: HistorySpec }) {
             </select>
           </label>
         )}
+        {canShade && (
+          <label className="flex cursor-pointer items-center gap-2 py-2 text-sm">
+            <input type="checkbox" checked={byParty} onChange={(e) => setByParty(e.target.checked)} />
+            Colour background by party in office
+          </label>
+        )}
       </div>
+      {office && (
+        <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-neutral-600" data-testid="office-key">
+          {SIDES.map((s) => (
+            <span key={s.side} className="flex items-center gap-1.5">
+              <span className="size-3 border-b-4" style={{ background: s.fill, borderColor: s.strip }} />
+              {s.label}
+            </span>
+          ))}
+        </div>
+      )}
 
       <div className="mt-4 flex flex-col gap-x-8 gap-y-4 lg:flex-row">
-        <Plot view={view} unit={unit} index={index} onIndex={setChosen} />
-        <Reading view={view} unit={unit} index={index} />
+        <Plot view={view} unit={unit} index={index} office={office} onIndex={setChosen} />
+        <Reading view={view} unit={unit} index={index} office={office} />
       </div>
       <Figures view={view} unit={unit} />
 
       <div className="mt-5 border-t border-neutral-200 pt-3 text-xs leading-relaxed text-neutral-600" data-testid="sources">
+        {office && (
+          <p>
+            Party in office:{" "}
+            <a href={OFFICE_SOURCE.url} className="underline" target="_blank" rel="noreferrer">
+              {OFFICE_SOURCE.name}
+            </a>
+            . Federal government only. Colours change on the day each ministry took office; each column is the year to 30 June.
+          </p>
+        )}
         {view.data.sources.map((s) => (
           <p key={s.name + s.code}>
             Source:{" "}

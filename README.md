@@ -56,6 +56,7 @@ has the address of the PDF it came from.
 - `net-worth-by-level.csv`, `debt-by-purpose.csv`, `capital-works.csv` and `securities-share-of-gdp.csv` were read from
   budget papers and an RBA workbook, some of them scans.
 - The views use different measures, so they are not joined into one line. A dashed line marks each change of method.
+- Party in office comes from the dates in `lib/office.ts`. Add a line there after a change of government.
 
 ## Adding a chart
 
