@@ -13,12 +13,9 @@ const money = (sign: string, unit: string) => (v: number) => {
 const minus = (f: (v: number) => string) => (v: number) => f(v).replace("-", "−");
 
 const gdp: HistoryUnit = { key: "gdp", label: "% of GDP", format: minus(formatPercent), tick: minus(formatPercentTick) };
-const dollars: HistoryUnit = {
-  key: "dollars",
-  label: "$ billion",
-  format: money("$", "b"),
-  tick: (v) => `${v < 0 ? "−" : ""}$${whole.format(Math.abs(v))}b`,
-};
+const billions = { format: money("$", "b"), tick: (v: number) => `${v < 0 ? "−" : ""}$${whole.format(Math.abs(v))}b` };
+const in2026 = (key: string): HistoryUnit => ({ key, label: "$ billion in June 2026 prices", ...billions });
+const dollars: HistoryUnit = { key: "dollars", label: "$ billion", ...billions, real: in2026("dollarsReal") };
 const pounds: HistoryUnit = { key: "pounds", label: "£ million", format: money("£", "m"), tick: (v) => `£${whole.format(v)}m` };
 
 const june = (y: number) => `30 June ${y}`;
@@ -111,11 +108,11 @@ export const govWealth: HistorySpec = {
         { key: "works", label: "Works and other purposes", color: "#257de0" },
         { key: "war", label: "War", color: "#ec4647" },
       ],
-      units: [pounds],
+      units: [{ ...pounds, real: in2026("poundsReal") }],
       breaks: [{ year: 1932, label: "Debt to Britain left out" }],
       yearLabel: june,
       notes: [
-        "Pounds of the day, not adjusted for inflation. One pound became two dollars in 1966.",
+        "Pounds of the day, unless adjusted for inflation. One pound became two dollars in 1966. The price index used starts in 1922.",
         "The fall in 1932 is not a repayment. About £80 million owed to Britain for the First World War stopped being counted.",
         "The Treasury statements for 1910 and 1911 list no public debt. The States' own debts are not included.",
       ],
@@ -140,7 +137,7 @@ export const govWealth: HistorySpec = {
       units: [{ key: "share", label: "Share", format: formatPercent, tick: formatPercentTick }, pounds],
       yearLabel: (y) => `Spent from 1901 to June ${y}`,
       notes: [
-        "This is money spent, not what the assets were worth. It includes used-up munitions and loans since repaid, with nothing taken off for wear or added for inflation.",
+        "This is money spent, not what the assets were worth. It includes used-up munitions and loans since repaid, with nothing taken off for wear. It can't be adjusted for inflation, because each total mixes spending from many different years.",
         "No full Commonwealth balance sheet from before 1970 was found, so this is the closest record of what the early Commonwealth owned.",
         "Property taken over from the States at Federation, about £11 million, is not included.",
       ],

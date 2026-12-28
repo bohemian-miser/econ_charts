@@ -16,7 +16,7 @@ describe("Australian government wealth", () => {
   it("matches the schema and has every series in every unit", () => {
     HistoryData.parse(raw);
     for (const v of govWealth.views) {
-      for (const u of v.units)
+      for (const u of v.units.flatMap((u) => (u.real ? [u, u.real] : [u])))
         for (const s of [...v.series, ...(v.total ? [v.total] : [])]) expect(v.data.values[u.key], `${v.id} ${u.key}`).toHaveProperty(s.key);
       for (const b of v.breaks ?? []) expect(v.data.years).toContain(b.year);
     }
@@ -47,6 +47,17 @@ describe("Australian government wealth", () => {
   it("agrees with the official share of GDP from 2017", () => {
     const official = [-22.2, -22.6, -27.8, -33.4, -34.7, -24.9, -20.9, -19.8, -22.1, -21.8];
     official.forEach((v, i) => expect(Math.abs(at("balance", "gdp", "netWorth", 2017 + i)! - v)).toBeLessThan(0.2));
+  });
+
+  it("adjusts money for inflation with June quarter prices", () => {
+    // RBA table G1: June 2026 over June of the year.
+    expect(at("balance", "dollarsReal", "netWorth", 2026)).toBe(-639.502);
+    const ratio = (id: string, unit: string, key: string, y: number) => at(id, `${unit}Real`, key, y)! / at(id, unit, key, y)!;
+    expect(ratio("balance", "dollars", "borrowing", 2001)).toBeCloseTo(ratio("levels", "dollars", "all", 2001), 2);
+    // Two dollars to the pound, and millions to billions.
+    expect((ratio("purpose", "pounds", "war", 1950) * 1000) / 2).toBeCloseTo(ratio("debt", "dollars", "commonwealth", 1950), 1);
+    expect(at("purpose", "poundsReal", "war", 1921)).toBeNull();
+    expect(at("purpose", "poundsReal", "war", 1922)).not.toBeNull();
   });
 
   it("works groups add up to the printed totals", () => {

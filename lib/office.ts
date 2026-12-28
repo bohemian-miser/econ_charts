@@ -31,20 +31,24 @@ export const OFFICE_SOURCE = {
   url: "https://en.wikipedia.org/wiki/List_of_Australian_ministries",
 };
 
-export const inOffice = (year: number) => GOVERNMENTS.findLast((g) => g.from <= `${year}-06-30`);
+const day = new Intl.DateTimeFormat("en-AU", { day: "numeric", month: "long", timeZone: "UTC" });
+
+/** Who governed during a calendar year: "Coalition, then Labor from 23 May". */
+export function inOffice(year: number) {
+  const start = GOVERNMENTS.findLast((g) => g.from <= `${year}-01-01`);
+  const during = GOVERNMENTS.filter((g) => g.from > `${year}-01-01` && g.from <= `${year}-12-31`);
+  return [start?.party, ...during.map((g) => `${start ? "then " : ""}${g.party} from ${day.format(new Date(g.from))}`)].filter(Boolean).join(", ");
+}
 
 /** Bands need one column per year, in order. */
 export const hasTimeline = (years: number[]) => years.length > 1 && years.every((y, i) => i === 0 || y === years[i - 1] + 1);
 
-/** Spells in office, in columns from the left edge. A column is the year to 30 June. */
+/** Spells in office, in columns from the left edge. A column is the calendar year it is labelled with. */
 export function officeBands(years: number[]) {
-  const first = years[0];
   const at = (date: string) => {
-    const t = Date.parse(date);
     const y = Number(date.slice(0, 4));
-    const end = date > `${y}-06-30` ? y + 1 : y;
-    const start = Date.UTC(end - 1, 6, 1);
-    return end - first + (t - start) / (Date.UTC(end, 6, 1) - start);
+    const start = Date.UTC(y, 0, 1);
+    return y - years[0] + (Date.parse(date) - start) / (Date.UTC(y + 1, 0, 1) - start);
   };
   const bands: { side: Side; from: number; to: number }[] = [];
   GOVERNMENTS.forEach((g, i) => {

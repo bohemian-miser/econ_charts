@@ -9,6 +9,9 @@ import { splitDelimited } from "../lib/wealth-table";
 import { today } from "./shared";
 
 const GDP_CSV = "https://www.rba.gov.au/statistics/tables/csv/h1-data.csv";
+const CPI_CSV = "https://www.rba.gov.au/statistics/tables/csv/g1-data.csv";
+/** Inflation-adjusted figures are in dollars of this June. */
+const PRICES_OF = 2026;
 const ARCHIVE = "https://archive.budget.gov.au/";
 const RETRIEVED = "2026-12-28";
 
@@ -41,6 +44,26 @@ async function nominalGdp() {
   return { total, updated };
 }
 
+/** Consumer prices in each June quarter, from 1922. */
+async function juneCpi() {
+  const res = await fetch(CPI_CSV);
+  if (!res.ok) throw new Error(`${res.status} from ${CPI_CSV}`);
+  const rows = splitDelimited((await res.text()).replace(/^\ufeff/, ""));
+  const column = rows.find((r) => r[0] === "Series ID")!.indexOf("GCPIAG");
+  const updated = rows.find((r) => r[0] === "Publication date")![column];
+  const index = new Map(rows.filter((r) => /^30\/06\/\d{4}$/.test(r[0]) && r[column]).map((r) => [Number(r[0].slice(6)), Number(r[column])]));
+  const base = index.get(PRICES_OF);
+  if (!base) throw new Error(`No June ${PRICES_OF} CPI`);
+  /** Money of `year` in dollars of June `PRICES_OF`, or null where there is no index. */
+  const adjust = (v: number | null, year: number) => {
+    const then = index.get(year);
+    return v === null || then === undefined ? null : round((v * base) / then, 3);
+  };
+  const table = (years: number[], values: Record<string, (number | null)[]>, scale = 1) =>
+    Object.fromEntries(Object.entries(values).map(([k, cells]) => [k, cells.map((v, i) => adjust(v === null ? null : v * scale, years[i]))]));
+  return { table, updated };
+}
+
 const ASSETS = ["investments", "loans", "equity", "property", "equipment"];
 const LIABILITIES = ["borrowing", "super", "other"];
 
@@ -57,7 +80,7 @@ function group(section: string, item: string): string {
 }
 
 async function main() {
-  const gdp = await nominalGdp();
+  const [gdp, cpi] = await Promise.all([nominalGdp(), juneCpi()]);
 
   // From 2001, because the 2000 table doesn't separate buildings from equipment.
   const lines = table("fbo-balance-sheets").filter((r) => Number(r["Year ended 30 June"]) >= 2001);
@@ -133,41 +156,52 @@ async function main() {
   });
   const span = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
 
+  const prices = { ...source("RBA statistical table G1", "GCPIAG, June quarter", CPI_CSV, cpi.updated), retrieved: today() };
+  const levelYears = levels.map((r) => Number(r["Year ended 30 June"]));
+  const levelDollars = level("A$b");
+  const debtYears = debt.map((r) => Number(r["Year ended 30 June"]));
+  const debtDollars = debtView("Total A$m", 1000, 3);
+  const purposeYears = purpose.map((r) => Number(r["Year ended 30 June"]));
+  const purposePounds = {
+    war: purpose.map((r) => round(Number(r["War A£"]) / 1e6, 3)),
+    works: purpose.map((r) => round(Number(r["Works and other A£"]) / 1e6, 3)),
+  };
+
   const data = HistoryData.parse({
     balance: {
       years: balanceYears,
-      values: { dollars: billions, gdp: perGdp },
+      values: { dollars: billions, dollarsReal: cpi.table(balanceYears, billions), gdp: perGdp },
       sources: [
         source("Final Budget Outcomes, 2000-01 to 2025-26", "general government sector balance sheet, outcome column", ARCHIVE, "September 2026"),
         { ...source("RBA statistical table H1", "GGDPECCPGDP", GDP_CSV, gdp.updated), retrieved: today() },
+        prices,
       ],
     },
     levels: {
-      years: levels.map((r) => Number(r["Year ended 30 June"])),
-      values: { gdp: level("% GDP"), dollars: level("A$b") },
+      years: levelYears,
+      values: { gdp: level("% GDP"), dollars: levelDollars, dollarsReal: cpi.table(levelYears, levelDollars) },
       sources: [
         source("Budget Paper No. 3, 2010-11 to 2025-26", "net worth by level of government", "2025-26/bp3/download/bp3_16_appendix_c_online.pdf", "March 2025"),
+        prices,
       ],
     },
     debt: {
-      years: debt.map((r) => Number(r["Year ended 30 June"])),
-      values: { gdp: debtView("Total % GDP", 1, 2), dollars: debtView("Total A$m", 1000, 3) },
+      years: debtYears,
+      values: { gdp: debtView("Total % GDP", 1, 2), dollars: debtDollars, dollarsReal: cpi.table(debtYears, debtDollars) },
       sources: [
         source("RBA Occasional Paper No. 8", "Table 2.19", "https://www.rba.gov.au/statistics/xls/op8/2-19.xls", "31 May 1996", span(1950, 1995)),
         source("Final Budget Outcome 2025-26", "Table B.5", "2025-26/fbo/download/00_fbo_2025-26.pdf", "September 2026", span(1996, 2026)),
+        prices,
       ],
     },
     purpose: {
-      years: purpose.map((r) => Number(r["Year ended 30 June"])),
-      values: {
-        pounds: {
-          war: purpose.map((r) => round(Number(r["War A£"]) / 1e6, 3)),
-          works: purpose.map((r) => round(Number(r["Works and other A£"]) / 1e6, 3)),
-        },
-      },
+      years: purposeYears,
+      // One pound became two dollars; millions become billions.
+      values: { pounds: purposePounds, poundsReal: cpi.table(purposeYears, purposePounds, 2 / 1000) },
       sources: [
         source("Budget Papers 1933-34", "p. 104", "1933-34/Budget_1933-34.pdf", "1933", span(1912, 1931)),
         source("Budget Papers 1961-62", "Table 19, p. 89", "1961-62/downloads/Budget_1961-62.pdf", "1961", span(1932, 1961)),
+        prices,
       ],
     },
     works: {
