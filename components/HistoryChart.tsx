@@ -198,7 +198,7 @@ function Reading({ view, unit, index, office }: Omit<PlotProps, "onIndex">) {
   return (
     <div className="w-full shrink-0 text-sm lg:w-72" data-testid="reading">
       <p className="font-semibold">{view.yearLabel(view.data.years[index])}</p>
-      {office && <p className="text-neutral-600">In office federally: {inOffice(view.data.years[index])?.party}</p>}
+      {office && <p className="text-neutral-600">In office federally: {inOffice(view.data.years[index])}</p>}
       {groups.map((group) => {
         const series = view.series.filter((s) => s.group === group);
         return (
@@ -281,7 +281,10 @@ export function HistoryChart({ spec }: { spec: HistorySpec }) {
   const [viewId, setViewId] = useState(spec.views[0].id);
   const view = spec.views.find((v) => v.id === viewId)!;
   const [unitKey, setUnitKey] = useState(view.units[0].key);
-  const unit = view.units.find((u) => u.key === unitKey) ?? view.units[0];
+  const measure = view.units.find((u) => u.key === unitKey) ?? view.units[0];
+  const [adjusted, setAdjusted] = useState(false);
+  const money = view.units.find((u) => u.real);
+  const unit = (adjusted && measure.real) || measure;
   const [chosen, setChosen] = useState<number | null>(null);
   const index = chosen ?? view.data.years.length - 1;
   const [byParty, setByParty] = useState(false);
@@ -315,13 +318,27 @@ export function HistoryChart({ spec }: { spec: HistorySpec }) {
         {view.units.length > 1 && (
           <label className="text-xs text-neutral-600">
             <span className="mb-1 block">Measure</span>
-            <select aria-label="Measure" className={control} value={unit.key} onChange={(e) => setUnitKey(e.target.value)}>
+            <select aria-label="Measure" className={control} value={measure.key} onChange={(e) => setUnitKey(e.target.value)}>
               {view.units.map((u) => (
                 <option key={u.key} value={u.key}>
                   {u.label}
                 </option>
               ))}
             </select>
+          </label>
+        )}
+        {money && (
+          <label className="flex cursor-pointer items-center gap-2 py-2 text-sm">
+            <input
+              type="checkbox"
+              checked={unit !== measure}
+              onChange={(e) => {
+                setAdjusted(e.target.checked);
+                // A share of GDP has no prices in it, so ticking this there means money.
+                if (e.target.checked && !measure.real) setUnitKey(money.key);
+              }}
+            />
+            Adjust for inflation
           </label>
         )}
         {canShade && (
@@ -355,9 +372,10 @@ export function HistoryChart({ spec }: { spec: HistorySpec }) {
             <a href={OFFICE_SOURCE.url} className="underline" target="_blank" rel="noreferrer">
               {OFFICE_SOURCE.name}
             </a>
-            . Federal government only. Colours change on the day each ministry took office; each column is the year to 30 June.
+            . Federal government only. The background changes on the day each ministry took office, so a column is split at that point in its calendar year. The figures are for 30 June.
           </p>
         )}
+        {unit !== measure && <p>Each year&apos;s figures are converted to June 2026 dollars with the consumer price index for that June quarter.</p>}
         {view.data.sources.map((s) => (
           <p key={s.name + s.code}>
             Source:{" "}

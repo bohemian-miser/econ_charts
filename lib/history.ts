@@ -38,6 +38,8 @@ export interface HistoryUnit {
   label: string;
   format(v: number): string;
   tick(v: number): string;
+  /** The same figures adjusted for inflation. */
+  real?: HistoryUnit;
 }
 
 export interface HistoryViewSpec {
